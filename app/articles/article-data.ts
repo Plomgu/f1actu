@@ -50,6 +50,100 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "gp-qatar-2026-qualifications-q1",
+    category: "Qualifications",
+    title: "GP du Qatar, Q1 : Russell devant Antonelli, Williams, Aston Martin et Cadillac éliminées",
+    lead:
+      "Mercedes a frappé fort d'entrée à Losail : George Russell signe le meilleur temps de la Q1 devant Kimi Antonelli, Max Verstappen et Isack Hadjar. En bas de tableau, Williams, Aston Martin et Cadillac perdent leurs deux voitures dès la première séance.",
+    cover: {
+      src: "/articles/gp-qatar-2026-q1.jpg",
+      alt: "George Russell en combinaison Mercedes devant le tracé du circuit de Losail",
+      credit: "Visuel F1 Actu",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-11-28",
+    tags: ["GP du Qatar", "Qualifications", "George Russell", "Mercedes", "Saison 2026"],
+    related: {
+      drivers: [
+        "george-russell", "kimi-antonelli", "max-verstappen", "isack-hadjar", "lewis-hamilton", "charles-leclerc",
+        "franco-colapinto", "carlos-sainz", "alexander-albon", "fernando-alonso", "lance-stroll", "valtteri-bottas", "sergio-perez",
+      ],
+      teams: ["mercedes", "redbull", "williams", "aston-martin", "cadillac"],
+      circuits: ["doha"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Antonelli avait dominé les trois séances d'essais libres, mais c'est son équipier qui a tiré le premier en qualifications. En 1'22\"557, George Russell s'empare du meilleur temps de la Q1, avec 151 millièmes d'avance sur le champion du monde. Mercedes confirme son statut de favorite à Losail.",
+      },
+      {
+        type: "keyFigures",
+        title: "La Q1 en chiffres",
+        items: [
+          { value: "1'22\"557", label: "meilleur temps, signé George Russell" },
+          { value: "0\"276", label: "d'écart entre Russell et Verstappen, 3e" },
+          { value: "1'24\"274", label: "temps de la 16e place, dernière qualificative" },
+          { value: "0\"096", label: "seulement entre Colapinto (16e) et Sainz (17e)" },
+        ],
+      },
+      { type: "h2", text: "Mercedes et Red Bull aux avant-postes" },
+      {
+        type: "p",
+        text:
+          "Derrière le duo Mercedes, Red Bull place ses deux voitures dans le top 4 : Max Verstappen (1'22\"833) devance Isack Hadjar de 25 millièmes. Les McLaren de Lando Norris et Oscar Piastri suivent, à plus de quatre dixièmes. Comme les deux Ferrari, ces quatre pilotes ont jugé leur temps suffisant et ne sont pas ressortis en fin de séance, préservant des pneus précieux sur un week-end où chaque tour compte.",
+      },
+      {
+        type: "list",
+        items: [
+          "1. George Russell (Mercedes) : 1'22\"557",
+          "2. Kimi Antonelli (Mercedes) : 1'22\"708",
+          "3. Max Verstappen (Red Bull) : 1'22\"833",
+          "4. Isack Hadjar (Red Bull) : 1'22\"858",
+          "5. Lando Norris (McLaren) : 1'22\"993",
+          "6. Oscar Piastri (McLaren) : 1'23\"165",
+          "7. Charles Leclerc (Ferrari) : 1'23\"369",
+          "8. Arvid Lindblad (Racing Bulls) : 1'23\"438",
+          "9. Lewis Hamilton (Ferrari) : 1'23\"550",
+          "10. Pierre Gasly (Alpine) : 1'23\"675",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Pour Verstappen, qui veut verrouiller la 2e place du championnat, le signal est mitigé. Il reste le plus rapide des non-Mercedes, mais Russell, l'un de ses poursuivants au classement, a été le plus rapide de tous. Chez Ferrari, Leclerc (7e) et Hamilton (9e) passent sans encombre, mais à huit dixièmes et à une seconde du meilleur temps.",
+      },
+      { type: "h2", text: "Trois équipes perdent leurs deux voitures" },
+      {
+        type: "p",
+        text:
+          "En fin de séance, alors qu'on attendait une forte évolution de la piste, les chronos ont peu progressé. Ceux qui comptaient sur leur dernier tour pour s'extraire de la zone rouge en ont fait les frais. Franco Colapinto (Alpine) sauve sa place en 16e position pour 96 millièmes seulement, au détriment de Carlos Sainz.",
+      },
+      {
+        type: "list",
+        items: [
+          "17. Carlos Sainz (Williams) : 1'24\"370",
+          "18. Alexander Albon (Williams) : 1'24\"552",
+          "19. Fernando Alonso (Aston Martin) : 1'24\"710",
+          "20. Lance Stroll (Aston Martin) : 1'25\"250",
+          "21. Valtteri Bottas (Cadillac) : 1'25\"363",
+          "22. Sergio Pérez (Cadillac) : 1'25\"799",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Williams, Aston Martin et Cadillac occupent donc les trois dernières lignes de la grille. Rien de surprenant pour Aston Martin et Cadillac, en difficulté toute la saison. Pour Williams, c'est un coup dur : Sainz a manqué la Q2 de moins d'un dixième.",
+      },
+      { type: "h2", text: "Place à la Q2" },
+      {
+        type: "p",
+        text:
+          "Les seize pilotes qualifiés se disputent maintenant les dix places pour la Q3, où se jouera la pole position. Sur une piste où l'usure des pneus inquiète Pirelli, la gestion des trains de pneus durant les qualifications pèsera aussi sur la course de demain, à 17h00 (heure française). Résultats de la Q2, de la Q3 et grille de départ sont à suivre en direct sur F1 Actu.",
+      },
+    ],
+  },
+  {
     slug: "pirelli-qatar-usure-pneus-alerte",
     category: "Technique",
     title: "Pneus usés à 100 % en 15 tours : l'alerte Pirelli qui peut tout changer dimanche au Qatar",
