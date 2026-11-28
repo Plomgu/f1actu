@@ -50,6 +50,111 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "gp-qatar-2026-qualifications-pole-russell",
+    category: "Qualifications",
+    title: "GP du Qatar : Russell en pole devant Antonelli, Verstappen 6e, la lutte pour la 2e place relancée",
+    lead:
+      "George Russell a signé la pole position du Grand Prix du Qatar en 1'21\"695, devant Kimi Antonelli : la première ligne est 100 % Mercedes. Max Verstappen ne partira que 6e, ce qui laisse une ouverture à ses poursuivants dans la course à la place de vice-champion.",
+    cover: {
+      src: "/articles/gp-qatar-2026-qualifications.jpg",
+      alt: "George Russell et Kimi Antonelli en combinaison Mercedes devant le tracé du circuit de Losail",
+      credit: "Visuel F1 Actu",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-11-28",
+    tags: ["GP du Qatar", "Qualifications", "Pole position", "George Russell", "Kimi Antonelli", "Max Verstappen", "Saison 2026"],
+    related: {
+      drivers: [
+        "george-russell", "kimi-antonelli", "lando-norris", "oscar-piastri", "isack-hadjar", "max-verstappen",
+        "charles-leclerc", "lewis-hamilton", "arvid-lindblad", "liam-lawson",
+      ],
+      teams: ["mercedes", "mclaren", "redbull", "ferrari", "rb"],
+      circuits: ["doha"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Le plus rapide en Q1, le plus rapide en Q2… et le plus rapide quand ça comptait. George Russell a dominé les qualifications du Grand Prix du Qatar de bout en bout. Dès son premier tour lancé en Q3, il a posé un 1'21\"695 que personne n'a pu battre. C'est sa sixième pole position de la saison.",
+      },
+      {
+        type: "keyFigures",
+        title: "Les qualifications en chiffres",
+        items: [
+          { value: "1'21\"695", label: "temps de la pole, signé George Russell" },
+          { value: "0\"128", label: "d'avance sur Kimi Antonelli, 2e" },
+          { value: "0\"637", label: "d'écart entre Russell et Verstappen, 6e" },
+          { value: "6", label: "poles cette saison pour Russell" },
+        ],
+      },
+      { type: "h2", text: "Une première ligne Mercedes, Antonelli agacé" },
+      {
+        type: "p",
+        text:
+          "Kimi Antonelli, qui avait dominé les trois séances d'essais libres, part 2e à 128 millièmes de son équipier. Dans leur dernière tentative, aucun des deux pilotes Mercedes n'a amélioré son temps. Le champion du monde n'a pas caché son agacement à la radio, mécontent de l'ordre de sortie choisi par son équipe : « Pourquoi vous m'avez envoyé en premier ? »",
+      },
+      {
+        type: "p",
+        text:
+          "Derrière, les McLaren se sont réveillées au bon moment. Oscar Piastri s'est d'abord emparé de la 3e place dans les dernières secondes, avant que Lando Norris ne la lui reprenne. Les deux voitures orange occuperont la deuxième ligne.",
+      },
+      { type: "h2", text: "La grille de départ" },
+      {
+        type: "list",
+        items: [
+          "1. George Russell (Mercedes) : 1'21\"695",
+          "2. Kimi Antonelli (Mercedes) : 1'21\"823",
+          "3. Lando Norris (McLaren) : 1'22\"175",
+          "4. Oscar Piastri (McLaren) : 1'22\"245",
+          "5. Isack Hadjar (Red Bull) : 1'22\"291",
+          "6. Max Verstappen (Red Bull) : 1'22\"332",
+          "7. Charles Leclerc (Ferrari) : 1'22\"955",
+          "8. Arvid Lindblad (Racing Bulls) : 1'23\"032",
+          "9. Lewis Hamilton (Ferrari) : 1'23\"108",
+          "10. Liam Lawson (Racing Bulls) : 1'23\"134",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Suivent, éliminés en Q2 : Oliver Bearman (11e), Pierre Gasly (12e), Gabriel Bortoleto (13e), Franco Colapinto (14e), Rafael Câmara (15e) et Nico Hülkenberg (16e). Puis, éliminés en Q1 : Carlos Sainz (17e), Alexander Albon (18e), Fernando Alonso (19e), Lance Stroll (20e), Valtteri Bottas (21e) et Sergio Pérez (22e). Les commissaires doivent encore se prononcer sur deux dossiers : le tour de retour au stand trop lent de Gasly et Colapinto, et un incident entre Bortoleto et Câmara. La grille pourrait donc encore évoluer.",
+      },
+      { type: "h2", text: "Verstappen 6e, la 2e place du championnat se complique" },
+      {
+        type: "p",
+        text:
+          "C'est le résultat le plus lourd de conséquences. Max Verstappen, battu par son équipier Isack Hadjar, s'élancera 6e. Or il comptait profiter de ce week-end pour verrouiller la place de vice-champion. Il compte 37 points d'avance sur Lewis Hamilton, et 40 sur George Russell et Lando Norris, à égalité.",
+      },
+      {
+        type: "standings",
+        title: "Championnat pilotes — la course au 2e rang (avant la course)",
+        rows: [
+          { position: 2, name: "Max Verstappen", team: "Red Bull · part 6e", points: 304, color: "#3671C6", highlight: true },
+          { position: 3, name: "Lewis Hamilton", team: "Ferrari · part 9e", points: 267, color: "#E8002D" },
+          { position: 4, name: "George Russell", team: "Mercedes · pole position", points: 264, color: "#27F4D2" },
+          { position: 5, name: "Lando Norris", team: "McLaren · part 3e", points: 264, color: "#FF8000" },
+        ],
+        note: "Écarts calculés par rapport à Max Verstappen. Kimi Antonelli (402 pts), déjà champion, n'est pas représenté.",
+      },
+      {
+        type: "p",
+        text:
+          "Pour s'assurer la 2e place dès dimanche soir, Verstappen doit repartir de Losail avec plus de 25 points d'avance sur chacun de ses poursuivants. À l'inverse, Russell et Norris restent en course pour Abou Dhabi s'ils marquent au moins 15 points de plus que lui, et Hamilton au moins 12. Avec Russell en pole et Norris en deuxième ligne, le scénario est loin d'être improbable : une victoire de Russell avec Verstappen 6e (8 points) suffirait à prolonger le suspense.",
+      },
+      { type: "h2", text: "Ferrari encore loin" },
+      {
+        type: "p",
+        text:
+          "Dans une semaine agitée en coulisses, Ferrari n'a pas trouvé de réconfort sur la piste. Leclerc (7e) et Hamilton (9e) concèdent plus d'une seconde à la pole et partiront derrière les Mercedes, les McLaren et les Red Bull. Pour Hamilton, 3e du championnat, ce résultat complique la défense de sa place face à Russell et Norris, partis bien devant lui.",
+      },
+      {
+        type: "p",
+        text:
+          "Avec la limite de 27 tours par train de pneus imposée par Pirelli, au moins deux arrêts au stand seront obligatoires. La stratégie et une éventuelle voiture de sécurité pourraient donc rebattre les cartes. Départ de la course dimanche à 17h00 (heure française), à suivre en direct sur F1 Actu.",
+      },
+    ],
+  },
+  {
     slug: "gp-qatar-2026-qualifications-q2",
     category: "Qualifications",
     title: "GP du Qatar, Q2 : Russell encore devant, Hadjar s'invite entre les Mercedes",
