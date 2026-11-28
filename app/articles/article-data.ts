@@ -50,6 +50,123 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "ferrari-leclerc-courtise-aston-martin",
+    category: "Coulisses",
+    title: "Tensions chez Ferrari : Leclerc courtisé par Aston Martin, la Scuderia garde le silence",
+    lead:
+      "Une semaine après l'accrochage entre ses deux pilotes à Las Vegas, Ferrari doit gérer une nouvelle rumeur : selon la presse italienne, Aston Martin serait prête à offrir environ 70 millions d'euros par an à Charles Leclerc. Ni la Scuderia, ni le pilote, ni son entourage n'ont réagi.",
+    cover: {
+      src: "/articles/ferrari-leclerc-aston-martin-rumeurs.jpg",
+      alt: "Charles Leclerc en combinaison Ferrari, sur un fond partagé entre le rouge Ferrari et le vert Aston Martin",
+      credit: "Visuel F1 Actu",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-11-28",
+    tags: ["Ferrari", "Charles Leclerc", "Lewis Hamilton", "Aston Martin", "Mercato", "Saison 2026"],
+    related: {
+      drivers: ["charles-leclerc", "lewis-hamilton", "fernando-alonso"],
+      teams: ["ferrari", "aston-martin"],
+      circuits: ["doha"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "L'info vient d'Italie. Selon le quotidien turinois Tuttosport, Nicolas Todt, le manager de Charles Leclerc, aurait pris contact avec Aston Martin. L'écurie de Silverstone verrait dans le Monégasque le successeur idéal de Fernando Alonso, 45 ans, lorsque l'Espagnol prendra sa retraite. À la clé, selon le journal : un salaire de l'ordre de 70 millions d'euros par an, et la perspective de travailler avec Adrian Newey.",
+      },
+      {
+        type: "keyFigures",
+        title: "Le dossier en chiffres",
+        items: [
+          { value: "70 M€", label: "par an, l'offre prêtée à Aston Martin" },
+          { value: "2030", label: "fin du contrat de Leclerc chez Ferrari" },
+          { value: "7", label: "points pour Aston Martin en 2026" },
+          { value: "0", label: "réaction officielle de Ferrari" },
+        ],
+      },
+      { type: "h2", text: "Une rumeur, pas encore un dossier" },
+      {
+        type: "p",
+        text:
+          "Il faut garder la tête froide : à ce stade, il s'agit d'une information de presse, que personne n'a confirmée. Leclerc a prolongé son contrat avec Ferrari jusqu'en 2030 et Alonso est engagé chez Aston Martin au moins pour la saison 2027. Un éventuel transfert ne pourrait donc pas intervenir avant 2028, et supposerait une sortie anticipée du contrat avec la Scuderia.",
+      },
+      {
+        type: "p",
+        text:
+          "Interrogée, Aston Martin s'en est tenue à sa ligne habituelle. Ferrari, Leclerc et Nicolas Todt n'ont fait aucun commentaire.",
+      },
+      {
+        type: "quote",
+        text:
+          "Nous sommes régulièrement approchés par des pilotes qui souhaitent rejoindre Aston Martin Aramco, mais conformément à notre politique, nous ne commentons pas les rumeurs et les spéculations.",
+        author: "Aston Martin",
+      },
+      {
+        type: "p",
+        text:
+          "Sur le papier, le pari serait audacieux : Aston Martin est avant-dernière du championnat constructeurs avec 7 points, tous marqués par Alonso. Mais l'écurie mise sur le long terme, avec Adrian Newey aux commandes du projet technique, et une offre de ce niveau montre à quel point elle veut un pilote de premier plan.",
+      },
+      { type: "h2", text: "Las Vegas, la goutte d'eau" },
+      {
+        type: "p",
+        text:
+          "La rumeur tombe au pire moment pour Ferrari. Dimanche dernier à Las Vegas, au 38e tour, Leclerc a tenté de dépasser Lewis Hamilton par l'intérieur au virage 7. Contact, tête-à-queue du Britannique : les commissaires ont jugé que Leclerc venait de trop loin et lui ont infligé une pénalité de 10 secondes. Bilan : Hamilton 7e, Leclerc 10e, seulement 7 points pour la Scuderia.",
+      },
+      {
+        type: "p",
+        text:
+          "Quelques tours plus tôt, Leclerc avait pourtant prévenu à la radio : « Attention à ne pas trop serrer, ça ne va pas bien finir. » Après la course, il a reconnu son erreur au micro de Sky Sports : « Je me suis senti assez gêné pour l'équipe. J'ai probablement sous-estimé ce que Lewis voyait à ce moment-là. »",
+      },
+      { type: "h2", text: "Vasseur hausse le ton" },
+      {
+        type: "p",
+        text:
+          "Si Ferrari se tait sur le dossier Aston Martin, Frédéric Vasseur a été beaucoup plus bavard sur le cas de ses pilotes. Le directeur de l'équipe n'a pas caché sa colère après Las Vegas.",
+      },
+      {
+        type: "quote",
+        text:
+          "Pour la deuxième fois en trois courses, quelque chose d'inacceptable s'est produit entre nos pilotes, et cela ne peut pas continuer.",
+        author: "Frédéric Vasseur, directeur de Ferrari",
+      },
+      {
+        type: "list",
+        items: [
+          "Sur le fond : « C'est un manque de respect pour l'équipe, pour les sponsors. »",
+          "Sur sa discussion avec Leclerc après la course : « Ce n'était pas une discussion, c'est moi qui ai parlé ! »",
+          "Sur la suite : « Charles sait qu'il a fait une erreur et il s'est excusé, mais ça ne change pas le résultat. »",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Le malaise ne date pas d'hier. Au Mexique, début novembre, les deux pilotes s'étaient déjà disputé la tête dès le premier tour, Hamilton parti de la pole et Leclerc 3e sur la grille. Max Verstappen en avait profité pour s'imposer. Hamilton avait ensuite critiqué l'approche « ça passe ou ça casse » de son équipier, et Vasseur avait réuni ses deux pilotes au Brésil pour crever l'abcès.",
+      },
+      { type: "h2", text: "À Losail, Hamilton veut calmer le jeu" },
+      {
+        type: "p",
+        text:
+          "Ce samedi au Qatar, c'est Hamilton qui a pris la parole. Le septuple champion du monde assure que les deux hommes se sont reparlé sur place et que la situation est moins tendue qu'il n'y paraît.",
+      },
+      {
+        type: "quote",
+        text:
+          "Charles et moi nous sommes posés un peu plus tôt pour discuter, et je pense qu'à l'avenir, tout peut bien se passer. C'est évidemment intense en coulisses, mais vu de l'extérieur, ça paraît bien plus intense que ça ne l'est vraiment.",
+        author: "Lewis Hamilton",
+      },
+      {
+        type: "p",
+        text:
+          "Il a aussi précisé que les deux pilotes restaient « libres de se battre » en piste. Reste à voir si cette trêve tiendra jusqu'à Abou Dhabi. Ferrari, 2e du championnat constructeurs avec 517 points, a une place à défendre. En essais libres 3, Leclerc a signé le 5e temps et Hamilton le 9e.",
+      },
+      {
+        type: "p",
+        text:
+          "Quant au dossier Aston Martin, il risque de suivre Leclerc tout l'hiver. Tant que ni Ferrari ni le pilote ne s'exprimeront, la rumeur continuera de grossir. Résultats et classements du Grand Prix du Qatar sont à suivre en direct sur F1 Actu.",
+      },
+    ],
+  },
+  {
     slug: "gp-qatar-2026-enjeux",
     category: "Avant-course",
     title: "GP du Qatar : Verstappen vise la 2e place, Red Bull et McLaren au coude-à-coude",
