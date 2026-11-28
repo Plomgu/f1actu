@@ -50,6 +50,201 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "pirelli-qatar-usure-pneus-alerte",
+    category: "Technique",
+    title: "Pneus usés à 100 % en 15 tours : l'alerte Pirelli qui peut tout changer dimanche au Qatar",
+    lead:
+      "Les essais libres de Losail ont réservé une mauvaise surprise à Pirelli : des pneus déjà usés à 100 % par endroits après seulement 15 tours. La limite de 27 tours par train de pneus pourrait être revue avant la course, et la stratégie de dimanche s'annonce plus ouverte que jamais.",
+    cover: {
+      src: "/articles/pirelli-qatar-usure-pneus.jpg",
+      alt: "Trois pneus de Formule 1 à bandes blanche, rouge et jaune devant le tracé du circuit de Losail",
+      credit: "Visuel F1 Actu",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-11-28",
+    tags: ["GP du Qatar", "Pirelli", "Pneus", "Stratégie", "Saison 2026"],
+    related: {
+      circuits: ["doha"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Losail a encore frappé. Comme presque chaque année depuis son arrivée au calendrier, le circuit qatari met les pneus à rude épreuve. Après les essais libres de vendredi, Simone Berra, l'ingénieur en chef de Pirelli, n'a pas caché sa surprise : l'usure est plus forte que prévu, et certains pneus ont atteint leurs limites bien avant la fin d'un relais normal.",
+      },
+      {
+        type: "quote",
+        text:
+          "Nous avons deux zones de forte usure, et nous avons déjà vu des cas d'usure à 100 % pendant les roulages avec beaucoup d'essence, après 15 tours.",
+        author: "Simone Berra, ingénieur en chef de Pirelli",
+      },
+      {
+        type: "keyFigures",
+        title: "Les pneus au Qatar",
+        items: [
+          { value: "27", label: "tours maximum par train de pneus" },
+          { value: "57", label: "tours de course dimanche" },
+          { value: "2", label: "arrêts au stand obligatoires au minimum" },
+          { value: "29 psi", label: "pression minimale à l'avant, record de la saison" },
+        ],
+      },
+      { type: "h2", text: "Ce que signifie « 100 % d'usure »" },
+      {
+        type: "p",
+        text:
+          "Attention aux raccourcis : cela ne veut pas dire que les pneus entiers étaient détruits. L'usure atteint 100 % à des endroits précis : l'épaule intérieure et l'extrême bord extérieur de la bande de roulement, là où les longues courbes rapides de Losail concentrent les efforts. Dans ces zones, il ne reste alors plus de gomme à user.",
+      },
+      {
+        type: "p",
+        text:
+          "S'y ajoute le graining, ces petits rouleaux de gomme qui se forment en surface et dégradent l'adhérence. Il touche les trois mélanges apportés par Pirelli : le C1 (dur), le C2 (medium) et le C3 (tendre), soit la gamme la plus dure du manufacturier. Le C1 résiste un peu mieux, mais le C2 et le C3 souffrent d'un graining modéré à fort, ce qui accélère encore l'usure.",
+      },
+      { type: "h2", text: "La limite de 27 tours sur la sellette" },
+      {
+        type: "p",
+        text:
+          "Pour 2026, Pirelli avait fixé à 27 tours la durée maximale d'utilisation de chaque train de pneus, contre 25 l'an dernier. Le manufacturier justifiait cette hausse par des voitures moins lourdes en appui et une structure de pneu renforcée. Le compteur est cumulatif sur tout le week-end : les tours faits en essais et en qualifications comptent, tout comme ceux effectués derrière la voiture de sécurité. Seuls les tours de mise en grille, le tour de formation et le tour de retour après le drapeau à damier sont exclus.",
+      },
+      {
+        type: "p",
+        text:
+          "Après les constats de vendredi, Pirelli analyse en laboratoire les trains utilisés en essais. Le verdict dépendra de l'intégrité de la structure : « Si nous ne constatons aucun problème d'intégrité, nous garderons les 27 tours », a expliqué Simone Berra. Dans le cas contraire, la limite pourrait être abaissée, ou les pressions minimales relevées.",
+      },
+      {
+        type: "p",
+        text:
+          "Cette seconde option ne l'enchante pas : avec 29 psi à l'avant, les pressions sont déjà les plus élevées de la saison. Les augmenter encore concentrerait l'usure sur une zone plus étroite du pneu. Des coupures causées par les graviers lors des sorties de piste ont aussi été relevées en profondeur dans la structure, un autre point surveillé de près.",
+      },
+      { type: "h2", text: "19, 19, 19 : la stratégie idéale selon Pirelli" },
+      {
+        type: "p",
+        text:
+          "Avec 57 tours à couvrir et 27 tours maximum par train, au moins deux arrêts sont obligatoires. Mais selon les simulations de Pirelli, l'idéal n'est pas de pousser chaque relais jusqu'à la limite : au-delà d'un certain point, les pneus perdent environ deux dixièmes par tour. La stratégie optimale serait donc trois relais égaux de 19 tours.",
+      },
+      {
+        type: "list",
+        items: [
+          "Les qualifications comptent : chaque tour fait samedi sur un train réutilisé dimanche réduit d'autant sa durée de vie en course.",
+          "Une voiture de sécurité peut tout bouleverser. Sortie tôt, elle pousserait les équipes à s'arrêter dans la foulée, puis encore deux fois : « Un arrêt pour la voiture de sécurité et deux plus tard, au lieu d'un seul », résume Simone Berra.",
+          "Le passage par les stands coûte cher à Losail, environ 26,5 secondes : un arrêt mal placé peut ruiner une course.",
+          "L'an dernier, McLaren avait été la seule équipe à ne pas s'arrêter sous la voiture de sécurité du 7e tour. Un choix qui lui avait coûté très cher.",
+        ],
+      },
+      { type: "h2", text: "Losail, un casse-tête récurrent" },
+      {
+        type: "p",
+        text:
+          "Le circuit n'en est pas à son premier épisode. En 2021, pour la première édition, plusieurs crevaisons avaient marqué la course. En 2023, les vibreurs agressifs entaillaient les flancs : Pirelli avait imposé une limite de 18 tours, et la course s'était jouée sur trois arrêts. Les vibreurs ont depuis été adoucis. Sans limite en 2024, l'usure avait de nouveau dépassé le seuil de confort de Pirelli, d'où le retour d'une limite à 25 tours en 2025, puis 27 cette année.",
+      },
+      {
+        type: "p",
+        text:
+          "Pour un championnat dont les dernières batailles se jouent à quelques points, cette incertitude tombe mal ou à pic, selon le point de vue. Une décision de Pirelli est attendue avant la course, dimanche à 17h00 (heure française). Suivez toutes les infos du Grand Prix du Qatar en direct sur F1 Actu.",
+      },
+    ],
+  },
+  {
+    slug: "fia-gel-moteurs-2028-retour-v8-2030",
+    category: "Règlement",
+    title: "Gel des moteurs en 2028, retour du V8 en 2030 : la FIA fixe le calendrier",
+    lead:
+      "La FIA a dévoilé les grandes étapes de la transition vers les moteurs V8 attendus en 2030. Le développement des V6 hybrides actuels sera gelé à la mi-2028, et les essais au banc des futurs V8 seront strictement encadrés. Le cadre final doit encore être validé en décembre.",
+    cover: {
+      src: "/articles/fia-gel-moteurs-v8-2030.jpg",
+      alt: "Schéma technique d'un moteur en V, façon plan d'ingénieur",
+      credit: "Visuel F1 Actu",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-11-28",
+    tags: ["FIA", "Moteurs", "V8", "Règlement 2030", "Honda", "Mercedes"],
+    related: {
+      teams: ["mercedes", "ferrari", "redbull", "audi", "aston-martin", "cadillac", "mclaren", "williams", "alpine"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "La Formule 1 n'a pas fini sa première saison avec les nouveaux V6 hybrides qu'elle prépare déjà la suivante. Lors du week-end de Las Vegas, la FIA a annoncé un accord de principe unanime des motoristes pour le retour des V8 en 2030. Cette semaine, Nikolas Tombazis, son directeur des monoplaces, a précisé dans un entretien à Motorsport.com comment la transition sera organisée.",
+      },
+      {
+        type: "keyFigures",
+        title: "Les dates clés",
+        items: [
+          { value: "1er oct. 2027", label: "premiers essais au banc sur un monocylindre V8" },
+          { value: "Mi-2028", label: "gel du développement des V6 actuels" },
+          { value: "1er juil. 2028", label: "premiers essais du V8 complet au banc" },
+          { value: "2030", label: "arrivée des V8 en course" },
+        ],
+      },
+      { type: "h2", text: "Un gel à la mi-2028" },
+      {
+        type: "p",
+        text:
+          "Première décision : le développement des moteurs actuels s'arrêtera en cours de saison 2028. Selon Motorsport.com, le gel interviendrait à partir de la 13e manche du championnat, soit autour du 1er juillet. Après cette date, les motoristes ne pourront plus apporter que des évolutions de fiabilité, sans gain de performance.",
+      },
+      {
+        type: "quote",
+        text:
+          "Nous voulons geler la génération actuelle de moteurs à partir d'un certain point. Ce sera à la mi-2028.",
+        author: "Nikolas Tombazis, directeur des monoplaces de la FIA",
+      },
+      {
+        type: "p",
+        text:
+          "L'objectif est double. D'abord, éviter que les constructeurs financent deux programmes moteurs en parallèle pendant des années. Ensuite, empêcher les motoristes les plus en forme aujourd'hui de prendre de l'avance en basculant tôt sur le V8, pendant que les autres sont encore occupés à combler leur retard sur le V6.",
+      },
+      {
+        type: "quote",
+        text:
+          "Nous ne voulons pas que quelqu'un soit gelé alors qu'il est loin derrière.",
+        author: "Nikolas Tombazis",
+      },
+      { type: "h2", text: "Honda et Aston Martin dans le viseur" },
+      {
+        type: "p",
+        text:
+          "Sans le nommer, la FIA pense notamment à Honda. Le moteur japonais a eu du mal en 2026, et Aston Martin, son équipe partenaire, n'a inscrit que 7 points cette saison. Avec un gel à la mi-2028, Honda dispose de moins de deux ans pour combler son retard, faute de quoi il restera bloqué avec un moteur moins performant jusqu'à la fin de l'ère V6.",
+      },
+      {
+        type: "p",
+        text:
+          "Pour aider les retardataires, la F1 dispose d'un mécanisme de rattrapage, l'ADUO, qui autorise des développements supplémentaires aux motoristes trop en retrait. Mais son fonctionnement d'ici au gel n'est pas encore tranché. « Nous sommes un peu en retard sur l'ADUO », a reconnu Nikolas Tombazis.",
+      },
+      { type: "h2", text: "Des essais V8 très encadrés" },
+      {
+        type: "list",
+        items: [
+          "Avant le 1er octobre 2027 : aucun essai au banc sur le futur V8, même sur un seul cylindre.",
+          "Du 1er octobre 2027 au 1er juillet 2028 : essais autorisés sur un monocylindre uniquement.",
+          "À partir du 1er juillet 2028 : essais du V8 complet au banc, au moment même où le développement des V6 s'arrête.",
+          "Les nouveaux motoristes sont exemptés de ces restrictions. General Motors pourra ainsi commencer plus tôt son travail de simulation.",
+        ],
+      },
+      { type: "h2", text: "À quoi ressemblera le V8 de 2030" },
+      {
+        type: "p",
+        text:
+          "Le futur moteur sera un V8 turbo de 2,1 litres, alimenté en carburants durables, avec une part électrique nettement réduite par rapport aux moteurs actuels. Le turbo était une condition posée par Audi. Six motoristes sont concernés : Mercedes, Ferrari, Red Bull Powertrains, Audi, Honda et General Motors.",
+      },
+      {
+        type: "p",
+        text:
+          "Autre piste révélée par Autosport : chaque motoriste ne pourrait plus fournir que deux équipes, la sienne comprise. Une mesure qui toucherait surtout Mercedes, qui équipe aujourd'hui McLaren, Williams et Alpine en plus de sa propre écurie : deux de ces trois clients devraient alors trouver un autre fournisseur.",
+      },
+      { type: "h2", text: "Rendez-vous en décembre" },
+      {
+        type: "p",
+        text:
+          "Rien n'est encore gravé dans le marbre. Le cadre réglementaire 2030, gel compris, doit être soumis au Conseil mondial du sport automobile de la FIA, qui se réunira à Shanghai en décembre. Le président de la FIA, Mohammed Ben Sulayem, a salué « une étape importante pour façonner l'avenir de la Formule 1 ».",
+      },
+      {
+        type: "p",
+        text:
+          "Pour les fans, la promesse est claire : un retour du son des V8 dans quatre saisons. Pour les motoristes, le compte à rebours a commencé, et le temps presse surtout pour ceux qui sont aujourd'hui à la traîne.",
+      },
+    ],
+  },
+  {
     slug: "ferrari-leclerc-courtise-aston-martin",
     category: "Coulisses",
     title: "Tensions chez Ferrari : Leclerc courtisé par Aston Martin, la Scuderia garde le silence",
