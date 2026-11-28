@@ -50,6 +50,100 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "gp-qatar-2026-qualifications-q2",
+    category: "Qualifications",
+    title: "GP du Qatar, Q2 : Russell encore devant, Hadjar s'invite entre les Mercedes",
+    lead:
+      "George Russell a de nouveau signé le meilleur temps en Q2, en 1'22\"079. Mais la surprise est venue d'Isack Hadjar, 2e et intercalé entre les deux Mercedes. Les Alpine, les Audi et les Haas sont éliminées avant la Q3.",
+    cover: {
+      src: "/articles/gp-qatar-2026-q2.jpg",
+      alt: "Isack Hadjar en combinaison Red Bull devant le tracé du circuit de Losail",
+      credit: "Visuel F1 Actu",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-11-28",
+    tags: ["GP du Qatar", "Qualifications", "Isack Hadjar", "George Russell", "Red Bull", "Saison 2026"],
+    related: {
+      drivers: [
+        "george-russell", "isack-hadjar", "kimi-antonelli", "max-verstappen", "liam-lawson", "arvid-lindblad",
+        "oliver-bearman", "pierre-gasly", "gabriel-bortoleto", "franco-colapinto", "nico-hulkenberg",
+      ],
+      teams: ["mercedes", "redbull", "rb", "alpine", "audi", "haas"],
+      circuits: ["doha"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Deuxième séance, même leader. George Russell a encore amélioré en Q2 avec un tour en 1'22\"079, près d'une demi-seconde plus rapide que son temps de Q1. Derrière lui en revanche, la hiérarchie a bougé : Isack Hadjar a brisé la série de doublés Mercedes en s'emparant de la 2e place, devant Kimi Antonelli.",
+      },
+      {
+        type: "keyFigures",
+        title: "La Q2 en chiffres",
+        items: [
+          { value: "1'22\"079", label: "meilleur temps, signé George Russell" },
+          { value: "0\"265", label: "d'écart entre Russell et Hadjar, 2e" },
+          { value: "1'23\"127", label: "temps de Lawson, 10e et dernier qualifié pour la Q3" },
+          { value: "0\"240", label: "d'avance de Lawson sur Bearman, 11e" },
+        ],
+      },
+      { type: "h2", text: "Hadjar casse la série Mercedes" },
+      {
+        type: "p",
+        text:
+          "Jusqu'ici, Mercedes avait occupé les deux premières places de toutes les séances du week-end. Hadjar y a mis fin dès son premier tour lancé en Q2, en 1'22\"344. Le Français devance Antonelli de 29 millièmes et son équipier Max Verstappen, 4e, de 91 millièmes. Antonelli, déjà assuré de sa place en Q3, est ressorti en fin de séance pour un simple tour de reconnaissance.",
+      },
+      {
+        type: "list",
+        items: [
+          "1. George Russell (Mercedes) : 1'22\"079",
+          "2. Isack Hadjar (Red Bull) : 1'22\"344",
+          "3. Kimi Antonelli (Mercedes) : 1'22\"373",
+          "4. Max Verstappen (Red Bull) : 1'22\"435",
+          "5. Lando Norris (McLaren) : 1'22\"540",
+          "6. Oscar Piastri (McLaren) : 1'22\"615",
+          "7. Charles Leclerc (Ferrari) : 1'23\"005",
+          "8. Arvid Lindblad (Racing Bulls) : 1'23\"071",
+          "9. Lewis Hamilton (Ferrari) : 1'23\"118",
+          "10. Liam Lawson (Racing Bulls) : 1'23\"127",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Un trio se détache : Mercedes, Red Bull et McLaren occupent les six premières places, à moins de six dixièmes. Ferrari est plus loin : Leclerc (7e) et Hamilton (9e) passent en Q3, mais à presque une seconde de Russell. Racing Bulls place ses deux voitures en Q3, Lindblad en améliorant dans son dernier tour, Lawson grâce à son premier temps, que personne n'est parvenu à battre.",
+      },
+      { type: "h2", text: "Alpine, Audi et Haas restent à quai" },
+      {
+        type: "p",
+        text:
+          "Les six éliminés étaient déjà dans la zone rouge après les premiers tours lancés, et aucun n'en est sorti. Oliver Bearman a gagné une place sous le drapeau à damier pour finir 11e, à 240 millièmes de la Q3.",
+      },
+      {
+        type: "list",
+        items: [
+          "11. Oliver Bearman (Haas) : 1'23\"367",
+          "12. Pierre Gasly (Alpine) : 1'23\"568",
+          "13. Gabriel Bortoleto (Audi) : 1'23\"654",
+          "14. Franco Colapinto (Alpine) : 1'23\"659",
+          "15. Rafael Câmara (Haas) : 1'23\"863",
+          "16. Nico Hülkenberg (Audi) : 1'23\"899",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Chez Alpine, la soirée pourrait encore se compliquer : Gasly et Colapinto font l'objet d'une enquête des commissaires pour ne pas avoir respecté le temps maximal sur leur tour de retour au stand. La décision n'était pas encore connue à l'issue de la Q2.",
+      },
+      { type: "h2", text: "Place à la Q3" },
+      {
+        type: "p",
+        text:
+          "Les dix qualifiés se disputent maintenant la pole position. Russell part favori, mais Hadjar et Red Bull ont montré qu'ils pouvaient bousculer Mercedes. Pour Verstappen, qui défend sa 2e place au championnat face notamment à Russell, la position sur la grille sera décisive avant la course de demain, à 17h00 (heure française). Le résultat de la Q3 et la grille de départ sont à suivre en direct sur F1 Actu.",
+      },
+    ],
+  },
+  {
     slug: "gp-qatar-2026-qualifications-q1",
     category: "Qualifications",
     title: "GP du Qatar, Q1 : Russell devant Antonelli, Williams, Aston Martin et Cadillac éliminées",
