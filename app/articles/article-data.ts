@@ -56,9 +56,9 @@ export const articles: Article[] = [
     lead:
       "Première ligne Mercedes, Verstappen 6e, pneus à surveiller et place de vice-champion en jeu : l'avant-dernière manche de la saison promet. Grille, stratégie, scénarios et horaires : voici tout ce qu'il faut savoir avant le départ, à 17h00.",
     cover: {
-      src: "/articles/gp-qatar-2026-avant-course.jpg",
-      alt: "Feux de départ de Formule 1 allumés devant le tracé du circuit de Losail",
-      credit: "Visuel F1 Actu",
+      src: "/articles/gp-qatar-2026-avant-course-photo.jpg",
+      alt: "George Russell au volant de sa Mercedes lors des qualifications du Grand Prix d'Italie 2025",
+      credit: "George Russell (Mercedes) au GP d'Italie 2025 · Photo : Eustace Bagge / Wikimedia Commons, licence CC BY 4.0, recadrée",
     },
     author: "La rédaction F1 Actu",
     publishedAt: "2026-11-29",
