@@ -50,6 +50,130 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "gp-qatar-2026-cles-de-la-course",
+    category: "Avant-course",
+    title: "GP du Qatar : les 5 clés d'une course sous haute tension",
+    lead:
+      "Première ligne Mercedes, Verstappen 6e, pneus à surveiller et place de vice-champion en jeu : l'avant-dernière manche de la saison promet. Grille, stratégie, scénarios et horaires : voici tout ce qu'il faut savoir avant le départ, à 17h00.",
+    cover: {
+      src: "/articles/gp-qatar-2026-avant-course.jpg",
+      alt: "Feux de départ de Formule 1 allumés devant le tracé du circuit de Losail",
+      credit: "Visuel F1 Actu",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-11-29",
+    tags: ["GP du Qatar", "Avant-course", "Stratégie", "Pirelli", "Max Verstappen", "George Russell", "Saison 2026"],
+    related: {
+      drivers: [
+        "george-russell", "kimi-antonelli", "lando-norris", "oscar-piastri", "isack-hadjar", "max-verstappen",
+        "charles-leclerc", "lewis-hamilton",
+      ],
+      teams: ["mercedes", "mclaren", "redbull", "ferrari", "haas"],
+      circuits: ["doha"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Le titre pilotes est attribué depuis Mexico, celui des constructeurs aussi. Mais le Grand Prix du Qatar, 22e et avant-dernière manche de la saison, a tout d'une course décisive. Derrière Kimi Antonelli, la place de vice-champion se joue entre quatre pilotes, Red Bull et McLaren se battent pour la 3e place chez les constructeurs, et les pneus pourraient faire basculer la soirée.",
+      },
+      {
+        type: "keyFigures",
+        title: "Avant le départ",
+        items: [
+          { value: "57", label: "tours au programme" },
+          { value: "27", label: "tours maximum par train de pneus" },
+          { value: "2", label: "arrêts au stand obligatoires au minimum" },
+          { value: "17h00", label: "heure du départ (heure française)" },
+        ],
+      },
+      { type: "h2", text: "1. Une première ligne Mercedes, un départ à hauts risques" },
+      {
+        type: "p",
+        text:
+          "George Russell s'élance de la pole position, devant Kimi Antonelli. Les deux pilotes Mercedes ont dominé tout le week-end, mais leur relation sera à surveiller au premier virage : Antonelli, le plus rapide des trois séances d'essais libres, n'a pas apprécié la stratégie de son équipe en qualifications. Derrière eux, les McLaren de Lando Norris et Oscar Piastri partent en deuxième ligne, prêtes à profiter du moindre accrochage.",
+      },
+      {
+        type: "list",
+        items: [
+          "1re ligne : George Russell (Mercedes), Kimi Antonelli (Mercedes)",
+          "2e ligne : Lando Norris (McLaren), Oscar Piastri (McLaren)",
+          "3e ligne : Isack Hadjar (Red Bull), Max Verstappen (Red Bull)",
+          "4e ligne : Charles Leclerc (Ferrari), Arvid Lindblad (Racing Bulls)",
+          "5e ligne : Lewis Hamilton (Ferrari), Liam Lawson (Racing Bulls)",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Seul changement après les qualifications : Rafael Câmara (Haas) a écopé d'une pénalité de trois places pour avoir gêné Gabriel Bortoleto et partira 18e. Nico Hülkenberg, Carlos Sainz et Alexander Albon gagnent chacun une place.",
+      },
+      { type: "h2", text: "2. Les pneus, l'inconnue numéro un" },
+      {
+        type: "p",
+        text:
+          "Pirelli a maintenu sa limite de 27 tours par train de pneus, malgré une usure plus forte que prévu en essais : des zones du pneu étaient déjà usées à 100 % après 15 tours. Sur 57 tours, au moins deux arrêts sont donc obligatoires. Selon les simulations de Pirelli, la stratégie idéale consiste en trois relais égaux de 19 tours, car au-delà les pneus perdent environ deux dixièmes par tour.",
+      },
+      {
+        type: "p",
+        text:
+          "Attention aussi aux tours effectués en qualifications : ils comptent dans le total de chaque train. Les équipes qui ont beaucoup roulé samedi auront moins de marge pour allonger leurs relais.",
+      },
+      { type: "h2", text: "3. La voiture de sécurité, le joker qui peut tout changer" },
+      {
+        type: "p",
+        text:
+          "À Losail, un passage par les stands coûte environ 26,5 secondes. Une voiture de sécurité, qui permet de s'arrêter en perdant beaucoup moins de temps, peut donc renverser la course. Si elle intervient tôt, les équipes devraient s'arrêter immédiatement, puis encore deux fois. L'an dernier, McLaren avait été la seule équipe à rester en piste sous la voiture de sécurité du 7e tour, et l'avait payé cher. Personne ne voudra refaire la même erreur.",
+      },
+      { type: "h2", text: "4. Verstappen et la 2e place du championnat" },
+      {
+        type: "p",
+        text:
+          "Parti 6e, Max Verstappen n'a pas la position idéale pour verrouiller la place de vice-champion. Il compte 37 points d'avance sur Lewis Hamilton et 40 sur George Russell et Lando Norris. Pour être assuré de la 2e place dès ce soir, il doit quitter Losail avec plus de 25 points d'avance sur chacun d'eux.",
+      },
+      {
+        type: "standings",
+        title: "Championnat pilotes — la course au 2e rang",
+        rows: [
+          { position: 2, name: "Max Verstappen", team: "Red Bull · part 6e", points: 304, color: "#3671C6", highlight: true },
+          { position: 3, name: "Lewis Hamilton", team: "Ferrari · part 9e", points: 267, color: "#E8002D" },
+          { position: 4, name: "George Russell", team: "Mercedes · pole position", points: 264, color: "#27F4D2" },
+          { position: 5, name: "Lando Norris", team: "McLaren · part 3e", points: 264, color: "#FF8000" },
+        ],
+        note: "Écarts calculés par rapport à Max Verstappen. Kimi Antonelli (402 pts), déjà champion, n'est pas représenté.",
+      },
+      {
+        type: "list",
+        items: [
+          "Russell ou Norris doivent marquer au moins 15 points de plus que Verstappen pour rester en course jusqu'à Abou Dhabi.",
+          "Hamilton doit en marquer au moins 12 de plus.",
+          "Si Russell (ou Norris) gagne, Verstappen doit finir au moins 4e pour être sacré vice-champion dès ce soir.",
+          "Avantage Verstappen : il s'est imposé à Losail en 2023, 2024 et 2025.",
+        ],
+      },
+      { type: "h2", text: "5. Les batailles des constructeurs" },
+      {
+        type: "p",
+        text:
+          "Mercedes est déjà championne, mais deux duels restent ouverts. Red Bull (440 points) ne compte que 9 points d'avance sur McLaren (431) pour la 3e place. Avec ses deux voitures en deuxième ligne, devant les deux Red Bull, McLaren a une vraie occasion de passer devant dès ce soir. Plus haut, Ferrari (517 points) garde 77 longueurs d'avance sur Red Bull pour la 2e place. La Scuderia sécurise cette position si elle ne concède pas 34 points ou plus aujourd'hui. Mais ses pilotes partent 7e et 9e, après une semaine marquée par les tensions internes.",
+      },
+      { type: "h2", text: "Les horaires" },
+      {
+        type: "list",
+        items: [
+          "Départ de la course : 17h00 (heure française), 19h00 à Doha.",
+          "Distance : 57 tours du circuit de Losail (5,419 km), soit environ 309 km.",
+          "Une course de nuit, sous les projecteurs.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Résultats, classements mis à jour et programme TV sont à retrouver en direct sur F1 Actu tout au long de la course.",
+      },
+    ],
+  },
+  {
     slug: "gp-qatar-2026-qualifications-pole-russell",
     category: "Qualifications",
     title: "GP du Qatar : Russell en pole devant Antonelli, Verstappen 6e, la lutte pour la 2e place relancée",
@@ -62,6 +186,7 @@ export const articles: Article[] = [
     },
     author: "La rédaction F1 Actu",
     publishedAt: "2026-11-28",
+    updatedAt: "2026-11-29",
     tags: ["GP du Qatar", "Qualifications", "Pole position", "George Russell", "Kimi Antonelli", "Max Verstappen", "Saison 2026"],
     related: {
       drivers: [
@@ -117,7 +242,7 @@ export const articles: Article[] = [
       {
         type: "p",
         text:
-          "Suivent, éliminés en Q2 : Oliver Bearman (11e), Pierre Gasly (12e), Gabriel Bortoleto (13e), Franco Colapinto (14e), Rafael Câmara (15e) et Nico Hülkenberg (16e). Puis, éliminés en Q1 : Carlos Sainz (17e), Alexander Albon (18e), Fernando Alonso (19e), Lance Stroll (20e), Valtteri Bottas (21e) et Sergio Pérez (22e). Les commissaires doivent encore se prononcer sur deux dossiers : le tour de retour au stand trop lent de Gasly et Colapinto, et un incident entre Bortoleto et Câmara. La grille pourrait donc encore évoluer.",
+          "Suivent, éliminés en Q2 : Oliver Bearman (11e), Pierre Gasly (12e), Gabriel Bortoleto (13e), Franco Colapinto (14e), Rafael Câmara (15e) et Nico Hülkenberg (16e). Puis, éliminés en Q1 : Carlos Sainz (17e), Alexander Albon (18e), Fernando Alonso (19e), Lance Stroll (20e), Valtteri Bottas (21e) et Sergio Pérez (22e). Mise à jour : Rafael Câmara a reçu une pénalité de trois places sur la grille pour avoir gêné Gabriel Bortoleto en Q2. Il s'élancera 18e, et Hülkenberg, Sainz et Albon gagnent chacun une place. Sergio Pérez purge une pénalité de cinq places héritée de Las Vegas, sans effet puisqu'il partait déjà dernier.",
       },
       { type: "h2", text: "Verstappen 6e, la 2e place du championnat se complique" },
       {
