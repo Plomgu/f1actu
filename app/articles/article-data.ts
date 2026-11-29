@@ -50,6 +50,224 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "gp-qatar-2026-course-antonelli-verstappen-vice-champion",
+    category: "Course",
+    title: "Antonelli intouchable à Losail, Verstappen sauve sa 2e place : ce qu'il faut retenir du GP du Qatar",
+    lead:
+      "Kimi Antonelli a signé à Losail sa dixième victoire de la saison, devant George Russell, freiné par des dégâts sur sa Mercedes. Quatrième, Max Verstappen s'assure la place de vice-champion à une course de la fin. Chez les constructeurs, Red Bull et McLaren sont désormais à égalité parfaite.",
+    cover: {
+      src: "/articles/gp-qatar-2026-course-antonelli.jpg",
+      alt: "La Mercedes n°12 de Kimi Antonelli en piste",
+      credit: "Kimi Antonelli (Mercedes) au GP d'Italie 2025 · Photo : Eustace Bagge / Wikimedia Commons, licence CC BY 4.0, recadrée",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-11-29",
+    tags: ["GP du Qatar", "Course", "Kimi Antonelli", "Max Verstappen", "George Russell", "Mercedes", "Saison 2026"],
+    related: {
+      drivers: [
+        "kimi-antonelli", "george-russell", "oscar-piastri", "max-verstappen", "lando-norris", "lewis-hamilton",
+        "charles-leclerc", "isack-hadjar", "arvid-lindblad", "fernando-alonso", "lance-stroll",
+      ],
+      teams: ["mercedes", "mclaren", "redbull", "ferrari", "aston-martin", "rb"],
+      circuits: ["doha"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Parti 2e, Kimi Antonelli a remporté le Grand Prix du Qatar avec plus de 31 secondes d'avance sur son équipier George Russell, parti de la pole. C'est la dixième victoire de la saison pour le champion du monde, et un nouveau doublé pour Mercedes. Oscar Piastri complète le podium devant Max Verstappen, Lando Norris, Lewis Hamilton et Charles Leclerc.",
+      },
+      {
+        type: "keyFigures",
+        title: "La course en chiffres",
+        items: [
+          { value: "10", label: "victoires cette saison pour Antonelli" },
+          { value: "31\"476", label: "d'avance sur Russell à l'arrivée" },
+          { value: "34", label: "points d'avance pour Verstappen au 2e rang, 25 encore en jeu" },
+          { value: "456", label: "points pour Red Bull comme pour McLaren" },
+        ],
+      },
+      { type: "h2", text: "Un duel Mercedes qui a tourné court" },
+      {
+        type: "p",
+        text:
+          "Russell a pris un bon départ et a gardé la tête au premier virage, devant Antonelli et Piastri. Dès le 4e tour, Antonelli est passé à l'attaque. Russell a refermé la porte, puis a lâché à la radio : « Un peu différent de la réunion de ce matin, mais dites-moi comment vous voulez qu'on se batte. » Toto Wolff a dû calmer le jeu : « George, ça suffit de se battre. »",
+      },
+      {
+        type: "p",
+        text:
+          "Le duel a vite été faussé. Dès le 2e tour, Russell a récupéré dans le fond plat de sa Mercedes des débris laissés par la sortie de piste d'Arvid Lindblad au premier tour. Les dégâts aérodynamiques l'ont handicapé toute la course. Au 35e tour, son deuxième arrêt a duré plus de dix secondes, le temps de retirer une partie des débris. Antonelli, qui s'arrêtait le tour suivant, est ressorti largement en tête. Il a même proposé de rendre la place à la fin : « Dites-moi si vous voulez que je le laisse passer à la fin. » L'équipe n'a pas donné suite.",
+      },
+      {
+        type: "quote",
+        text:
+          "La voiture était incroyable, et le rythme en course tout simplement hallucinant, surtout en air libre. J'ai de la peine pour George, il avait pas mal de dégâts.",
+        author: "Kimi Antonelli",
+      },
+      { type: "h2", text: "Verstappen vice-champion, Piastri sur le podium" },
+      {
+        type: "p",
+        text:
+          "Parti 6e, Max Verstappen a gagné une place au départ, puis une autre quand Isack Hadjar, touché à l'aileron avant, l'a laissé passer. Il a ensuite tourné dans le sillage d'Oscar Piastri, sans parvenir à lui prendre la 3e place. Peu importe : avec 12 points, il compte désormais 34 longueurs d'avance sur Russell alors qu'il n'en reste que 25 à distribuer. La place de vice-champion lui est acquise.",
+      },
+      {
+        type: "p",
+        text:
+          "Lando Norris, lui, a raté son départ depuis la 3e place : il en a perdu trois dès le premier tour, au profit de Piastri et des deux Red Bull. Il n'a ensuite jamais pu revenir au contact de Verstappen et termine 5e.",
+      },
+      { type: "h2", text: "La voiture virtuelle de sécurité, tournant de la course" },
+      {
+        type: "p",
+        text:
+          "Au 11e tour, la direction de course a déployé une voiture de sécurité virtuelle pour dégager les débris du panneau percuté par Lindblad. La plupart des leaders en ont profité pour s'arrêter, dont les deux Mercedes, qui se sont arrêtées l'une derrière l'autre. Ferrari, elle, est restée en piste : Leclerc et Hamilton se sont retrouvés brièvement en tête, avant d'être doublés par Russell aux 13e et 14e tours.",
+      },
+      {
+        type: "p",
+        text:
+          "Le pari n'a pas payé. Au 16e tour, l'arrêt de Leclerc a duré une dizaine de secondes de trop à cause d'un problème de roue, et l'a fait plonger au 13e rang. Les deux Ferrari ont fini 6e et 7e, Leclerc ayant reçu la consigne de rester derrière Hamilton dans les derniers tours. Pour le reste, la limite de 27 tours par train de pneus imposée par Pirelli a été respectée sans incident : tous les pilotes de tête se sont arrêtés deux fois.",
+      },
+      { type: "h2", text: "Trois abandons" },
+      {
+        type: "list",
+        items: [
+          "Arvid Lindblad (Racing Bulls) : sorti dans les graviers au premier tour alors qu'il était roue dans roue avec Liam Lawson, il a abandonné avec un fond plat endommagé.",
+          "Lance Stroll (Aston Martin) : gêné par des douleurs au dos tout le week-end, il a perdu 20 secondes lors d'un arrêt au stand, puis l'équipe a retiré sa voiture. Les commissaires enquêtent après la course sur un possible relâchement dangereux au stand.",
+          "Fernando Alonso (Aston Martin) : contraint à l'abandon au 37e tour par un problème de batterie.",
+        ],
+      },
+      { type: "h2", text: "Le classement" },
+      {
+        type: "list",
+        items: [
+          "1. Kimi Antonelli (Mercedes)",
+          "2. George Russell (Mercedes) : +31\"476",
+          "3. Oscar Piastri (McLaren) : +33\"017",
+          "4. Max Verstappen (Red Bull) : +34\"254",
+          "5. Lando Norris (McLaren) : +39\"131",
+          "6. Lewis Hamilton (Ferrari) : +57\"518",
+          "7. Charles Leclerc (Ferrari) : +58\"001",
+          "8. Isack Hadjar (Red Bull) : +59\"323",
+          "9. Liam Lawson (Racing Bulls) : à 1 tour",
+          "10. Gabriel Bortoleto (Audi) : à 1 tour",
+        ],
+      },
+      {
+        type: "standings",
+        title: "Championnat pilotes après le GP du Qatar",
+        rows: [
+          { position: 1, name: "Kimi Antonelli", team: "Mercedes · champion", points: 427, color: "#27F4D2" },
+          { position: 2, name: "Max Verstappen", team: "Red Bull · 2e place assurée", points: 316, color: "#3671C6", highlight: true },
+          { position: 3, name: "George Russell", team: "Mercedes", points: 282, color: "#27F4D2" },
+          { position: 4, name: "Lewis Hamilton", team: "Ferrari", points: 275, color: "#E8002D" },
+          { position: 5, name: "Lando Norris", team: "McLaren", points: 274, color: "#FF8000" },
+          { position: 6, name: "Charles Leclerc", team: "Ferrari", points: 256, color: "#E8002D" },
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Chez les constructeurs, Ferrari (531 points) s'assure la 2e place. Mais derrière, McLaren a refait tout son retard : avec 25 points contre 16 pour Red Bull, l'écurie de Woking revient à égalité parfaite, 456 points partout. Tout se jouera à Abou Dhabi, le 6 décembre, pour la dernière manche de la saison. Résultats et classements complets sont à retrouver sur F1 Actu.",
+      },
+    ],
+  },
+  {
+    slug: "red-bull-mclaren-egalite-abou-dhabi",
+    category: "Championnat",
+    title: "456 partout : Red Bull et McLaren à égalité parfaite, tout se jouera à Abou Dhabi",
+    lead:
+      "Grâce à son podium et à sa 5e place au Qatar, McLaren a effacé ses 9 points de retard sur Red Bull. Les deux équipes abordent la dernière course de la saison à égalité stricte pour la 3e place des constructeurs. Chez les pilotes, la 3e place se joue aussi en moins de 10 points entre Russell, Hamilton et Norris.",
+    cover: {
+      src: "/articles/red-bull-mclaren-egalite-abou-dhabi.jpg",
+      alt: "Une Red Bull et une McLaren en piste, l'une au-dessus de l'autre",
+      credit:
+        "Max Verstappen (Red Bull) et Oscar Piastri (McLaren) au GP d'Italie 2025 · Photos : Eustace Bagge / Wikimedia Commons, licence CC BY 4.0, recadrées et assemblées",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-11-29",
+    tags: ["Championnat", "Red Bull", "McLaren", "Abou Dhabi", "Saison 2026"],
+    related: {
+      drivers: ["max-verstappen", "isack-hadjar", "lando-norris", "oscar-piastri", "george-russell", "lewis-hamilton"],
+      teams: ["redbull", "mclaren", "mercedes", "ferrari"],
+      circuits: ["yas-marina"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Après Las Vegas, Red Bull ne comptait plus que 9 points d'avance. Ce soir à Losail, McLaren a fini le travail : Oscar Piastri 3e et Lando Norris 5e ont rapporté 25 points, contre 16 pour Red Bull (Verstappen 4e, Hadjar 8e). Résultat : 456 points chacun à une course de la fin.",
+      },
+      {
+        type: "keyFigures",
+        title: "Avant la finale",
+        items: [
+          { value: "456", label: "points pour Red Bull comme pour McLaren" },
+          { value: "43", label: "points maximum par équipe à Abou Dhabi" },
+          { value: "4 – 3", label: "victoires cette saison : avantage Red Bull" },
+          { value: "8", label: "points entre Russell (3e) et Norris (5e) chez les pilotes" },
+        ],
+      },
+      { type: "h2", text: "La règle est simple : le meilleur gagne" },
+      {
+        type: "p",
+        text:
+          "Pas de calcul compliqué : l'équipe qui marquera le plus de points à Abou Dhabi terminera 3e du championnat constructeurs. En cas de nouvelle égalité, c'est le nombre de victoires dans la saison qui départage. Red Bull en compte quatre, toutes signées Verstappen, contre trois pour McLaren. Pour passer devant, McLaren doit donc marquer strictement plus de points que sa rivale, ou gagner la course pour revenir à égalité de victoires.",
+      },
+      {
+        type: "standings",
+        title: "Championnat constructeurs après le GP du Qatar",
+        gapFrom: "previous",
+        rows: [
+          { position: 1, name: "Mercedes", team: "Champion", points: 709, color: "#27F4D2" },
+          { position: 2, name: "Ferrari", team: "2e place assurée", points: 531, color: "#E8002D" },
+          { position: 3, name: "Red Bull Racing", team: "4 victoires", points: 456, color: "#3671C6", highlight: true },
+          { position: 4, name: "McLaren", team: "3 victoires", points: 456, color: "#FF8000", highlight: true },
+        ],
+      },
+      { type: "h2", text: "Un pilote contre deux" },
+      {
+        type: "p",
+        text:
+          "Les deux équipes n'ont pas construit leur total de la même façon. Chez Red Bull, Max Verstappen a inscrit 316 des 456 points, soit près de 70 %. Isack Hadjar n'en compte que 140. McLaren, à l'inverse, s'appuie sur deux pilotes capables de marquer gros : 274 points pour Norris, 182 pour Piastri.",
+      },
+      {
+        type: "p",
+        text:
+          "C'est tout l'enjeu d'Abou Dhabi. Une victoire de Verstappen rapporte 25 points, un double podium de McLaren derrière lui en rapporte 33. Dans ce scénario, Red Bull ne garderait la 3e place que si Hadjar termine 6e ou mieux. Une course difficile pour le second pilote pourrait donc tout faire basculer. Et la dynamique est du côté de McLaren : sur les deux dernières courses, l'équipe a marqué 58 points contre 41 pour Red Bull.",
+      },
+      {
+        type: "quote",
+        text:
+          "Avec deux voitures capables de jouer le podium, McLaren a l'avantage du nombre. Avec Verstappen, Red Bull a l'avantage du talent. À Abou Dhabi, il n'y aura pas de deuxième chance.",
+      },
+      { type: "h2", text: "Yas Marina, un terrain connu" },
+      {
+        type: "p",
+        text:
+          "Le circuit de Yas Marina réussit bien à Verstappen, vainqueur à Abou Dhabi en 2021, 2022, 2023 et 2025. Norris s'y est imposé en 2024. Mais cette saison, avec les nouvelles voitures et les nouveaux moteurs, l'histoire récente compte moins que la forme du moment.",
+      },
+      { type: "h2", text: "Chez les pilotes, la 3e place aussi en jeu" },
+      {
+        type: "p",
+        text:
+          "Antonelli est champion, Verstappen vice-champion. Mais la dernière marche du podium du championnat reste à attribuer. George Russell la tient avec 282 points, devant Lewis Hamilton (275) et Lando Norris (274). Charles Leclerc (256) ne peut plus les rejoindre.",
+      },
+      {
+        type: "list",
+        items: [
+          "Russell doit simplement rester devant ses deux rivaux à l'arrivée pour garder sa 3e place, ou limiter les dégâts s'il finit derrière eux.",
+          "Hamilton, à 7 points, doit terminer devant Russell avec un écart suffisant : une victoire avec Russell 3e ou plus loin suffirait, par exemple.",
+          "Norris, à 8 points, est dans la même situation, avec en plus un point de retard sur Hamilton.",
+          "Avec 25 points maximum par pilote, un abandon de Russell rouvrirait complètement la lutte.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Rendez-vous le dimanche 6 décembre, à 14h00 (heure française), pour le dernier Grand Prix de la saison 2026. Classements, horaires et programme TV sont à retrouver sur F1 Actu.",
+      },
+    ],
+  },
+  {
     slug: "gp-qatar-2026-cles-de-la-course",
     category: "Avant-course",
     title: "GP du Qatar : les 5 clés d'une course sous haute tension",
