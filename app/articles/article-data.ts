@@ -50,6 +50,229 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "ferrari-hamilton-leclerc-consignes-qatar",
+    category: "Coulisses",
+    title: "Consignes chez Ferrari au Qatar : Leclerc obéit, mais fait passer le message",
+    lead:
+      "Plus rapide en fin de course, Charles Leclerc a dû rester derrière Lewis Hamilton sur ordre de la Scuderia. Le Monégasque a respecté la consigne en zigzaguant sur la ligne droite, avant de rappeler que les instructions d'avant-course étaient « très claires ». Hamilton, lui, défend un choix « intelligent ».",
+    cover: {
+      src: "/articles/ferrari-hamilton-leclerc-consignes-qatar.jpg",
+      alt: "Les Ferrari de Lewis Hamilton et de Charles Leclerc en piste, l'une au-dessus de l'autre",
+      credit:
+        "Lewis Hamilton et Charles Leclerc (Ferrari) au GP d'Italie 2025 · Photos : Eustace Bagge / Wikimedia Commons, licence CC BY 4.0, recadrées et assemblées",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-11-30",
+    tags: ["Ferrari", "Charles Leclerc", "Lewis Hamilton", "Consignes d'équipe", "GP du Qatar", "Saison 2026"],
+    related: {
+      drivers: ["charles-leclerc", "lewis-hamilton"],
+      teams: ["ferrari"],
+      circuits: ["doha"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Sur le papier, le dimanche de Ferrari à Losail est réussi : Lewis Hamilton 6e, Charles Leclerc 7e, 14 points de plus et la 2e place du championnat constructeurs définitivement assurée. Mais les deux voitures rouges ont franchi la ligne séparées de moins d'une demi-seconde, et cet écart minuscule raconte une autre histoire : celle d'un Leclerc plus rapide, retenu par la consigne de son équipe.",
+      },
+      {
+        type: "keyFigures",
+        title: "Le duel en chiffres",
+        items: [
+          { value: "6e – 7e", label: "Hamilton devant Leclerc à l'arrivée" },
+          { value: "0,483 s", label: "d'écart entre les deux Ferrari sous le drapeau à damier" },
+          { value: "12,3 s", label: "l'arrêt au stand de Leclerc, qui l'a renvoyé au 13e rang" },
+          { value: "75", label: "points d'avance de Ferrari sur Red Bull et McLaren : 2e place assurée" },
+        ],
+      },
+      { type: "h2", text: "Tout commence au deuxième virage" },
+      {
+        type: "p",
+        text:
+          "Dès le départ, Leclerc se fait serrer par Lando Norris et Hamilton en profite pour le passer au deuxième virage. Un tour plus tard, à la radio, alors que son ingénieur lui signale qu'il dispose du mode de dépassement, le Monégasque lâche une phrase lourde de sous-entendus.",
+      },
+      {
+        type: "quote",
+        text: "Oui, préviens-moi si ce dont on avait convenu avant la course n'est, euh, plus d'actualité.",
+        author: "Charles Leclerc, à la radio, au 2e tour",
+      },
+      {
+        type: "p",
+        text:
+          "Le contenu exact de l'accord passé avant la course n'a pas été rendu public. Mais le message semble viser ce dépassement du départ, comme si les deux pilotes s'étaient entendus pour ne pas se battre dans les premiers virages.",
+      },
+      { type: "h2", text: "Une course faite de temps perdu" },
+      {
+        type: "p",
+        text:
+          "La suite n'a été simple pour personne. Sous voiture de sécurité virtuelle, la Ferrari de Hamilton est restée bloquée dans le mode prévu pour cette neutralisation, même après la reprise. Leclerc en a profité pour le dépasser. « J'ai dû perdre sept ou huit secondes, quelque chose de fou, peut-être plus », a expliqué le Britannique, qui a vu « la Mercedes s'envoler » pendant tout un secteur.",
+      },
+      {
+        type: "p",
+        text:
+          "Leclerc, de son côté, estime avoir été « un peu malchanceux à deux reprises » avec le timing des neutralisations. Surtout, son arrêt au stand de 12,3 secondes l'a fait plonger au 13e rang. Il a ensuite remonté le peloton jusqu'à revenir dans les échappements de Hamilton dans les derniers tours.",
+      },
+      { type: "h2", text: "Le zigzag de la protestation" },
+      {
+        type: "p",
+        text:
+          "C'est là que le muret a tranché : pas de bataille entre les deux Ferrari. Leclerc a obéi, mais il a tenu à le faire savoir. À deux tours de la fin, il a zigzagué de gauche à droite dans la ligne droite des stands, un geste classique pour montrer qu'il roulait plus vite que la voiture de devant. Au micro de Sky Sports, il a choisi ses mots.",
+      },
+      {
+        type: "quote",
+        text:
+          "Au final, les instructions qu'on avait avant la course étaient très claires. La première moitié de course a peut-être été un peu plus une surprise, mais j'ai fait ma part, et je suis content.",
+        author: "Charles Leclerc",
+      },
+      {
+        type: "p",
+        text:
+          "Hamilton, lui, assume pleinement la décision de l'équipe. Selon lui, le seul objectif du week-end était de marquer les points nécessaires pour assurer la 2e place des constructeurs.",
+      },
+      {
+        type: "quote",
+        text: "En tant qu'équipe, je pense que c'était probablement la décision la plus intelligente. Pourquoi prendre un risque aujourd'hui ?",
+        author: "Lewis Hamilton",
+      },
+      { type: "h2", text: "Un contexte déjà tendu" },
+      {
+        type: "p",
+        text:
+          "L'épisode tombe mal pour la Scuderia. Il y a une semaine, ses deux pilotes s'accrochaient à Las Vegas. Et depuis vendredi, la presse italienne prête à Aston Martin l'intention d'offrir environ 70 millions d'euros par an à Leclerc pour succéder à Fernando Alonso, une rumeur que ni Ferrari ni le pilote n'ont commentée.",
+      },
+      {
+        type: "list",
+        items: [
+          "Les faits : Hamilton passe Leclerc au départ, Leclerc s'interroge à la radio sur « ce dont on avait convenu », puis doit rester derrière en fin de course.",
+          "Les versions : Leclerc évoque des instructions « très claires » et une première moitié de course « surprenante » ; Hamilton parle d'une décision d'équipe « intelligente ».",
+          "Ce qui reste flou : le contenu exact de l'accord d'avant-course, que Ferrari n'a pas détaillé.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Reste Abou Dhabi. La 2e place des constructeurs est acquise, Ferrari n'a donc plus rien à défendre collectivement. Mais Hamilton, 4e du championnat à 7 points de George Russell, joue encore la 3e place, alors que Leclerc ne peut plus l'atteindre. La Scuderia demandera-t-elle à son pilote monégasque de rouler pour son équipier ? Réponse le dimanche 6 décembre, à 14h00 (heure française).",
+      },
+    ],
+  },
+  {
+    slug: "troisieme-place-pilotes-russell-hamilton-norris-abou-dhabi",
+    category: "Championnat",
+    title: "Russell, Hamilton, Norris : trois pilotes, une 3e place, tous les scénarios avant Abou Dhabi",
+    lead:
+      "Antonelli est champion, Verstappen vice-champion. Reste la dernière marche du podium du championnat, que George Russell défend avec 7 points d'avance sur Lewis Hamilton et 8 sur Lando Norris. Voici ce que chacun doit faire à Yas Marina, résultat par résultat.",
+    cover: {
+      src: "/articles/russell-hamilton-norris-troisieme-place.jpg",
+      alt: "La Mercedes de George Russell en haut, la Ferrari de Lewis Hamilton et la McLaren de Lando Norris en dessous",
+      credit:
+        "George Russell, Lewis Hamilton et Lando Norris au GP d'Italie 2025 · Photos : Eustace Bagge / Wikimedia Commons, licence CC BY 4.0, recadrées et assemblées",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-11-30",
+    tags: ["Championnat", "George Russell", "Lewis Hamilton", "Lando Norris", "Abou Dhabi", "Saison 2026"],
+    related: {
+      drivers: ["george-russell", "lewis-hamilton", "lando-norris", "charles-leclerc"],
+      teams: ["mercedes", "ferrari", "mclaren"],
+      circuits: ["yas-marina"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Le titre est joué depuis Mexico, la 2e place depuis dimanche soir. Mais à une course de la fin, un vrai suspense demeure au championnat pilotes : qui terminera 3e de la saison 2026 ? George Russell tient la position, mais Lewis Hamilton et Lando Norris sont à moins d'une victoire derrière lui.",
+      },
+      {
+        type: "standings",
+        title: "Championnat pilotes — la lutte pour la 3e place",
+        gapFrom: "first",
+        rows: [
+          { position: 3, name: "George Russell", team: "Mercedes", points: 282, color: "#27F4D2", highlight: true },
+          { position: 4, name: "Lewis Hamilton", team: "Ferrari", points: 275, color: "#E8002D" },
+          { position: 5, name: "Lando Norris", team: "McLaren", points: 274, color: "#FF8000" },
+          { position: 6, name: "Charles Leclerc", team: "Ferrari · éliminé", points: 256, color: "#E8002D" },
+        ],
+      },
+      {
+        type: "keyFigures",
+        title: "Avant la finale",
+        items: [
+          { value: "25", label: "points maximum à Abou Dhabi (pas de sprint)" },
+          { value: "7", label: "points d'avance de Russell sur Hamilton" },
+          { value: "8", label: "points d'avance de Russell sur Norris" },
+          { value: "26", label: "points de retard pour Leclerc : trop pour revenir" },
+        ],
+      },
+      { type: "h2", text: "Leclerc hors course, trois candidats" },
+      {
+        type: "p",
+        text:
+          "Abou Dhabi se court au format classique, sans sprint : un pilote peut donc marquer 25 points au maximum, puisque le point du meilleur tour n'existe plus. Avec 26 points de retard sur Russell, Charles Leclerc ne peut plus le rattraper, même en gagnant. La 3e place se jouera donc entre trois hommes, et Russell part avec l'avantage.",
+      },
+      { type: "h2", text: "Ce que doit faire Hamilton" },
+      {
+        type: "p",
+        text:
+          "À 7 points, le pilote Ferrari doit marquer au moins 8 points de plus que Russell pour passer devant lui. Avec exactement 7 points de plus, les deux pilotes seraient à égalité, et ce sont alors les meilleurs résultats de la saison qui départagent : le nombre de victoires, puis de 2es places, et ainsi de suite.",
+      },
+      {
+        type: "list",
+        items: [
+          "Hamilton 1er : Russell doit finir 3e ou plus loin.",
+          "Hamilton 2e : Russell doit finir 5e ou plus loin.",
+          "Hamilton 3e : Russell doit finir 7e ou plus loin.",
+          "Hamilton 4e : Russell doit finir 8e ou plus loin.",
+          "Hamilton 5e : Russell doit finir 9e ou plus loin.",
+          "Hamilton 6e : Russell doit finir hors des points.",
+          "Hamilton 7e ou moins bien : il ne peut plus passer Russell.",
+        ],
+      },
+      { type: "h2", text: "Ce que doit faire Norris" },
+      {
+        type: "p",
+        text:
+          "Le pilote McLaren a un point de retard de plus que Hamilton. Il doit marquer au moins 9 points de plus que Russell, et, surtout, terminer devant Hamilton, qu'il devance de justesse au classement.",
+      },
+      {
+        type: "list",
+        items: [
+          "Norris 1er : Russell doit finir 3e ou plus loin.",
+          "Norris 2e : Russell doit finir 6e ou plus loin.",
+          "Norris 3e : Russell doit finir 7e ou plus loin.",
+          "Norris 4e : Russell doit finir 9e ou plus loin.",
+          "Norris 5e : Russell doit finir 10e ou hors des points.",
+          "Norris 6e ou moins bien : au mieux une égalité avec Russell, s'il ne marque aucun point.",
+        ],
+      },
+      { type: "h2", text: "Russell a son destin en main" },
+      {
+        type: "p",
+        text:
+          "Le calcul est simple pour le pilote Mercedes : s'il gagne, la 3e place est à lui. S'il termine 2e, seul un Hamilton vainqueur pourrait le rejoindre à égalité de points, et tout se jouerait alors sur les résultats de la saison. Plus généralement, il lui suffit de rester devant ses deux rivaux, ou juste derrière eux, pour conserver sa place.",
+      },
+      {
+        type: "p",
+        text:
+          "Russell a la meilleure voiture du plateau et a signé la pole au Qatar. Mais il sort aussi d'un dimanche frustrant : parti en tête, il a perdu le commandement dès le 2e tour après avoir ramassé un débris de polystyrène, et il a fini à plus de 31 secondes de son équipier, la voiture endommagée. Un nouvel incident de ce genre à Yas Marina, et la porte s'ouvrirait grand pour ses poursuivants.",
+      },
+      {
+        type: "quote",
+        text:
+          "Russell n'a besoin que d'une course propre. Hamilton et Norris, eux, ont besoin d'une course parfaite, et d'un coup de pouce du destin.",
+      },
+      { type: "h2", text: "Des enjeux d'équipe en arrière-plan" },
+      {
+        type: "p",
+        text:
+          "Chaque candidat aborde la finale dans un contexte différent. Chez Mercedes, les deux titres sont déjà acquis : rien n'empêche l'équipe d'aider Russell. Chez Ferrari, la 2e place des constructeurs est assurée et Leclerc ne joue plus rien au classement : la Scuderia pourrait donc demander à son pilote de rouler pour Hamilton, au lendemain d'un épisode de consignes déjà tendu au Qatar. Chez McLaren, en revanche, chaque point de Norris compte doublement, puisque l'équipe joue aussi la 3e place des constructeurs face à Red Bull, à égalité parfaite avec 456 points.",
+      },
+      {
+        type: "p",
+        text:
+          "Rendez-vous le dimanche 6 décembre, à 14h00 (heure française), pour le dernier Grand Prix de la saison 2026. Classements, horaires et programme TV sont à retrouver sur F1 Actu.",
+      },
+    ],
+  },
+  {
     slug: "gp-qatar-2026-course-antonelli-verstappen-vice-champion",
     category: "Course",
     title: "Antonelli intouchable à Losail, Verstappen sauve sa 2e place : ce qu'il faut retenir du GP du Qatar",
