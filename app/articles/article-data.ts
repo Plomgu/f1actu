@@ -162,10 +162,10 @@ export const articles: Article[] = [
     lead:
       "Antonelli est champion, Verstappen vice-champion. Reste la dernière marche du podium du championnat, que George Russell défend avec 7 points d'avance sur Lewis Hamilton et 8 sur Lando Norris. Voici ce que chacun doit faire à Yas Marina, résultat par résultat.",
     cover: {
-      src: "/articles/russell-hamilton-norris-troisieme-place.jpg",
-      alt: "La Mercedes de George Russell en haut, la Ferrari de Lewis Hamilton et la McLaren de Lando Norris en dessous",
+      src: "/articles/russell-hamilton-norris-portraits.jpg",
+      alt: "Portraits de George Russell en tenue Mercedes, Lewis Hamilton en tenue Ferrari et Lando Norris en combinaison McLaren",
       credit:
-        "George Russell, Lewis Hamilton et Lando Norris au GP d'Italie 2025 · Photos : Eustace Bagge / Wikimedia Commons, licence CC BY 4.0, recadrées et assemblées",
+        "George Russell (Silverstone, 2024), Lewis Hamilton (GP du Japon 2025) et Lando Norris (GP des Pays-Bas 2024) · Photos : Raph_PH (CC BY 2.0), Liauzh et Steffen Prößdorf (CC BY-SA 4.0) / Wikimedia Commons, recadrées et assemblées",
     },
     author: "La rédaction F1 Actu",
     publishedAt: "2026-11-30",
