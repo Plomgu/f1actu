@@ -50,6 +50,321 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "gp-abou-dhabi-2026-guide-finale",
+    category: "Avant-course",
+    title: "GP d'Abou Dhabi 2026 : horaires, pneus, circuit et enjeux, le guide complet de la finale",
+    lead:
+      "La saison 2026 se termine ce week-end à Yas Marina. Le titre est joué, mais la 3e place des pilotes et celle des constructeurs restent à attribuer. Horaires en France, pneus choisis par Pirelli, profil du circuit et scénarios : voici tout ce qu'il faut savoir avant la dernière course de l'année.",
+    cover: {
+      src: "/articles/gp-abou-dhabi-2026-guide.jpg",
+      alt: "Des Formule 1 abordent un virage du circuit de Yas Marina de nuit, sous les projecteurs, devant des yachts amarrés",
+      credit:
+        "Le circuit de Yas Marina lors du GP d'Abou Dhabi 2010 · Photo : JiteshJagadish / Wikimedia Commons, licence CC BY 2.0, recadrée",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-02",
+    tags: ["GP d'Abou Dhabi", "Yas Marina", "Horaires", "Pirelli", "Avant-course", "Saison 2026"],
+    related: {
+      drivers: ["george-russell", "lewis-hamilton", "lando-norris", "max-verstappen", "kimi-antonelli", "valtteri-bottas", "sergio-perez"],
+      teams: ["mercedes", "ferrari", "mclaren", "redbull", "cadillac"],
+      circuits: ["yas-marina"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Dernier rendez-vous de l'année, le Grand Prix d'Abou Dhabi referme ce dimanche 6 décembre une saison 2026 dominée par Mercedes. Kimi Antonelli est champion depuis Mexico, Max Verstappen vice-champion depuis le Qatar. Mais Yas Marina aura encore de quoi trancher : deux places sur le podium final des championnats, et quelques derniers défis pour ceux qui n'ont plus rien à jouer au classement.",
+      },
+      {
+        type: "keyFigures",
+        title: "Le Grand Prix en chiffres",
+        items: [
+          { value: "58", label: "tours à boucler" },
+          { value: "5,281 km", label: "la longueur du circuit de Yas Marina" },
+          { value: "14h00", label: "le départ de la course, heure française (17h00 sur place)" },
+          { value: "23e", label: "et dernière manche de la saison 2026" },
+        ],
+      },
+      { type: "h2", text: "Les horaires du week-end (heure française)" },
+      {
+        type: "list",
+        items: [
+          "Vendredi 4 décembre : essais libres 1 de 10h30 à 11h30, essais libres 2 de 14h00 à 15h00.",
+          "Samedi 5 décembre : essais libres 3 de 11h30 à 12h30, qualifications de 15h00 à 16h00.",
+          "Dimanche 6 décembre : course à 14h00.",
+          "Le week-end se déroule au format classique, sans sprint. Toutes les séances sont diffusées en direct sur Canal+.",
+        ],
+      },
+      { type: "h2", text: "Un départ au crépuscule, une arrivée de nuit" },
+      {
+        type: "p",
+        text:
+          "C'est la signature d'Abou Dhabi : la course part en fin d'après-midi, heure locale, et se termine sous les projecteurs. La température de la piste baisse donc au fil des tours, ce qui modifie l'équilibre des voitures et le comportement des pneus entre le début et la fin du Grand Prix. Les essais libres 1 et 3, disputés en plein jour, sont pour cette raison peu représentatifs : ce sont les essais libres 2 et les qualifications, programmés à l'heure de la course, qui donnent les vraies indications.",
+      },
+      {
+        type: "p",
+        text:
+          "Le tracé actuel date de 2021. Les organisateurs avaient alors supprimé la chicane et l'épingle du deuxième secteur pour créer de longues lignes droites et un grand virage relevé, afin de favoriser les dépassements. Le circuit alterne aujourd'hui deux longues lignes droites, où l'énergie de la batterie compte beaucoup avec les moteurs 2026, et un dernier secteur sinueux autour de l'hôtel, où la motricité fait la différence.",
+      },
+      { type: "h2", text: "Pneus : les trois gommes les plus tendres" },
+      {
+        type: "p",
+        text:
+          "Pirelli apporte à Yas Marina ses trois mélanges les plus tendres : le C3 en pneu dur, le C4 en medium et le C5 en tendre, soit le même choix qu'en 2025. Après la limite de 27 tours par train de pneus imposée au Qatar, la finale s'annonce plus classique sur ce plan : l'asphalte d'Abou Dhabi est peu abrasif, et la baisse des températures en soirée ménage les gommes.",
+      },
+      {
+        type: "p",
+        text:
+          "L'an dernier, la course s'était surtout jouée entre le dur et le medium : le C5 n'avait été utilisé que sur une poignée de tours. Pirelli estime cette fois que le tendre peut devenir une vraie option en course. Un seul arrêt reste la stratégie la plus probable, mais une voiture de sécurité au mauvais moment pourrait tout chambouler, comme souvent à Yas Marina.",
+      },
+      { type: "h2", text: "Ce qui reste à jouer" },
+      {
+        type: "standings",
+        title: "Championnat pilotes — la lutte pour la 3e place",
+        gapFrom: "first",
+        rows: [
+          { position: 3, name: "George Russell", team: "Mercedes", points: 282, color: "#27F4D2", highlight: true },
+          { position: 4, name: "Lewis Hamilton", team: "Ferrari", points: 275, color: "#E8002D" },
+          { position: 5, name: "Lando Norris", team: "McLaren", points: 274, color: "#FF8000" },
+        ],
+      },
+      {
+        type: "list",
+        items: [
+          "3e place des pilotes : George Russell a 7 points d'avance sur Lewis Hamilton et 8 sur Lando Norris, avec 25 points maximum à distribuer. Tous les scénarios sont détaillés dans notre article dédié.",
+          "3e place des constructeurs : Red Bull et McLaren sont à égalité parfaite, 456 points chacun. L'équipe qui marquera le plus de points dimanche l'emportera ; en cas de nouvelle égalité, Red Bull passerait devant grâce à son nombre de victoires (4 contre 3).",
+          "Antonelli vise une 11e victoire de la saison, après son succès au Qatar.",
+          "Cadillac joue son dernier joker pour marquer son premier point en Formule 1, après 22 courses sans entrer dans le top 10.",
+        ],
+      },
+      { type: "h2", text: "Verstappen et Hamilton, les maîtres des lieux" },
+      {
+        type: "p",
+        text:
+          "Deux pilotes se partagent le record de victoires à Abou Dhabi, avec cinq succès chacun : Lewis Hamilton (2011, 2014, 2016, 2018 et 2019) et Max Verstappen (2020, 2021, 2022, 2023 et 2025). Lando Norris s'y est imposé en 2024. Valtteri Bottas, aujourd'hui chez Cadillac, a lui aussi gagné ici, en 2017 avec Mercedes.",
+      },
+      {
+        type: "quote",
+        text:
+          "Avec les règles 2026, l'histoire du circuit compte moins que la forme du moment. Mais Yas Marina a souvent réservé ses meilleurs scénarios à la dernière course de l'année.",
+      },
+      {
+        type: "p",
+        text:
+          "Pour Hamilton, la tentation est double : remporter une sixième victoire record sur ce tracé et ravir la 3e place du championnat à son ancien équipier George Russell. Pour Verstappen, déjà assuré d'être vice-champion, l'enjeu est collectif : chaque point qu'il marque compte dans le duel entre Red Bull et McLaren.",
+      },
+      {
+        type: "p",
+        text:
+          "Rendez-vous dès vendredi 10h30 pour les premiers essais libres. Résultats des séances, classements et programme TV sont à retrouver en direct sur F1 Actu.",
+      },
+    ],
+  },
+  {
+    slug: "cadillac-audi-bilan-premiere-saison-2026",
+    category: "Analyse",
+    title: "Cadillac et Audi : le bilan de la première saison des deux nouveaux venus",
+    lead:
+      "Arrivées en Formule 1 cette saison, Audi et Cadillac abordent la finale d'Abou Dhabi avec des bilans très différents. Le constructeur allemand, qui fabrique son propre moteur, s'est installé dans les points en deuxième partie de saison. L'équipe américaine, elle, attend toujours son premier point, après une année minée par les problèmes de fiabilité.",
+    cover: {
+      src: "/articles/cadillac-audi-bilan-2026.jpg",
+      alt: "La Cadillac de Sergio Pérez et l'Audi de Nico Hülkenberg en piste, l'une au-dessus de l'autre",
+      credit:
+        "Sergio Pérez (Cadillac) et Nico Hülkenberg (Audi) lors des qualifications du GP d'Italie 2026 · Photos : Eustace Bagge / Wikimedia Commons, licence CC BY 4.0, recadrées et assemblées",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-02",
+    tags: ["Cadillac", "Audi", "Sergio Pérez", "Valtteri Bottas", "Nico Hülkenberg", "Gabriel Bortoleto", "Saison 2026"],
+    related: {
+      drivers: ["sergio-perez", "valtteri-bottas", "nico-hulkenberg", "gabriel-bortoleto"],
+      teams: ["cadillac", "audi"],
+      circuits: ["yas-marina"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Ils étaient les deux nouveautés de la saison 2026. Audi, qui a racheté l'écurie Sauber pour devenir constructeur à part entière, et Cadillac, première nouvelle équipe à rejoindre la grille depuis Haas en 2016. Avant la dernière course, le constat est clair : Audi a réussi ses débuts sans briller, Cadillac a vécu l'apprentissage difficile attendu d'une équipe partie de zéro.",
+      },
+      {
+        type: "keyFigures",
+        title: "Les deux saisons en chiffres (après 22 Grands Prix)",
+        items: [
+          { value: "29", label: "points pour Audi, 8e du championnat constructeurs" },
+          { value: "0", label: "point pour Cadillac, 11e et dernière" },
+          { value: "8e", label: "meilleur résultat d'Audi, signé cinq fois" },
+          { value: "16", label: "abandons pour Cadillac, auxquels s'ajoute un forfait" },
+        ],
+      },
+      { type: "h2", text: "Audi : un départ lent, une deuxième partie solide" },
+      {
+        type: "p",
+        text:
+          "Pour sa première course, en Australie, Audi a marqué des points grâce à la 9e place de Gabriel Bortoleto. Puis plus rien pendant sept Grands Prix. Le début de saison a aussi été agité en coulisses : le directeur d'équipe Jonathan Wheatley a quitté ses fonctions après deux courses, et Mattia Binotto, déjà à la tête du projet, l'a remplacé.",
+      },
+      {
+        type: "p",
+        text:
+          "Le déclic est venu à Silverstone. Depuis le Grand Prix de Grande-Bretagne, Audi a marqué 27 points en 14 courses et termine régulièrement aux portes du top 10. Ses deux pilotes ont fini cinq fois chacun dans les points, avec une 8e place pour meilleur résultat. Nico Hülkenberg s'est même élancé de la 4e place au Brésil, la meilleure position de départ de l'équipe cette saison.",
+      },
+      {
+        type: "list",
+        items: [
+          "Gabriel Bortoleto : 15 points, trois 8es places (Grande-Bretagne, Belgique, Mexique).",
+          "Nico Hülkenberg : 14 points, deux 8es places (Pays-Bas, Singapour), devant son équipier à l'arrivée 12 fois sur 22.",
+          "Fiabilité : quatre abandons et deux forfaits au départ sur l'ensemble de la saison.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Binotto se dit « satisfait, mais pas encore heureux ». Il pointe le principal point faible de l'équipe : le moteur, conçu en Allemagne, à Neuburg. La gestion de l'énergie et la vitesse en ligne droite restent en retrait par rapport à Mercedes, Ferrari ou Red Bull. Mais pour un premier moteur maison, pointer devant Williams et Aston Martin au championnat est loin d'être un échec.",
+      },
+      { type: "h2", text: "Cadillac : une saison d'apprentissage" },
+      {
+        type: "p",
+        text:
+          "Chez Cadillac, les attentes étaient plus modestes, et l'équipe elle-même prévoyait de finir dernière. C'est ce qui est arrivé. En 22 courses, aucun de ses pilotes n'a terminé dans les dix premiers. Le meilleur résultat reste la 13e place de Valtteri Bottas en Chine, au deuxième Grand Prix de la saison. Sergio Pérez a fait au mieux 14e, à trois reprises.",
+      },
+      {
+        type: "p",
+        text:
+          "Le vrai problème est la fiabilité, notamment des freins qui surchauffent. Bottas n'a pas vu l'arrivée à dix reprises, et n'a pas pu prendre le départ au Brésil. Pérez a abandonné six fois. Pendant la trêve estivale, l'équipe a remplacé son directeur, Graeme Lowdon, par Marcin Budkowski, ancien dirigeant d'Alpine. Depuis, l'essentiel des ressources est consacré à la voiture 2027.",
+      },
+      {
+        type: "list",
+        items: [
+          "Sergio Pérez : devant Bottas à l'arrivée 15 fois sur 22, et en qualifications 12 fois sur 22. Il estime que cette saison compte « parmi les meilleures » de sa carrière.",
+          "Valtteri Bottas : plus malchanceux, il a subi l'essentiel des pannes. Cadillac l'a tout de même confirmé pour 2027 aux côtés de Pérez.",
+          "Qualifications : la meilleure place sur la grille de l'équipe est une 16e place. Aucune Cadillac n'a encore passé la Q1.",
+        ],
+      },
+      { type: "h2", text: "Deux projets, deux horizons" },
+      {
+        type: "p",
+        text:
+          "Les deux équipes n'ont pas les mêmes ambitions à court terme. Audi, qui fabrique tout, châssis et moteur, s'est fixé dès son arrivée l'objectif de jouer le titre à l'horizon 2030. Cadillac, qui utilise des moteurs Ferrari en attendant le moteur de General Motors, veut d'abord fiabiliser sa voiture et marquer ses premiers points.",
+      },
+      {
+        type: "quote",
+        text:
+          "On ne passe pas du jour au lendemain d'une petite écurie privée à une équipe qui gagne.",
+        author: "Mattia Binotto, directeur d'Audi",
+      },
+      {
+        type: "p",
+        text:
+          "Dimanche à Abou Dhabi, Audi tentera de conforter sa 8e place, avec 13 points d'avance sur Williams. Cadillac, elle, aura une dernière chance de marquer son premier point avant l'hiver. Un clin d'œil pour Bottas, qui a gagné à Yas Marina en 2017.",
+      },
+    ],
+  },
+  {
+    slug: "bilan-reglement-2026-moteurs-aero-active",
+    category: "Règlement",
+    title: "Nouveaux moteurs, aéro active : ce que les règles 2026 ont vraiment changé en F1",
+    lead:
+      "Moteurs à moitié électriques, ailerons mobiles, fin du DRS : la Formule 1 a vécu en 2026 sa plus grande révolution technique depuis des années. À une course de la fin, le bilan est contrasté. Il y a eu beaucoup plus de dépassements et six vainqueurs différents, mais aussi une domination de Mercedes et des pilotes qui se plaignent de devoir trop gérer leur énergie.",
+    cover: {
+      src: "/articles/bilan-reglement-2026.jpg",
+      alt: "La McLaren de Lando Norris et la Mercedes de George Russell côte à côte sur la ligne droite des stands de Silverstone",
+      credit:
+        "Lando Norris (McLaren) et George Russell (Mercedes) au GP de Grande-Bretagne 2026 · Photo : Jason Puddephatt / Wikimedia Commons, licence CC BY-SA 4.0, recadrée",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-02",
+    tags: ["Règlement", "Moteurs 2026", "Aérodynamique active", "FIA", "Dépassements", "Saison 2026"],
+    related: {
+      drivers: ["kimi-antonelli", "george-russell", "max-verstappen", "lando-norris", "lewis-hamilton", "charles-leclerc"],
+      teams: ["mercedes", "redbull", "mclaren", "ferrari", "audi", "cadillac"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Le règlement 2026 promettait des voitures plus légères, plus agiles et capables de se suivre plus facilement, avec des moteurs dont la moitié de la puissance vient de la batterie. Après 22 Grands Prix, la Formule 1 peut faire ses comptes. Certaines promesses ont été tenues, d'autres ont obligé la FIA à corriger le tir en cours de saison.",
+      },
+      {
+        type: "keyFigures",
+        title: "La saison 2026 en chiffres (après 22 Grands Prix)",
+        items: [
+          { value: "13 / 22", label: "victoires pour Mercedes" },
+          { value: "6", label: "vainqueurs différents, issus de 4 équipes" },
+          { value: "+142 %", label: "de dépassements sur les 4 premières courses, par rapport à 2025" },
+          { value: "352", label: "dépassements recensés à Las Vegas, un record" },
+        ],
+      },
+      { type: "h2", text: "Ce qui a changé" },
+      {
+        type: "list",
+        items: [
+          "Le moteur : le V6 turbo hybride est conservé, mais la part électrique passe à environ 50 % de la puissance totale, et les carburants sont désormais durables.",
+          "L'aérodynamique active : les ailerons avant et arrière changent de position, avec un mode à faible appui pour les lignes droites et un mode à fort appui pour les virages.",
+          "La fin du DRS : il est remplacé par un « mode dépassement », qui donne un surplus d'énergie électrique au pilote qui se trouve à moins d'une seconde de la voiture qui le précède.",
+          "Des voitures plus petites et plus légères, avec moins d'appui aérodynamique.",
+        ],
+      },
+      { type: "h2", text: "Réussite : beaucoup plus de dépassements" },
+      {
+        type: "p",
+        text:
+          "C'était l'objectif numéro un, et il a été atteint. Sur les quatre premières courses, les décomptes publiés font état de 203 dépassements, contre 84 sur les mêmes Grands Prix en 2025. La tendance s'est confirmée tout au long de l'année, jusqu'au record de Las Vegas, le 22 novembre : 352 dépassements et 35 changements de leader selon les relevés, quand l'ancien record tournait autour de 186, au Grand Prix des Pays-Bas 2023.",
+      },
+      {
+        type: "p",
+        text:
+          "Les nouvelles règles aérodynamiques ont aussi rempli leur rôle : les voitures se suivent plus facilement dans les virages rapides, et les changements de leader en course, devenus rares ces dernières années, sont revenus.",
+      },
+      { type: "h2", text: "Critique : des dépassements trop faciles ?" },
+      {
+        type: "p",
+        text:
+          "La quantité ne fait pas tout. Une bonne partie des dépassements de 2026 suit le même schéma : une voiture dont la batterie est pleine double une voiture dont la batterie est vide. Le pilote attaqué n'a alors presque aucun moyen de se défendre. À Las Vegas, Lando Norris, pourtant 2e de la course, a estimé que certains de ces dépassements étaient « presque trop faciles » et ne ressemblaient pas à de vrais dépassements.",
+      },
+      {
+        type: "p",
+        text:
+          "Plus largement, les pilotes regrettent d'avoir passé la saison à gérer leur énergie plutôt qu'à attaquer. En qualifications surtout : sur de nombreux circuits, il fallait lever le pied en bout de ligne droite pour recharger la batterie, ce qui a fait perdre aux tours de qualification leur caractère « tout à fond ». Plusieurs pilotes ont cité Monaco et la Hongrie parmi les week-ends les plus purs de l'année, justement parce que la gestion de l'énergie y comptait moins.",
+      },
+      { type: "h2", text: "La FIA a corrigé le tir dès Miami" },
+      {
+        type: "p",
+        text:
+          "Face aux critiques, la FIA et les équipes ont adopté un ensemble d'ajustements le 20 avril, appliqués dès le Grand Prix de Miami, sans remettre en cause l'architecture du règlement.",
+      },
+      {
+        type: "list",
+        items: [
+          "En qualifications, la quantité d'énergie que les voitures peuvent récupérer par tour passe de 8 à 7 mégajoules, pour limiter les phases de recharge et favoriser les tours à fond.",
+          "La puissance de recharge autorisée en pleine accélération (le « superclipping ») passe de 250 à 350 kW : la batterie se remplit plus vite, en quelques secondes par tour seulement.",
+          "En course, le surplus de puissance du mode dépassement est plafonné à 150 kW, pour réduire l'écart de vitesse entre attaquant et défenseur.",
+          "La FIA peut abaisser encore la limite de récupération sur les circuits où la gestion de l'énergie est la plus extrême.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Ces retouches ont amélioré les qualifications, sans faire disparaître le débat sur les dépassements « artificiels », relancé par le record de Las Vegas.",
+      },
+      { type: "h2", text: "Une saison dominée par Mercedes" },
+      {
+        type: "p",
+        text:
+          "Comme souvent lors d'un grand changement de règles, une équipe a mieux visé que les autres. Mercedes a remporté 13 des 22 Grands Prix, avec dix victoires pour Kimi Antonelli et trois pour George Russell, et a été sacrée championne des constructeurs bien avant la fin. Derrière, la hiérarchie a pourtant bougé au fil de l'année. Red Bull a gagné quatre fois avec Max Verstappen, toutes en fin de saison. McLaren a gagné trois fois avec Lando Norris, Ferrari deux fois, avec Lewis Hamilton à Barcelone et Charles Leclerc à Silverstone.",
+      },
+      {
+        type: "quote",
+        text:
+          "Le règlement 2026 a tenu sa promesse principale, plus de bagarre en piste. Il lui reste à rendre aux pilotes le plaisir d'attaquer à chaque tour.",
+      },
+      { type: "h2", text: "Et maintenant ?" },
+      {
+        type: "p",
+        text:
+          "Le cadre est fixé pour les prochaines années : la FIA a déjà annoncé un gel du développement des moteurs en 2028, puis le retour d'un moteur V8 en 2030. D'ici là, les équipes vont surtout chercher à rattraper Mercedes sur la gestion de l'énergie, qui a été la vraie clé de cette saison. Premier test grandeur nature : la finale d'Abou Dhabi, dimanche 6 décembre à 14h00.",
+      },
+    ],
+  },
+  {
     slug: "ferrari-hamilton-leclerc-consignes-qatar",
     category: "Coulisses",
     title: "Consignes chez Ferrari au Qatar : Leclerc obéit, mais fait passer le message",
