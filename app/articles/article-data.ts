@@ -50,6 +50,340 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "verstappen-kelly-piquet-deuxieme-enfant",
+    category: "People",
+    title: "Max Verstappen bientôt papa pour la deuxième fois",
+    lead:
+      "Max Verstappen et Kelly Piquet attendent leur deuxième enfant. Le couple l'a annoncé ce jeudi matin sur Instagram, à quelques heures du début du dernier week-end de la saison, que le Néerlandais aborde avec un record en ligne de mire à Yas Marina.",
+    cover: {
+      src: "/articles/verstappen-deuxieme-enfant.jpg",
+      alt: "Max Verstappen souriant, casquette Red Bull sur la tête, devant un micro",
+      credit:
+        "Max Verstappen à Melbourne en mars 2026 · Photo : Yu Chu Chin / Wikimedia Commons, licence CC BY-SA 4.0, recadrée",
+      social: "/articles/verstappen-deuxieme-enfant-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-03",
+    tags: ["Max Verstappen", "Kelly Piquet", "Red Bull", "GP d'Abou Dhabi", "People", "Saison 2026"],
+    related: {
+      drivers: ["max-verstappen"],
+      teams: ["redbull"],
+      circuits: ["yas-marina"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Heureux événement chez les Verstappen. Ce jeudi 3 décembre au matin, Max Verstappen et sa compagne Kelly Piquet ont annoncé qu'ils attendaient leur deuxième enfant, dans une publication commune sur Instagram. Le couple n'a pas communiqué de date pour la naissance.",
+      },
+      {
+        type: "p",
+        text:
+          "Sur la photo, Kelly Piquet pose sur une plage avec leur fille Lily, née au printemps 2025. Un clin d'œil assumé : la légende rappelle que la première grossesse avait été annoncée au même endroit. Kelly Piquet, fille du triple champion du monde Nelson Piquet, est aussi la maman de Penelope, née de sa relation avec l'ancien pilote de F1 Daniil Kvyat.",
+      },
+      {
+        type: "keyFigures",
+        title: "Verstappen avant la finale",
+        items: [
+          { value: "2e", label: "du championnat 2026, place assurée depuis le Qatar" },
+          { value: "4", label: "victoires cette saison, toutes depuis le mois d'octobre" },
+          { value: "5", label: "succès à Abou Dhabi, record partagé avec Lewis Hamilton" },
+          { value: "456", label: "points pour Red Bull comme pour McLaren chez les constructeurs" },
+        ],
+      },
+      { type: "h2", text: "Une annonce juste avant un week-end à enjeux" },
+      {
+        type: "p",
+        text:
+          "Le timing n'a rien d'anodin. L'annonce tombe la veille des premiers essais libres du Grand Prix d'Abou Dhabi, dernière course de la saison. Et Verstappen n'y viendra pas en simple touriste. Vainqueur à Yas Marina en 2020, 2021, 2022, 2023 et 2025, il partage avec Lewis Hamilton le record de victoires sur ce circuit. Une sixième lui permettrait de le détenir seul.",
+      },
+      {
+        type: "p",
+        text:
+          "Il aura aussi un rôle clé pour son équipe. Red Bull et McLaren sont à égalité parfaite, 456 points chacune, pour la 3e place du championnat constructeurs. Avec Isack Hadjar loin derrière au classement, c'est sur Verstappen que reposent l'essentiel des espoirs de l'écurie autrichienne, et près de 10 millions d'euros de primes.",
+      },
+      { type: "h2", text: "Une saison sauvée en automne" },
+      {
+        type: "p",
+        text:
+          "La paternité n'a visiblement pas freiné le Néerlandais. Distancé par les Mercedes en début d'année, il a remporté ses quatre victoires de la saison depuis le mois d'octobre, et s'est assuré la place de vice-champion derrière Kimi Antonelli dès le Grand Prix du Qatar, dimanche dernier.",
+      },
+      {
+        type: "p",
+        text:
+          "Rendez-vous dès vendredi 10h30 (heure française) pour les premiers essais libres à Yas Marina. Toute la rédaction de F1 Actu adresse ses félicitations au futur papa et à Kelly Piquet.",
+      },
+    ],
+  },
+  {
+    slug: "ferrari-vasseur-regrette-developpement-sf-26-2027",
+    category: "Technique",
+    title: "Ferrari regrette de ne pas avoir lâché sa SF-26 plus tôt",
+    lead:
+      "Fred Vasseur l'admet : si c'était à refaire, Ferrari arrêterait le développement de sa monoplace 2026 un peu plus tôt pour mieux préparer 2027. Le patron de la Scuderia estime que la dernière évolution n'était peut-être pas nécessaire, et prévient que le règlement 2027 est « pas si stable » qu'il n'y paraît.",
+    cover: {
+      src: "/articles/ferrari-vasseur-sf26-2027.jpg",
+      alt: "La Ferrari SF-26 n°44 de Lewis Hamilton devant un panneau Pirelli à Monza",
+      credit:
+        "Lewis Hamilton (Ferrari) au GP d'Italie 2026 · Photo : Gzzz / Wikimedia Commons, licence CC BY-SA 4.0, recadrée",
+      social: "/articles/ferrari-vasseur-sf26-2027-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-03",
+    tags: ["Ferrari", "Fred Vasseur", "SF-26", "Saison 2027", "Développement", "Saison 2026"],
+    related: {
+      drivers: ["lewis-hamilton", "charles-leclerc"],
+      teams: ["ferrari"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "C'est le dilemme de chaque fin de saison en Formule 1 : jusqu'à quand faut-il continuer à améliorer la voiture de l'année en cours, au lieu de basculer toutes les forces sur la suivante ? À la veille de la finale d'Abou Dhabi, Fred Vasseur reconnaît que Ferrari a peut-être tardé à faire ce choix.",
+      },
+      {
+        type: "quote",
+        text:
+          "Si je devais refaire les choses, j'arrêterais peut-être encore un peu plus tôt afin de mieux préparer la saison prochaine.",
+        author: "Fred Vasseur, directeur de Ferrari",
+      },
+      {
+        type: "keyFigures",
+        title: "Le dossier en chiffres",
+        items: [
+          { value: "Fin octobre", label: "le dernier gros package d'évolutions, apporté à Austin" },
+          { value: "105", label: "points d'avance sur McLaren à ce moment-là" },
+          { value: "2e", label: "place des constructeurs assurée depuis le Qatar" },
+          { value: "80 %", label: "du travail sur la SF-26 réutilisable en 2027, selon Vasseur cet automne" },
+        ],
+      },
+      { type: "h2", text: "Une évolution « peut-être pas nécessaire »" },
+      {
+        type: "p",
+        text:
+          "Le regret porte surtout sur le dernier package d'évolutions, apporté au Grand Prix des États-Unis, fin octobre. Ferrari comptait alors 105 points d'avance sur McLaren au championnat constructeurs. Une avance confortable, qui a finalement suffi : la 2e place est assurée depuis le Qatar.",
+      },
+      {
+        type: "quote",
+        text:
+          "On pourrait dire que la dernière évolution que nous avons apportée n'était peut-être pas nécessaire.",
+        author: "Fred Vasseur",
+      },
+      {
+        type: "p",
+        text:
+          "Vasseur ne remet pas en cause le travail de ses ingénieurs. Selon lui, les évolutions ont toutes fonctionné comme prévu. Ce qu'il regrette, c'est le moment où l'équipe a arrêté de développer la SF-26.",
+      },
+      {
+        type: "quote",
+        text:
+          "Chaque fois que nous avons apporté quelque chose durant la saison, cela a fonctionné comme prévu, et c'est une bonne chose pour la corrélation et pour l'avenir.",
+        author: "Fred Vasseur",
+      },
+      { type: "h2", text: "Pourquoi le choix est si difficile" },
+      {
+        type: "p",
+        text:
+          "Depuis l'arrivée du plafond budgétaire, chaque euro et chaque heure de soufflerie dépensés sur la voiture de l'année sont perdus pour la suivante. Arrêter tôt permet de prendre de l'avance sur la saison d'après, mais c'est un pari : l'équipe accepte de se faire rattraper en piste.",
+      },
+      {
+        type: "quote",
+        text:
+          "Lorsque vous arrêtez le développement en juillet, vous ne savez pas si, à la fin de la saison, vous vous battrez pour la première ou pour la quatrième place. Cela signifie que ce genre de choix est extrêmement difficile à faire.",
+        author: "Fred Vasseur",
+      },
+      {
+        type: "p",
+        text:
+          "S'y ajoute un autre paramètre : le temps de soufflerie autorisé dépend du classement des constructeurs. Plus une équipe termine haut, moins elle a d'heures de tests aérodynamiques l'année suivante. Pour une équipe déjà assurée de finir 2e, pousser le développement en fin de saison rapporte donc moins.",
+      },
+      { type: "h2", text: "2027 : un règlement « pas si stable »" },
+      {
+        type: "p",
+        text:
+          "Cet automne, Vasseur expliquait encore que 80 % du travail réalisé sur la SF-26 servirait pour la voiture 2027. Il nuance aujourd'hui ce discours : les retouches apportées au règlement pour 2027 sont plus importantes qu'il n'y paraît, en particulier sur l'aérodynamique.",
+      },
+      {
+        type: "quote",
+        text:
+          "Stable… pas si stable que cela. Certaines des modifications qu'ils ont apportées à l'aérodynamique auront un impact considérable sur la voiture. Cela signifie qu'il n'est pas facile de reprendre des pièces d'une année sur l'autre.",
+        author: "Fred Vasseur",
+      },
+      {
+        type: "list",
+        items: [
+          "Ce que Ferrari a gagné : une 2e place des constructeurs sécurisée et des évolutions qui ont confirmé les outils de simulation de l'équipe.",
+          "Ce que Ferrari a peut-être perdu : quelques semaines de travail sur la voiture 2027, alors que le règlement change plus que prévu.",
+          "Ce qui arrive : un nouveau moteur est prévu pour 2027, avec l'objectif de réduire l'écart avec Mercedes.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Le verdict tombera en mars, aux premières courses de 2027. D'ici là, il reste à la Scuderia un dernier Grand Prix avec la SF-26, dimanche à Abou Dhabi, où Lewis Hamilton joue encore la 3e place du championnat pilotes.",
+      },
+    ],
+  },
+  {
+    slug: "red-bull-mclaren-10-millions-primes-abou-dhabi",
+    category: "Championnat",
+    title: "Red Bull – McLaren : près de 11 millions de dollars en jeu dimanche à Abou Dhabi",
+    lead:
+      "À égalité parfaite au championnat constructeurs, Red Bull et McLaren ne se battent pas seulement pour une place. L'écart de primes entre la 3e et la 4e place est estimé à 10 millions d'euros, soit environ 10,8 millions de dollars, qui se joueront sur une seule course.",
+    cover: {
+      src: "/articles/red-bull-mclaren-primes-abou-dhabi.jpg",
+      alt: "Portraits de Laurent Mekies, directeur de Red Bull, et d'Andrea Stella, directeur de McLaren",
+      credit:
+        "Laurent Mekies (Web Summit, novembre 2025) et Andrea Stella (GP de Chine 2024) · Photos : Web Summit (CC BY 4.0) et Liauzh (CC BY-SA 4.0) / Wikimedia Commons, recadrées et assemblées",
+      social: "/articles/red-bull-mclaren-primes-abou-dhabi-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-03",
+    tags: ["Red Bull", "McLaren", "Championnat constructeurs", "Primes", "GP d'Abou Dhabi", "Saison 2026"],
+    related: {
+      drivers: ["max-verstappen", "isack-hadjar", "lando-norris", "oscar-piastri"],
+      teams: ["redbull", "mclaren"],
+      circuits: ["yas-marina"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "456 points chacune. Depuis le Grand Prix du Qatar, Red Bull et McLaren sont à égalité stricte pour la 3e place du championnat constructeurs. Dimanche à Yas Marina, l'enjeu sportif se double d'un enjeu financier : selon les estimations relayées par Gulf News, l'écart de primes entre la 3e et la 4e place atteint environ 10 millions d'euros, soit près de 10,8 millions de dollars.",
+      },
+      {
+        type: "keyFigures",
+        title: "L'enjeu en chiffres",
+        items: [
+          { value: "10 M€", label: "d'écart de primes estimé entre la 3e et la 4e place" },
+          { value: "456", label: "points pour Red Bull comme pour McLaren" },
+          { value: "43", label: "points maximum par équipe dimanche" },
+          { value: "4 – 3", label: "victoires cette saison : avantage Red Bull en cas d'égalité" },
+        ],
+      },
+      { type: "h2", text: "Comment sont calculées les primes" },
+      {
+        type: "p",
+        text:
+          "Chaque année, la Formule 1 reverse aux équipes une partie de ses revenus. Une grande part de cette somme est répartie selon le classement final du championnat constructeurs : plus une équipe termine haut, plus sa part est importante. Les montants exacts ne sont pas publiés, mais chaque place gagnée ou perdue vaut plusieurs millions.",
+      },
+      {
+        type: "p",
+        text:
+          "Pour une écurie, 10 millions d'euros n'ont rien d'anecdotique. Avec le plafond budgétaire, chaque million compte. La somme peut financer une partie du développement de la voiture de l'an prochain, ou absorber le coût des réparations après des accidents.",
+      },
+      { type: "h2", text: "Une seule règle : marquer plus que l'autre" },
+      {
+        type: "p",
+        text:
+          "Le calcul est simple : l'équipe qui marquera le plus de points dimanche terminera 3e. En cas de nouvelle égalité, c'est le nombre de victoires qui départage. Red Bull en compte quatre, toutes signées Max Verstappen, contre trois pour McLaren. McLaren doit donc marquer strictement plus de points que sa rivale, ou gagner la course pour revenir à égalité de victoires.",
+      },
+      {
+        type: "list",
+        items: [
+          "Red Bull mise sur Max Verstappen, auteur de 316 des 456 points de l'équipe et quintuple vainqueur à Abou Dhabi.",
+          "McLaren s'appuie sur deux pilotes capables de marquer gros : Lando Norris (274 points) et Oscar Piastri (182).",
+          "Une victoire de Verstappen rapporte 25 points ; un double podium McLaren derrière lui en rapporte 33. Red Bull aurait alors besoin d'une 6e place ou mieux d'Isack Hadjar.",
+        ],
+      },
+      { type: "h2", text: "Mekies contre Stella" },
+      {
+        type: "p",
+        text:
+          "Ce duel oppose aussi deux directeurs d'équipe. Laurent Mekies, arrivé à la tête de Red Bull à l'été 2025, peut boucler sa première saison complète devant McLaren, sacrée chez les constructeurs en 2024 et 2025. Andrea Stella, lui, veut éviter une chute à la 4e place après ces deux titres. Et la dynamique joue pour McLaren : sur les deux dernières courses, l'équipe a marqué 58 points, contre 41 pour Red Bull.",
+      },
+      {
+        type: "quote",
+        text:
+          "Avec deux voitures capables de jouer le podium, McLaren a l'avantage du nombre. Avec Verstappen, Red Bull a l'avantage du talent. Dimanche, il y aura 10 millions d'euros pour départager les deux.",
+      },
+      {
+        type: "p",
+        text:
+          "Départ du Grand Prix d'Abou Dhabi le dimanche 6 décembre à 14h00 (heure française). Classements en direct et résultats à retrouver sur F1 Actu.",
+      },
+    ],
+  },
+  {
+    slug: "abou-dhabi-2026-records-stats-antonelli-verstappen-racing-bulls",
+    category: "Stats",
+    title: "Antonelli, Verstappen, Racing Bulls : les records et premières à suivre à Abou Dhabi",
+    lead:
+      "Un record de victoires à Yas Marina, une 11e victoire pour le champion, une première historique pour Faenza, le 200e départ de Pierre Gasly et 456 points partout : voici les cinq chiffres à connaître avant la dernière course de la saison 2026.",
+    cover: {
+      src: "/articles/abou-dhabi-2026-records-stats.jpg",
+      alt: "Portraits de Kimi Antonelli en casquette Mercedes et de Max Verstappen en casquette Red Bull",
+      credit:
+        "Kimi Antonelli et Max Verstappen à Melbourne en mars 2026 · Photos : Yu Chu Chin / Wikimedia Commons, licence CC BY-SA 4.0, recadrées et assemblées",
+      social: "/articles/abou-dhabi-2026-records-stats-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-03",
+    tags: ["GP d'Abou Dhabi", "Statistiques", "Records", "Max Verstappen", "Kimi Antonelli", "Racing Bulls", "Pierre Gasly"],
+    related: {
+      drivers: ["max-verstappen", "kimi-antonelli", "lewis-hamilton", "pierre-gasly", "liam-lawson", "arvid-lindblad"],
+      teams: ["redbull", "mercedes", "rb", "alpine", "mclaren"],
+      circuits: ["yas-marina"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Les deux titres sont attribués, mais la dernière course de la saison ne manque pas de chiffres à surveiller. Records, premières et anniversaires : voici ce qui peut entrer dans les livres d'histoire dimanche à Yas Marina.",
+      },
+      {
+        type: "keyFigures",
+        title: "Les 5 chiffres du week-end",
+        items: [
+          { value: "6", label: "victoires à Abou Dhabi : le record visé par Verstappen" },
+          { value: "11", label: "victoires sur la saison : l'objectif d'Antonelli" },
+          { value: "5e", label: "place des constructeurs, une première pour Faenza" },
+          { value: "200", label: "départs en Grand Prix pour Pierre Gasly" },
+        ],
+      },
+      { type: "h2", text: "1. Verstappen vise une 6e victoire record" },
+      {
+        type: "p",
+        text:
+          "Yas Marina est le jardin de Max Verstappen : il y a gagné cinq des six dernières éditions (2020, 2021, 2022, 2023 et 2025), seul Lando Norris l'ayant battu en 2024. Avec cinq succès, il partage le record du circuit avec Lewis Hamilton (2011, 2014, 2016, 2018 et 2019). Une victoire dimanche ferait de l'un ou de l'autre le premier pilote à gagner six fois à Abou Dhabi.",
+      },
+      { type: "h2", text: "2. Antonelli peut égaler le meilleur total de Hamilton" },
+      {
+        type: "p",
+        text:
+          "Champion du monde depuis Mexico, Kimi Antonelli a remporté 10 des 22 courses de la saison. Une 11e victoire lui permettrait d'égaler le record d'un pilote Mercedes sur une saison, détenu par Lewis Hamilton, vainqueur 11 fois en 2014, 2018, 2019 et 2020. Pas mal pour une deuxième saison en Formule 1.",
+      },
+      { type: "h2", text: "3. Racing Bulls vers une première historique" },
+      {
+        type: "p",
+        text:
+          "Avec 116 points, Racing Bulls compte 29 points d'avance sur Alpine pour la 5e place des constructeurs. Pour la dépasser, Alpine devrait marquer près de 30 points de plus que sa rivale dimanche, un scénario très improbable. L'écurie de Faenza n'avait jamais fait mieux que 6e, ni sous le nom de Minardi, ni sous ceux de Toro Rosso ou d'AlphaTauri.",
+      },
+      { type: "h2", text: "4. Le 200e départ de Pierre Gasly" },
+      {
+        type: "p",
+        text:
+          "Le pilote Alpine prendra dimanche le 200e départ de sa carrière en Grand Prix. Il dépassera ainsi Alain Prost (199 départs) et ne sera plus devancé que par Jean Alesi (201) parmi les pilotes français. Une saison marquée aussi par sa pole position à Monza.",
+      },
+      {
+        type: "quote",
+        text: "Ce sera aussi mon 200e départ en Formule 1. C'est assez incroyable de franchir ce cap.",
+        author: "Pierre Gasly",
+      },
+      { type: "h2", text: "5. 456 – 456 : l'égalité parfaite" },
+      {
+        type: "p",
+        text:
+          "Red Bull et McLaren abordent la finale avec exactement le même nombre de points pour la 3e place des constructeurs. L'équipe qui marquera le plus dimanche l'emportera, avec environ 10 millions d'euros de primes à la clé. En cas de nouvelle égalité, Red Bull passerait devant grâce à ses quatre victoires, contre trois pour McLaren.",
+      },
+      {
+        type: "p",
+        text:
+          "Et ce n'est pas tout : la 3e place du championnat pilotes se joue aussi entre George Russell (282 points), Lewis Hamilton (275) et Lando Norris (274). Départ dimanche 6 décembre à 14h00 (heure française), à suivre sur F1 Actu.",
+      },
+    ],
+  },
+  {
     slug: "gp-abou-dhabi-2026-guide-finale",
     category: "Avant-course",
     title: "GP d'Abou Dhabi 2026 : horaires, pneus, circuit et enjeux, le guide complet de la finale",
