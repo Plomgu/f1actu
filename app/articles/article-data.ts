@@ -50,6 +50,122 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "mercedes-aileron-macarena-deux-w17-prepare-2027",
+    category: "Technique",
+    title: "Aileron « Macarena » et deux W17 différentes : Mercedes prépare déjà 2027",
+    lead:
+      "Pour le dernier week-end de la saison, Mercedes transforme Abou Dhabi en banc d'essai. George Russell teste en essais libres une version maison de l'aileron « Macarena », Kimi Antonelli roule avec une W17 hybride. Objectif : comprendre pourquoi la voiture était si dominante au Qatar, avant un règlement 2027 qui réduira l'appui aérodynamique.",
+    cover: {
+      src: "/articles/mercedes-w17-macarena-2027.jpg",
+      alt: "Gros plan sur l'arrière et l'aileron de la Mercedes W17 de George Russell en piste",
+      credit:
+        "La Mercedes W17 de George Russell lors des essais libres du GP d'Australie 2026 · Photo : Yu Chu Chin / Wikimedia Commons, licence CC BY-SA 4.0, recadrée",
+      social: "/articles/mercedes-w17-macarena-2027-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-04",
+    tags: ["Mercedes", "W17", "Aileron Macarena", "Aérodynamique", "Saison 2027", "GP d'Abou Dhabi"],
+    related: {
+      drivers: ["george-russell", "kimi-antonelli"],
+      teams: ["mercedes", "ferrari", "redbull", "mclaren", "haas"],
+      circuits: ["yas-marina", "doha"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Les deux titres sont dans la poche, mais Mercedes ne compte pas profiter du paysage à Yas Marina. L'équipe allemande a prévu un programme d'essais chargé pour les séances libres de ce vendredi, avec deux expériences en parallèle. Et les deux regardent déjà vers 2027.",
+      },
+      {
+        type: "keyFigures",
+        title: "Le programme de Mercedes",
+        items: [
+          { value: "2", label: "W17 dans deux configurations différentes" },
+          { value: "+1 s", label: "l'avance de la W17 par moments au Qatar, selon Toto Wolff" },
+          { value: "4", label: "équipes ayant déjà roulé avec un aileron de type « Macarena »" },
+          { value: "13 / 22", label: "victoires pour Mercedes cette saison" },
+        ],
+      },
+      { type: "h2", text: "Russell et l'aileron « Macarena »" },
+      {
+        type: "p",
+        text:
+          "Le surnom vient de Ferrari, qui a dévoilé le concept dès les essais d'avant-saison. Avec les règles 2026, les ailerons changent de position entre les virages et les lignes droites. Sur l'aileron de la Scuderia, le volet supérieur ne se contente pas de se relever : il pivote presque complètement sur lui-même en ligne droite, pour réduire au maximum la traînée. Un mouvement que Fred Vasseur avait comparé à la célèbre danse des années 1990.",
+      },
+      {
+        type: "p",
+        text:
+          "Red Bull et McLaren ont depuis adopté leur propre version, et Haas a testé la sienne au Qatar. Mercedes rejoint le club à Abou Dhabi, mais seulement pour apprendre. Sa version, sans mécanisme central pour actionner le volet, est montée sur la voiture de Russell pour les essais libres uniquement. Elle ne sera utilisée ni en qualifications ni en course.",
+      },
+      { type: "h2", text: "Antonelli et la W17 « hybride »" },
+      {
+        type: "p",
+        text:
+          "La deuxième expérience concerne Antonelli. Le champion du monde garde le dernier fond plat, introduit lors de la manche disputée à Sepang en octobre, mais retrouve les anciens pontons et l'ancien capot moteur. Russell, lui, roule avec la configuration complète utilisée au Qatar. Cette comparaison entre les deux voitures doit permettre d'isoler l'effet de chaque pièce.",
+      },
+      {
+        type: "list",
+        items: [
+          "Voiture de Russell : configuration du Qatar (fond plat et carrosserie de Sepang) et aileron « Macarena » en essais libres.",
+          "Voiture d'Antonelli : fond plat de Sepang, anciens pontons et ancien capot moteur.",
+          "Ce qu'on cherche : savoir si les gains du nouveau fond plat peuvent être conservés sans les défauts de la nouvelle carrosserie.",
+        ],
+      },
+      { type: "h2", text: "Le mystère du Qatar" },
+      {
+        type: "p",
+        text:
+          "Au Qatar, la W17 a écrasé la concurrence. Kimi Antonelli s'est imposé avec plus de 31 secondes d'avance sur son équipier, lui-même handicapé par des débris coincés sous sa voiture, et plus de 33 secondes sur la première McLaren.",
+      },
+      {
+        type: "quote",
+        text: "Par moments, nous étions plus d'une seconde plus rapides sans nécessairement attaquer énormément.",
+        author: "Toto Wolff, directeur de Mercedes",
+      },
+      {
+        type: "p",
+        text:
+          "Mais Mercedes ne sait pas exactement pourquoi. Toto Wolff avance deux pistes : le revêtement très lisse de Losail et un tracé fait de beaucoup de virages rapides et de peu de virages lents. Or, selon l'équipe, le package introduit à Sepang fonctionne dans une plage de réglages plus étroite. Il aurait aussi augmenté la traînée et laisse des questions ouvertes sur la performance dans les virages lents.",
+      },
+      {
+        type: "quote",
+        text:
+          "C'est pour cela que c'est un très bon exercice d'aller à Abu Dhabi, où tous ces éléments sont un peu moins réunis.",
+        author: "Toto Wolff",
+      },
+      {
+        type: "p",
+        text:
+          "Yas Marina offre en effet le profil inverse du Qatar : de longues lignes droites, où la traînée coûte cher, et un dernier secteur fait de virages lents. Si la W17 y reste aussi dominante, Mercedes saura que son avance ne tient pas qu'aux caractéristiques de Losail.",
+      },
+      { type: "h2", text: "Ce que ces tests disent de 2027" },
+      {
+        type: "p",
+        text:
+          "Ces essais ne servent presque plus à 2026 : la saison s'achève dimanche. Ils servent à choisir la direction de la voiture de l'an prochain. Le règlement 2027 modifie l'aérodynamique et réduira l'appui des monoplaces, comme l'a rappelé Antonelli.",
+      },
+      {
+        type: "quote",
+        text:
+          "Il y aura des modifications du règlement pour 2027 qui entraîneront une perte d'appui aérodynamique. Il sera important de comprendre quelle direction prendre, y compris pour les pontons.",
+        author: "Kimi Antonelli",
+      },
+      {
+        type: "list",
+        items: [
+          "Le fond plat : avec moins d'appui l'an prochain, savoir quelle part de la performance vient du fond plat, et à quel point il est sensible aux réglages, devient essentiel pour dessiner celui de 2027.",
+          "La traînée : avec des moteurs dont la moitié de la puissance est électrique, chaque gain de traînée en ligne droite économise de l'énergie. C'est tout l'intérêt de l'aileron « Macarena », que Haas évalue déjà pour 2027.",
+          "La méthode : comparer deux voitures sur la même piste, le même jour, donne des données bien plus fiables que la simulation seule.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Mercedes n'est pas la seule à regarder vers l'avenir. Chez Ferrari, Fred Vasseur a reconnu cette semaine qu'il aurait peut-être dû arrêter plus tôt le développement de la SF-26, et prévenu que le règlement 2027 était « pas si stable » qu'il n'y paraît. Avec son avance actuelle, Mercedes a le luxe de pouvoir préparer l'avenir dès maintenant. Les premières réponses tomberont avec les essais libres de ce vendredi, à 10h30 et 14h00 (heure française).",
+      },
+    ],
+  },
+  {
     slug: "verstappen-lambiase-dernier-grand-prix-abou-dhabi",
     category: "Portrait",
     title: "Verstappen et Lambiase : dernier Grand Prix pour le duo aux 75 victoires",
