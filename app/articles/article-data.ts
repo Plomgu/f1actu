@@ -50,6 +50,100 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "verstappen-lambiase-dernier-grand-prix-abou-dhabi",
+    category: "Portrait",
+    title: "Verstappen et Lambiase : dernier Grand Prix pour le duo aux 75 victoires",
+    lead:
+      "Le Grand Prix d'Abou Dhabi sera le dernier de Gianpiero Lambiase au côté de Max Verstappen. Après dix ans, 75 victoires et quatre titres, l'ingénieur de course quitte Red Bull pour McLaren. « Il n'est pas seulement mon ingénieur de course, c'est aussi mon ami », confie le Néerlandais.",
+    cover: {
+      src: "/articles/verstappen-lambiase-derniere-danse.jpg",
+      alt: "Max Verstappen, tête baissée, casquette Red Bull sur la tête",
+      credit:
+        "Max Verstappen à Melbourne en mars 2026 · Photo : Yu Chu Chin / Wikimedia Commons, licence CC BY-SA 4.0, recadrée",
+      social: "/articles/verstappen-lambiase-derniere-danse-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-04",
+    tags: ["Max Verstappen", "Gianpiero Lambiase", "Red Bull", "McLaren", "GP d'Abou Dhabi", "Saison 2026"],
+    related: {
+      drivers: ["max-verstappen"],
+      teams: ["redbull", "mclaren", "aston-martin"],
+      circuits: ["yas-marina"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "« GP », comme tout le paddock l'appelle, ne sera plus dans l'oreille de Max Verstappen la saison prochaine. Gianpiero Lambiase, son ingénieur de course depuis ses débuts chez Red Bull en 2016, vivra dimanche à Yas Marina son dernier Grand Prix avec l'écurie autrichienne avant de rejoindre McLaren. Verstappen l'a confirmé jeudi devant les médias.",
+      },
+      {
+        type: "keyFigures",
+        title: "Le duo en chiffres",
+        items: [
+          { value: "10", label: "saisons ensemble, depuis le GP d'Espagne 2016" },
+          { value: "75", label: "victoires en Grand Prix pour Verstappen depuis leurs débuts" },
+          { value: "4", label: "titres de champion du monde, de 2021 à 2024" },
+          { value: "68", label: "pole positions" },
+        ],
+      },
+      { type: "h2", text: "Tout a commencé par une victoire" },
+      {
+        type: "p",
+        text:
+          "L'histoire commence en mai 2016. Promu chez Red Bull après quatre courses chez Toro Rosso, Verstappen, 18 ans, découvre son nouvel ingénieur au Grand Prix d'Espagne. Il le gagne immédiatement, devenant le plus jeune vainqueur de l'histoire de la Formule 1. Dix ans plus tard, le duo compte 75 victoires. Selon Sky Sports, seuls Lewis Hamilton et son ingénieur Peter Bonnington ont gagné plus de courses ensemble.",
+      },
+      {
+        type: "quote",
+        text:
+          "Nous avons pris un excellent départ ensemble, en remportant immédiatement notre première course. Nous avons vécu des moments extraordinaires, remporté des championnats, connu de grands moments en piste.",
+        author: "Max Verstappen",
+      },
+      {
+        type: "p",
+        text:
+          "Au fil des saisons, leurs échanges à la radio sont devenus un classique de la Formule 1 : le ton sec de Lambiase, les répliques piquantes de Verstappen, et une confiance totale entre les deux hommes. L'ingénieur était devenu au fil des ans bien plus que la voix du pilote : il dirigeait aussi les opérations de course de Red Bull.",
+      },
+      { type: "h2", text: "« C'est aussi mon ami »" },
+      {
+        type: "p",
+        text:
+          "Le duo a aussi traversé des épreuves loin des circuits. Verstappen évoque « des moments difficiles en dehors de la piste, dans nos vies privées », sans entrer dans les détails, et la fierté de les avoir surmontés ensemble.",
+      },
+      {
+        type: "quote",
+        text:
+          "Il n'est pas seulement mon ingénieur de course, c'est aussi mon ami, et je pense qu'au bout du compte, cela signifie encore plus pour moi que tout ce que nous avons réellement accompli en piste.",
+        author: "Max Verstappen",
+      },
+      {
+        type: "quote",
+        text:
+          "Bien sûr, notre relation professionnelle prendra fin après ce week-end, mais notre amitié se poursuivra. Il va certainement me manquer. Mais en même temps, j'ai vraiment hâte de vivre ce week-end ensemble une dernière fois.",
+        author: "Max Verstappen",
+      },
+      { type: "h2", text: "Qui prend la suite ?" },
+      {
+        type: "list",
+        items: [
+          "Gianpiero Lambiase rejoindra McLaren comme directeur de la compétition, au plus tard en 2028. La date exacte de son arrivée est encore discutée entre les deux équipes.",
+          "Tom Hart devient l'ingénieur de course de Verstappen à plein temps dès la saison prochaine. Il a déjà occupé le poste lors des quatre dernières courses (Austin, São Paulo, Las Vegas et Qatar), dont la victoire de Las Vegas. Promis à Williams, il a été retenu par Red Bull, à la demande de Verstappen selon Nextgen-Auto.",
+          "Tom McCullough, qui arrive d'Aston Martin, reprend le poste de directeur des opérations de course occupé par Lambiase.",
+        ],
+      },
+      { type: "h2", text: "Une dernière danse sous haute tension" },
+      {
+        type: "p",
+        text:
+          "Absent au Qatar pour raisons personnelles, Lambiase sera bien de retour sur le muret à Yas Marina. Et ce dernier Grand Prix ne sera pas une simple formalité. Red Bull et McLaren sont à égalité parfaite, 456 points chacune, pour la 3e place du championnat constructeurs, avec environ 10 millions d'euros de primes en jeu. Verstappen, déjà vice-champion, peut aussi devenir le premier pilote à gagner six fois à Abou Dhabi.",
+      },
+      {
+        type: "p",
+        text:
+          "Battre dimanche la future équipe de son ingénieur, pour son dernier Grand Prix avec lui : le scénario ne manquerait pas de piquant. Départ dimanche 6 décembre à 14h00 (heure française), à suivre sur F1 Actu.",
+      },
+    ],
+  },
+  {
     slug: "verstappen-kelly-piquet-deuxieme-enfant",
     category: "People",
     title: "Max Verstappen bientôt papa pour la deuxième fois",
