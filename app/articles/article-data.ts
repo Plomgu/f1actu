@@ -50,6 +50,80 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "lambiase-mclaren-red-bull-accord-conference-dimanche",
+    category: "Transferts",
+    title: "Lambiase : McLaren et Red Bull ont trouvé un accord, une conférence de presse prévue dimanche",
+    lead:
+      "Zak Brown l'a confirmé : McLaren et Red Bull se sont entendues sur le transfert de Gianpiero Lambiase, l'ingénieur de course de Max Verstappen. Reste à savoir quand il arrivera à Woking. McLaren a ajouté dimanche matin une conférence de presse avec Brown et Andrea Stella, qui n'était pas prévue au départ.",
+    cover: {
+      src: "/articles/lambiase-mclaren-accord-conference.jpg",
+      alt: "La voie des stands de Marina Bay de nuit, éclairée par les projecteurs, avec une monoplace qui s'éloigne",
+      credit:
+        "La voie des stands du GP de Singapour 2014 · Photo : Morio / Wikimedia Commons, licence CC BY-SA 4.0, recadrée",
+      social: "/articles/lambiase-mclaren-accord-conference-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-05",
+    tags: ["Gianpiero Lambiase", "McLaren", "Red Bull", "Max Verstappen", "Zak Brown", "Andrea Stella", "GP d'Abou Dhabi"],
+    related: {
+      drivers: ["max-verstappen"],
+      teams: ["mclaren", "redbull"],
+      circuits: ["yas-marina"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Le dossier a avancé. Gianpiero Lambiase vivra dimanche à Yas Marina son dernier Grand Prix au côté de Max Verstappen, et l'on sait désormais que son départ vers McLaren est réglé entre les deux équipes. Zak Brown, le patron de McLaren, a confirmé qu'un accord existe avec Red Bull, sans en dévoiler les termes.",
+      },
+      {
+        type: "quote",
+        text: "Nous avons mis quelque chose en place avec Red Bull, dont nous parlerons en temps voulu.",
+        author: "Zak Brown, directeur général de McLaren Racing",
+      },
+      {
+        type: "keyFigures",
+        title: "Ce que l'on sait",
+        items: [
+          { value: "Accord", label: "confirmé entre McLaren et Red Bull, selon Zak Brown" },
+          { value: "2028", label: "au plus tard, pour l'arrivée de Lambiase chez McLaren" },
+          { value: "Dimanche", label: "conférence de presse de Zak Brown et Andrea Stella à Abou Dhabi" },
+        ],
+      },
+      { type: "h2", text: "Une conférence ajoutée au dernier moment" },
+      {
+        type: "p",
+        text:
+          "McLaren a ajouté à son programme une conférence de presse dimanche matin, avant le dernier Grand Prix de la saison. Zak Brown et Andrea Stella, le directeur de l'équipe, y répondront aux questions des médias. Ce rendez-vous n'était pas prévu au départ. L'équipe n'a pas précisé ce qui y sera abordé.",
+      },
+      {
+        type: "p",
+        text:
+          "Le moment n'a rien d'anodin. La conférence aura lieu quelques heures avant le dernier départ de Lambiase sous les couleurs de Red Bull, et le jour où McLaren et Red Bull, à égalité de points, se disputent la 3e place du championnat constructeurs.",
+      },
+      { type: "h2", text: "Ce qui pourrait être annoncé" },
+      {
+        type: "list",
+        items: [
+          "La date d'arrivée de Lambiase. C'est la grande inconnue. Le calendrier exact n'a pas été annoncé, McLaren s'est seulement engagée sur une arrivée « au plus tard en 2028 ».",
+          "Les contours de son poste. Lambiase sera directeur des opérations sportives de McLaren. La conférence pourrait préciser son rôle et son rang dans l'organigramme, aux côtés d'Andrea Stella.",
+          "Les termes de l'accord avec Red Bull. Zak Brown promet d'en parler « en temps voulu ». Dimanche pourrait être ce moment, ou non.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "RUMEUR — Une arrivée de Lambiase chez McLaren avant 2028 est évoquée dans le paddock. Personne ne l'a confirmée à ce stade, ni chez McLaren, ni chez Red Bull.",
+      },
+      { type: "h2", text: "Côté Red Bull, la relève est prête" },
+      {
+        type: "p",
+        text:
+          "Red Bull a déjà organisé l'après-Lambiase. Tom Hart devient l'ingénieur de course de Verstappen à plein temps la saison prochaine, après avoir occupé le poste lors des quatre dernières courses. Tom McCullough, qui arrive d'Aston Martin, reprend le poste de directeur des opérations de course. Pour Verstappen et son ingénieur, ensemble depuis 2016, il reste un Grand Prix : départ dimanche 6 décembre à 14h00 (heure française), à suivre sur F1 Actu.",
+      },
+    ],
+  },
+  {
     slug: "mercedes-aileron-macarena-deux-w17-prepare-2027",
     category: "Technique",
     title: "Aileron « Macarena » et deux W17 différentes : Mercedes prépare déjà 2027",
