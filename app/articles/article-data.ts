@@ -50,6 +50,87 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "gp-abou-dhabi-2026-hadjar-premiere-pole",
+    category: "Qualifications",
+    title: "GP d'Abou Dhabi : Isack Hadjar signe la première pole position de sa carrière",
+    lead:
+      "Isack Hadjar partira en tête du dernier Grand Prix de la saison. Le pilote Red Bull a dominé les trois phases des qualifications à Yas Marina et décroche la première pole de sa carrière en 1:23.956, devant Kimi Antonelli et George Russell. Max Verstappen est 4e, les McLaren 5e et 7e.",
+    cover: {
+      src: "/articles/hadjar-pole-abou-dhabi.jpg",
+      alt: "Isack Hadjar, souriant, en veste Red Bull, le poing serré",
+      credit:
+        "Isack Hadjar à Melbourne en mars 2026 · Photo : Yu Chu Chin / Wikimedia Commons, licence CC BY-SA 4.0, recadrée",
+      social: "/articles/hadjar-pole-abou-dhabi-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-05",
+    tags: ["Isack Hadjar", "Red Bull", "Qualifications", "Pole position", "GP d'Abou Dhabi", "Saison 2026"],
+    related: {
+      drivers: ["isack-hadjar", "kimi-antonelli", "george-russell", "max-verstappen", "oscar-piastri", "lando-norris"],
+      teams: ["redbull", "mercedes", "mclaren"],
+      circuits: ["yas-marina"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Il a gardé le meilleur pour la fin. Pour le dernier samedi de la saison, Isack Hadjar s'est offert la première pole position de sa carrière en Formule 1. Le Français a signé le meilleur temps en Q1, en Q2 puis en Q3, et il a été le seul pilote à descendre sous la barre des 1:24 sur le circuit de Yas Marina.",
+      },
+      {
+        type: "keyFigures",
+        title: "La pole en chiffres",
+        items: [
+          { value: "1:23.956", label: "le temps de la pole, seul tour sous les 1:24" },
+          { value: "3/3", label: "Hadjar a été le plus rapide en Q1, en Q2 et en Q3" },
+          { value: "~0,1 s", label: "l'écart avec Kimi Antonelli, 2e" },
+          { value: "7", label: "fois que Hadjar devance Verstappen en qualifications cette saison" },
+        ],
+      },
+      { type: "h2", text: "Antonelli tout près, Verstappen décroche en Q3" },
+      {
+        type: "p",
+        text:
+          "Kimi Antonelli a bien failli lui voler la vedette. Le champion du monde a trouvé plus de six dixièmes dans son dernier tour, mais il échoue à environ un dixième de Hadjar. George Russell complète une deuxième ligne 100 % Mercedes.",
+      },
+      {
+        type: "p",
+        text:
+          "Max Verstappen avait pourtant été dans le coup. En Q2, il n'était qu'à quelques centièmes de son équipier. Mais le Néerlandais a reculé en Q3, en se plaignant d'un manque d'adhérence, et partira 4e. Il s'est aussi plaint d'une sortie des stands dangereuse de la Haas d'Oliver Bearman (« clairement une sortie dangereuse », a-t-il lâché). L'équipe américaine fait l'objet d'une enquête des commissaires.",
+      },
+      { type: "h2", text: "Avantage Red Bull dans la bataille pour la 3e place" },
+      {
+        type: "p",
+        text:
+          "Cette pole tombe à pic pour Red Bull. L'équipe est à égalité avec McLaren pour la 3e place du championnat constructeurs, avec près de 10 millions d'euros de primes en jeu. Et la grille lui sourit : Red Bull place ses voitures en 1re et 4e positions, McLaren seulement en 5e (Oscar Piastri) et 7e (Lando Norris). Les McLaren avaient pourtant signé le meilleur temps de la dernière séance d'essais libres, mais leur rythme s'est évaporé en qualifications.",
+      },
+      {
+        type: "list",
+        items: [
+          "1. Isack Hadjar (Red Bull) – 1:23.956",
+          "2. Kimi Antonelli (Mercedes)",
+          "3. George Russell (Mercedes)",
+          "4. Max Verstappen (Red Bull)",
+          "5. Oscar Piastri (McLaren)",
+          "6. Lewis Hamilton (Ferrari)",
+          "7. Lando Norris (McLaren)",
+          "8. Charles Leclerc (Ferrari)",
+          "9. Arvid Lindblad (Racing Bulls)",
+          "10. Liam Lawson (Racing Bulls)",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Pierre Gasly, 11e, est éliminé en Q2 juste devant Nico Hulkenberg, qui a perdu un premier temps pour dépassement des limites de piste. Gabriel Bortoleto, arrêté en piste en début de Q2, partira 16e. Les deux Cadillac ferment la grille. Le classement reste provisoire en attendant d'éventuelles pénalités.",
+      },
+      {
+        type: "p",
+        text:
+          "Reste à transformer l'essai. Départ du Grand Prix d'Abou Dhabi dimanche 6 décembre à 14h00 (heure française), à suivre en direct sur F1 Actu.",
+      },
+    ],
+  },
+  {
     slug: "lambiase-mclaren-red-bull-accord-conference-dimanche",
     category: "Transferts",
     title: "Lambiase : McLaren et Red Bull ont trouvé un accord, une conférence de presse prévue dimanche",
