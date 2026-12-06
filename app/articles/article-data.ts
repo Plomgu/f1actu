@@ -46,9 +46,287 @@ export type Article = {
    */
   related?: { drivers?: string[]; teams?: string[]; circuits?: string[] };
   body: ArticleBlock[];
+  /** Sources citées, affichées en bas de l'article. */
+  sources?: { name: string; url: string }[];
 };
 
 export const articles: Article[] = [
+  {
+    slug: "red-bull-3e-constructeurs-penalite-norris-abou-dhabi",
+    category: "Championnat",
+    title: "Red Bull 3e au championnat constructeurs… grâce à une pénalité de Norris après la course",
+    lead:
+      "À l'arrivée du Grand Prix d'Abou Dhabi, McLaren tenait la 3e place du championnat constructeurs avec un point d'avance. Plus de trois heures plus tard, une pénalité de cinq secondes infligée à Lando Norris a tout renversé : Red Bull termine la saison 3e, avec 485 points contre 484.",
+    cover: {
+      src: "/articles/red-bull-3e-constructeurs-penalite-norris.jpg",
+      alt: "La McLaren de Lando Norris et la Mercedes de George Russell roue dans roue en ligne droite",
+      credit:
+        "Lando Norris et George Russell à Silverstone en juillet 2026 · Photo : Jason Puddephatt / Wikimedia Commons, licence CC BY-SA 4.0, recadrée",
+      social: "/articles/red-bull-3e-constructeurs-penalite-norris-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-06",
+    tags: ["Red Bull", "McLaren", "Lando Norris", "Championnat constructeurs", "Pénalité", "GP d'Abou Dhabi", "Saison 2026"],
+    related: {
+      drivers: ["lando-norris", "george-russell", "max-verstappen", "isack-hadjar", "oscar-piastri"],
+      teams: ["redbull", "mclaren", "mercedes"],
+      circuits: ["yas-marina"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "La saison 2026 s'est jouée après le drapeau à damier. Red Bull et McLaren arrivaient à Yas Marina à égalité parfaite, 456 points chacune, pour la 3e place du championnat constructeurs. Une dizaine de millions de dollars de primes étaient en jeu. Au soir de la course, c'est Red Bull qui l'emporte, d'un tout petit point, et sur décision des commissaires.",
+      },
+      {
+        type: "keyFigures",
+        title: "Le classement final",
+        items: [
+          { value: "485", label: "points pour Red Bull, 3e du championnat constructeurs" },
+          { value: "484", label: "points pour McLaren, 4e" },
+          { value: "5 s", label: "de pénalité pour Lando Norris, rétrogradé de la 4e à la 5e place" },
+          { value: "+3 h", label: "le verdict est tombé un peu plus de trois heures après l'arrivée" },
+        ],
+      },
+      { type: "h2", text: "À l'arrivée, McLaren tenait la 3e place" },
+      {
+        type: "p",
+        text:
+          "Sur la piste, le compte semblait bon pour McLaren. Max Verstappen a gagné (25 points), mais Isack Hadjar, parti de la pole, n'a terminé que 8e (4 points) : 29 points pour Red Bull. En face, Oscar Piastri 2e (18 points) et Lando Norris 4e (12 points) en rapportaient 30. McLaren passait devant, 486 points contre 485.",
+      },
+      { type: "h2", text: "La pénalité qui renverse tout" },
+      {
+        type: "p",
+        text:
+          "Tout s'est joué dans l'avant-dernier tour. Au virage 6, Norris s'est battu avec la Mercedes de George Russell et a quitté la piste. Les commissaires ont estimé qu'il en avait tiré un avantage durable. Ils ont réduit la sanction à cinq secondes, parce que le Britannique avait tenté de rendre une partie de l'avantage gagné, mais pas la position.",
+      },
+      {
+        type: "p",
+        text:
+          "Avec ces cinq secondes, Norris recule de la 4e à la 5e place, derrière Russell. Il perd deux points (10 au lieu de 12), et McLaren avec lui : 484 points, un de moins que Red Bull.",
+      },
+      {
+        type: "quote",
+        text: "Je ne peux pas me permettre un contact un jour comme aujourd'hui. J'ai simplement dû l'éviter et partir à droite.",
+        author: "Lando Norris, cité par The Race",
+      },
+      {
+        type: "p",
+        text:
+          "Juste après la course, Andrea Stella pensait que l'incident en resterait là. « Je pense que les commissaires estimeront qu'aucune voiture n'est principalement fautive », avait déclaré le directeur de McLaren à Sky Sports. Les commissaires ont vu les choses autrement.",
+      },
+      { type: "h2", text: "Fin de règne pour McLaren" },
+      {
+        type: "p",
+        text:
+          "Le symbole est cruel pour McLaren. Championne du monde des constructeurs en 2024 et en 2025, l'écurie de Woking termine 2026 au pied du podium du championnat, privée d'une dizaine de millions de dollars de primes. Red Bull, elle, sauve sa saison au bout d'une finale à rebondissements : la victoire de Verstappen pour la dernière course de Gianpiero Lambiase, puis cette 3e place obtenue en coulisses.",
+      },
+    ],
+    sources: [
+      { name: "Sky Sports – McLaren perd la 3e place après la pénalité de Norris", url: "https://www.skysports.com/f1/news/13620687/mclaren-lose-third-in-2026-f1-constructors-championship-to-red-bull-after-lando-norris-given-post-abu-dhabi-gp-time-penalty" },
+      { name: "The Race – McLaren loses third in F1 constructors' battle after Norris penalty", url: "https://www.the-race.com/formula-1/mclaren-loses-third-in-f1-constructors-battle-after-norris-penalty/" },
+      { name: "Crash.net – Résultats complets du GP d'Abou Dhabi après la pénalité", url: "https://www.crash.net/f1/results/1112208/1/f1-abu-dhabi-grand-prix-full-race-results" },
+    ],
+  },
+  {
+    slug: "verstappen-gagne-abou-dhabi-derniere-course-lambiase",
+    category: "Course",
+    title: "Verstappen gagne à Abou Dhabi pour la dernière course de Lambiase",
+    lead:
+      "Max Verstappen a remporté le dernier Grand Prix de la saison en dépassant Oscar Piastri dans l'avant-dernier tour. C'est sa 6e victoire à Yas Marina, un record, et la dernière avec Gianpiero Lambiase, son ingénieur de course depuis 2016. « Quel beau conte de fées », lui a glissé « GP » à la radio.",
+    cover: {
+      src: "/articles/verstappen-victoire-abou-dhabi-derniere-lambiase.jpg",
+      alt: "La Red Bull RB22 de Max Verstappen en piste de nuit, sous les projecteurs",
+      credit:
+        "Max Verstappen lors de la course sprint du GP de Singapour 2026 · Photo : Liauzh / Wikimedia Commons, licence CC BY-SA 4.0, recadrée",
+      social: "/articles/verstappen-victoire-abou-dhabi-derniere-lambiase-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-06",
+    tags: ["Max Verstappen", "Gianpiero Lambiase", "Red Bull", "Oscar Piastri", "GP d'Abou Dhabi", "Saison 2026"],
+    related: {
+      drivers: ["max-verstappen", "oscar-piastri", "kimi-antonelli"],
+      teams: ["redbull", "mclaren", "mercedes"],
+      circuits: ["yas-marina"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Le scénario était presque trop beau. Pour le dernier Grand Prix de Gianpiero Lambiase à son côté, Max Verstappen a gagné à Abou Dhabi, au terme d'une course qu'il a pourtant failli abandonner. Le Néerlandais a dépassé Oscar Piastri dans l'avant-dernier tour et s'impose avec 1,672 s d'avance sur l'Australien. Kimi Antonelli, le champion du monde, complète le podium.",
+      },
+      {
+        type: "keyFigures",
+        title: "Une victoire pour l'histoire",
+        items: [
+          { value: "6", label: "victoires à Yas Marina pour Verstappen, record du circuit à lui seul" },
+          { value: "5", label: "victoires pour Verstappen cette saison" },
+          { value: "76", label: "victoires pour le duo Verstappen–Lambiase, selon Crash.net" },
+          { value: "57", label: "le tour du dépassement décisif sur Piastri, sur 58" },
+        ],
+      },
+      { type: "h2", text: "« Quel beau conte de fées »" },
+      {
+        type: "p",
+        text:
+          "Après l'arrivée, la radio a donné lieu à un dernier échange entre les deux hommes, ensemble depuis le Grand Prix d'Espagne 2016. Les transcriptions publiées varient légèrement, mais le sens est le même.",
+      },
+      {
+        type: "quote",
+        text: "Quel beau conte de fées, mon pote. Tu viens de résumer les onze dernières années. Merci beaucoup, mon ami.",
+        author: "Gianpiero Lambiase, à la radio",
+      },
+      {
+        type: "quote",
+        text: "Merci, mon pote. On a tout donné, comme toujours. Merci beaucoup pour toutes ces années.",
+        author: "Max Verstappen, à la radio",
+      },
+      {
+        type: "p",
+        text:
+          "Lambiase rejoindra McLaren, au plus tard en 2028. Dès la saison prochaine, c'est Tom Hart qui sera dans l'oreille de Verstappen.",
+      },
+      { type: "h2", text: "Une course qu'il a failli abandonner" },
+      {
+        type: "p",
+        text:
+          "La victoire est d'abord venue d'un coup stratégique. Red Bull a arrêté Verstappen dès le 15e tour pour chausser des pneus mediums. Mercedes a réagi en rappelant Antonelli, alors en tête, mais le passage d'Isack Hadjar dans la voie des stands au même moment a forcé l'équipe à retenir l'Italien dans son emplacement. Verstappen en est sorti devant.",
+      },
+      {
+        type: "p",
+        text:
+          "La suite a été bien plus pénible. Au milieu de la course, Verstappen s'est plaint à la radio d'une direction lourde et d'une colonne de direction qui se déformait. « Impossible. Ma voiture tombe en morceaux. C'est une blague », a-t-il lâché.",
+      },
+      {
+        type: "quote",
+        text: "Le relais du milieu a été horrible, au point que j'ai presque voulu abandonner avec tous les problèmes que j'avais.",
+        author: "Max Verstappen, en conférence de presse",
+      },
+      {
+        type: "p",
+        text:
+          "Il a pourtant tenu bon, signé le meilleur tour en course (1:27.335 au 36e tour), puis porté l'attaque décisive sur Piastri dans l'avant-dernier tour.",
+      },
+      { type: "h2", text: "Une victoire pour son oncle" },
+      {
+        type: "p",
+        text:
+          "L'émotion dépassait le cadre de la piste. Verstappen a dédié sa victoire à son oncle Johan, décédé cette semaine.",
+      },
+      {
+        type: "quote",
+        text: "J'avais promis à ma famille, à ma tante, à mes cousins, que j'allais gagner pour lui, et je l'ai fait aujourd'hui.",
+        author: "Max Verstappen",
+      },
+      {
+        type: "p",
+        text:
+          "Antonelli, lui, parle d'« une fin douce-amère » : « Je pense que la victoire était possible aujourd'hui, mais dans l'ensemble, j'ai l'impression d'avoir vécu une saison incroyable. » Quant à Red Bull, la soirée s'est encore mieux terminée : une pénalité infligée à Lando Norris après la course lui offre la 3e place du championnat constructeurs.",
+      },
+    ],
+    sources: [
+      { name: "Formula1.com – Compte rendu du GP d'Abou Dhabi 2026", url: "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW" },
+      { name: "Sky Sports – Verstappen remporte la finale de la saison", url: "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli" },
+      { name: "Crash.net – Les larmes de Verstappen après sa victoire", url: "https://www.crash.net/f1/news/1112215/1/teary-max-verstappen-explains-emotional-abu-dhabi-gp-victory" },
+      { name: "Crash.net – Verstappen a voulu abandonner", url: "https://www.crash.net/f1/news/1112219/1/max-verstappen-wanted-retire-car-abu-dhabi-gp-kept-me-going" },
+      { name: "Yahoo Sports – Le message radio entre Verstappen et Lambiase", url: "https://sports.yahoo.com/f1/articles/verstappen-lambiase-share-emotional-team-144200189.html" },
+      { name: "Formula1.com – Antonelli : « Une fin douce-amère »", url: "https://www.formula1.com/en/latest/article/a-bittersweet-end-antonelli-disappointed-to-miss-out-on-victory-in-abu-dhabi-grand-prix-season-finale.2JprZgzzlgQzGYLqa6d2A4" },
+    ],
+  },
+  {
+    slug: "gp-abou-dhabi-2026-hadjar-de-la-pole-a-la-8e-place",
+    category: "Course",
+    title: "De la pole à la 8e place : la désillusion d'Isack Hadjar à Abou Dhabi",
+    lead:
+      "Au lendemain de la première pole de sa carrière, Isack Hadjar a vécu une course à oublier. Passé dès le premier virage par Kimi Antonelli, le Français a reculé jusqu'à la 8e place. « J'avais juste l'impression de ralentir l'équipe aujourd'hui », a-t-il reconnu.",
+    cover: {
+      src: "/articles/gp-abou-dhabi-2026-hadjar-pole-huitieme.jpg",
+      alt: "La Red Bull RB22 d'Isack Hadjar en piste, photographiée à travers le grillage",
+      credit:
+        "Isack Hadjar lors du GP de Bahreïn 2026 · Photo : Liauzh / Wikimedia Commons, licence CC BY-SA 4.0, recadrée",
+      social: "/articles/gp-abou-dhabi-2026-hadjar-pole-huitieme-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-06",
+    tags: ["Isack Hadjar", "Red Bull", "Kimi Antonelli", "Mercedes", "GP d'Abou Dhabi", "Saison 2026"],
+    related: {
+      drivers: ["isack-hadjar", "kimi-antonelli", "max-verstappen"],
+      teams: ["redbull", "mercedes"],
+      circuits: ["yas-marina"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Samedi, Isack Hadjar avait dominé les trois phases des qualifications pour signer la première pole position de sa carrière. Dimanche, le rêve d'une première victoire n'a pas passé le premier virage. Le pilote Red Bull termine 8e, à 23,7 secondes de son équipier Max Verstappen, vainqueur de la course.",
+      },
+      {
+        type: "keyFigures",
+        title: "Sa course en chiffres",
+        items: [
+          { value: "1er", label: "sur la grille, première pole de sa carrière" },
+          { value: "8e", label: "à l'arrivée, à 23,7 s de Verstappen" },
+          { value: "2,5 s", label: "perdues au 25e tour, au plus fort de ses difficultés" },
+          { value: "4", label: "points marqués, décisifs pour Red Bull chez les constructeurs" },
+        ],
+      },
+      { type: "h2", text: "Une course perdue dès le départ" },
+      {
+        type: "p",
+        text:
+          "Au départ, Hadjar n'a rien pu faire face à Kimi Antonelli. Le champion du monde s'est envolé en tête dès le premier virage. Le Français a tenté de répliquer aux virages 6 et 9, sans succès, puis Verstappen, auteur d'un excellent envol, l'a dépassé à son tour.",
+      },
+      { type: "h2", text: "Utilisé pour retarder Antonelli, « de bonne guerre » pour Mercedes" },
+      {
+        type: "p",
+        text:
+          "Hadjar a tout de même joué un rôle dans la victoire de son équipier. Lorsque Mercedes a rappelé Antonelli aux stands pour couvrir l'arrêt de Verstappen, Hadjar est rentré dans le même tour. En passant dans la voie des stands, il a forcé Mercedes à retenir l'Italien quelques secondes de plus dans son emplacement. Verstappen en est sorti devant.",
+      },
+      {
+        type: "quote",
+        text: "Red Bull a bien joué en se servant de Hadjar pour nous empêcher de relâcher Kimi une fois son arrêt terminé, mais c'était de bonne guerre.",
+        author: "Andrew Shovlin, responsable de l'ingénierie en piste chez Mercedes, cité par RaceFans",
+      },
+      { type: "h2", text: "« D'un tour à l'autre, tout avait disparu »" },
+      {
+        type: "p",
+        text:
+          "Le pire restait à venir. Selon The Race, Hadjar a perdu 0,7 s au 23e tour, une seconde au 24e, puis 2,5 s au 25e. Il n'a retrouvé le rythme de Verstappen qu'après être passé en pneus tendres, au 36e tour. Trop tard pour remonter.",
+      },
+      {
+        type: "quote",
+        text: "D'un tour à l'autre, tout avait disparu.",
+        author: "Isack Hadjar",
+      },
+      {
+        type: "p",
+        text:
+          "Le Français n'a pas cherché d'excuses. Interrogé par Sky Sports, il a dressé un constat sévère sur sa propre course.",
+      },
+      {
+        type: "quote",
+        text: "J'avais juste l'impression de ralentir l'équipe aujourd'hui, vraiment. Et d'être un peu un poids pour tout le monde.",
+        author: "Isack Hadjar",
+      },
+      {
+        type: "p",
+        text:
+          "Dans la zone des médias, c'est Lewis Hamilton qui est venu le consoler.",
+      },
+      { type: "h2", text: "Quatre points qui ont tout changé" },
+      {
+        type: "p",
+        text:
+          "Paradoxe de cette soirée : la 8e place de Hadjar, qui semblait coûter la 3e place du championnat constructeurs à Red Bull à l'arrivée, a finalement suffi. Après la pénalité infligée à Lando Norris, Red Bull devance McLaren d'un seul point, 485 contre 484. Sans les 4 points du Français, l'écurie autrichienne aurait fini 4e.",
+      },
+    ],
+    sources: [
+      { name: "RaceFans – Red Bull using Hadjar to delay Antonelli in pits was “fair play”", url: "https://www.racefans.net/2026/12/06/red-bull-using-hadjar-to-delay-antonelli-in-pits-was-fair-play-mercedes/" },
+      { name: "The Race – Le passage à vide de Hadjar expliqué", url: "https://www.the-race.com/formula-1/isack-hadjar-abu-dhabi-gp-f1-slump-explained/" },
+      { name: "Crash.net – Hamilton console Hadjar", url: "https://www.crash.net/f1/news/1112217/1/lewis-hamilton-consoles-glum-isack-hadjar-after-slowing-down-team-abu-dhabi" },
+      { name: "Formula1.com – Compte rendu du GP d'Abou Dhabi 2026", url: "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW" },
+    ],
+  },
   {
     slug: "gp-abou-dhabi-2026-hadjar-premiere-pole",
     category: "Qualifications",

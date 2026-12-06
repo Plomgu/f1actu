@@ -267,6 +267,22 @@ export default async function ArticlePage({ params }: { params: Promise<{ slug: 
             ))}
           </div>
 
+          {/* Sources */}
+          {article.sources && article.sources.length > 0 && (
+            <div className="mx-auto mt-10 max-w-[680px] px-5">
+              <h2 className="text-xs font-bold uppercase tracking-wider text-gray-500">Sources</h2>
+              <ul className="mt-2 space-y-1 text-sm text-gray-600">
+                {article.sources.map((s) => (
+                  <li key={s.url}>
+                    <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline decoration-gray-300 underline-offset-2 hover:text-[#C41230]">
+                      {s.name}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
           {/* Tags + retour */}
           <div className="mx-auto mt-12 max-w-[680px] px-5">
             <div className="flex flex-wrap gap-2 border-t border-gray-200 pt-6">
