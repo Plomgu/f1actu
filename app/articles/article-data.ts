@@ -52,6 +52,427 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "abou-dhabi-grand-prix-prolonge-jusqu-en-2040",
+    category: "Calendrier",
+    title: "Abou Dhabi gardera son Grand Prix jusqu'en 2040",
+    lead:
+      "La Formule 1 a annoncé une prolongation de dix ans de son contrat avec Abou Dhabi. Le Grand Prix, qui devait expirer en 2030, est désormais assuré jusqu'en 2040, et Yas Marina restera la finale de la saison. Un nouveau signe de l'ancrage durable de la F1 dans le Golfe.",
+    cover: {
+      src: "/articles/abou-dhabi-grand-prix-jusqu-en-2040.jpg",
+      alt: "Le circuit de Yas Marina au coucher du soleil, sous un ciel orange et violet, projecteurs allumés",
+      credit:
+        "Le circuit de Yas Marina au coucher du soleil, en 2014 · Photo : Cesar I. Martins / Wikimedia Commons, licence CC BY 2.0, recadrée",
+      social: "/articles/abou-dhabi-grand-prix-jusqu-en-2040-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-07",
+    tags: ["GP d'Abou Dhabi", "Yas Marina", "Calendrier", "Stefano Domenicali", "Mohammed Ben Sulayem", "FIA"],
+    related: { circuits: ["yas-marina"] },
+    body: [
+      {
+        type: "p",
+        text:
+          "Le dernier Grand Prix de la saison à peine terminé, la Formule 1 a officialisé l'avenir d'Abou Dhabi. Le contrat qui liait les deux parties jusqu'en 2030 est prolongé de dix ans : la course de Yas Marina figurera au calendrier au moins jusqu'en 2040. Et elle gardera sa place de finale de la saison, qu'elle occupe depuis 2014.",
+      },
+      {
+        type: "keyFigures",
+        title: "Abou Dhabi et la F1",
+        items: [
+          { value: "2040", label: "nouvelle échéance du contrat, au lieu de 2030" },
+          { value: "2009", label: "première édition du Grand Prix d'Abou Dhabi" },
+          { value: "18", label: "éditions disputées, celle de 2026 comprise" },
+          { value: "5", label: "titres mondiaux décidés à Yas Marina, selon The National" },
+        ],
+      },
+      { type: "h2", text: "« La solidité de la relation »" },
+      {
+        type: "p",
+        text:
+          "Pour Stefano Domenicali, le patron de la F1, cette prolongation récompense un événement devenu, selon lui, l'un des plus emblématiques du championnat depuis son arrivée en 2009.",
+      },
+      {
+        type: "quote",
+        text:
+          "Notre décision de prolonger ce partenariat jusqu'en 2040 reflète la solidité de la relation que nous avons construite ensemble, fondée sur la confiance mutuelle, des valeurs partagées et, surtout, une ambition commune pour l'avenir de notre sport.",
+        author: "Stefano Domenicali, président et directeur général de la Formule 1",
+      },
+      {
+        type: "p",
+        text:
+          "Le président de la FIA, l'Émirien Mohammed Ben Sulayem, a lui aussi salué l'annonce, avec une touche plus personnelle.",
+      },
+      {
+        type: "quote",
+        text:
+          "En tant qu'Émirati, je suis particulièrement fier de voir le Grand Prix d'Abou Dhabi assurer sa place au calendrier du championnat du monde de Formule 1 de la FIA jusqu'en 2040.",
+        author: "Mohammed Ben Sulayem, président de la FIA",
+      },
+      { type: "h2", text: "Un nouveau sponsor et une course sprint" },
+      {
+        type: "p",
+        text:
+          "L'accord s'accompagne d'autres changements. L'imad, le fonds d'investissement souverain d'Abou Dhabi, deviendra le sponsor titre de l'épreuve, qui prendra le nom de « Formula One L'imad Abu Dhabi Grand Prix ». Selon The National, il remplacera Etihad Airways. Le quotidien émirien annonce aussi l'arrivée d'une course sprint à Yas Marina dès 2027.",
+      },
+      { type: "h2", text: "Le Golfe s'installe pour longtemps" },
+      {
+        type: "p",
+        text:
+          "Cette annonce confirme une tendance de fond : les circuits du Golfe signent des contrats de plus en plus longs. Bahreïn et le Qatar s'étaient déjà engagés en 2022 jusqu'en 2036 et 2032. Abou Dhabi va désormais plus loin que ses voisins. Pour les promoteurs, ces accords sur une décennie garantissent un événement phare et ses retombées : The National évoque 339 000 spectateurs et 1,3 milliard de dirhams de dépenses directes. Pour la F1, ils assurent des revenus stables à long terme.",
+      },
+      {
+        type: "p",
+        text:
+          "La décision n'allait pourtant pas de soi. Selon l'agence AP, la saison 2026 a été perturbée par la guerre en Iran. La F1 envoie donc un signal clair : elle compte rester au Moyen-Orient. Rendez-vous en décembre 2027 pour la prochaine finale à Yas Marina.",
+      },
+    ],
+    sources: [
+      { name: "The National – Formula One and Abu Dhabi sign 10-year contract extension until 2040", url: "https://www.thenationalnews.com/sport/f1/2026/12/06/formula-one-and-abu-dhabi-sign-10-year-contract-extension-until-2040/" },
+      { name: "Motorsport.com (via Yahoo Sports) – Abu Dhabi GP lands 10-year contract extension with F1 until 2040", url: "https://sports.yahoo.com/f1/articles/abu-dhabi-gp-lands-10-101219552.html" },
+      { name: "The Washington Post (AP) – F1 strengthens ties to the Middle East with Abu Dhabi contract extension", url: "https://www.washingtonpost.com/sports/auto-racing/2026/12/06/abu-dhabi-f1-new-contract/5aebd208-f163-11f1-86fa-1c77a3d526b5_story.html" },
+    ],
+  },
+  {
+    slug: "pilotes-adieu-f1-2026-batteries-je-ne-regretterai-pas-cette-voiture",
+    category: "Règlement",
+    title: "« Je ne regretterai pas cette voiture » : les pilotes disent adieu sans regret aux F1 de 2026",
+    lead:
+      "La saison terminée, les pilotes ne cachent plus leur soulagement. « Je ne regretterai pas du tout cette voiture », lâche Max Verstappen. Lando Norris dit « détester les batteries ». En cause : des monoplaces trop dépendantes de l'énergie électrique, qui imposent des techniques de pilotage contre nature.",
+    cover: {
+      src: "/articles/adieu-batteries-pilotes-f1-2026.jpg",
+      alt: "La Red Bull RB22 de Max Verstappen en piste à Melbourne, devant un mur publicitaire rouge",
+      credit:
+        "La Red Bull RB22 de Max Verstappen lors des essais libres du GP d'Australie 2026 · Photo : Yu Chu Chin / Wikimedia Commons, licence CC BY-SA 4.0, recadrée",
+      social: "/articles/adieu-batteries-pilotes-f1-2026-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-07",
+    tags: ["Règlement 2026", "Règlement 2027", "Batteries", "Max Verstappen", "Lando Norris", "Oscar Piastri", "FIA"],
+    related: {
+      drivers: ["max-verstappen", "lando-norris", "oscar-piastri", "kimi-antonelli"],
+      teams: ["redbull", "mclaren", "mercedes"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Max Verstappen venait de remporter le dernier Grand Prix de la saison à Abou Dhabi. Il n'a pourtant eu aucun mot tendre pour sa Red Bull RB22. Interrogé par l'agence AP, le Néerlandais a résumé en une phrase ce que beaucoup de pilotes pensent tout bas du règlement 2026.",
+      },
+      {
+        type: "quote",
+        text: "Je ne regretterai pas du tout cette voiture. Je ne toucherai plus jamais à cette voiture. Peut-être seulement pour la nettoyer.",
+        author: "Max Verstappen",
+      },
+      {
+        type: "p",
+        text:
+          "Il ne s'agit pas d'une simple boutade : Verstappen a demandé à Red Bull d'être dispensé du test d'après-saison prévu mardi à Yas Marina. « Cela tue une grande partie du pilotage naturel », ajoute-t-il.",
+      },
+      { type: "h2", text: "Lever le pied pour recharger" },
+      {
+        type: "p",
+        text:
+          "Le problème vient de la nouvelle répartition de la puissance, introduite en 2026 : à peu près moitié moteur thermique, moitié électrique. Pour boucler un tour le plus vite possible, il fallait souvent adopter des techniques étranges, comme lever le pied dans les virages rapides pour récupérer de l'énergie, ou accélérer plus tard pour tirer le meilleur de l'algorithme qui gère la batterie.",
+      },
+      {
+        type: "p",
+        text:
+          "Autre phénomène très critiqué : le « super-clipping ». En bout de ligne droite, la voiture perd de la puissance et sacrifie sa vitesse de pointe pour recharger la batterie. L'AP rappelle aussi qu'en Malaisie, la pluie a tellement perturbé le logiciel que plusieurs voitures se sont quasiment arrêtées en piste.",
+      },
+      {
+        type: "quote",
+        text: "Je me souviens de Melbourne, c'était fou, du super-clipping, et c'était très bizarre au début. Mais au fil de l'année, ça s'est amélioré avec les changements qu'ils ont faits.",
+        author: "Kimi Antonelli, champion du monde 2026",
+      },
+      { type: "h2", text: "« Je déteste les batteries »" },
+      {
+        type: "p",
+        text:
+          "Chez McLaren, les mots sont tout aussi directs. Lando Norris l'a dit sans détour jeudi : « Je déteste les batteries. C'est aussi simple que ça. » Son équipier Oscar Piastri se montre plus nuancé.",
+      },
+      {
+        type: "quote",
+        text:
+          "D'un point de vue de pur pilote, ce n'est certainement pas comme ça qu'on concevrait une voiture de course et une formule. Mais elle s'est améliorée, il faut être juste envers les différentes personnes impliquées.",
+        author: "Oscar Piastri",
+      },
+      { type: "h2", text: "Ce qui change en 2027 et en 2028" },
+      {
+        type: "p",
+        text:
+          "Les pilotes savent que la situation va s'améliorer. Pour rappel, la FIA a validé en juin un rééquilibrage progressif en faveur du moteur thermique.",
+      },
+      {
+        type: "list",
+        items: [
+          "2026 : une répartition proche de 50/50 entre le moteur thermique et l'énergie électrique.",
+          "2027 : environ 58 % pour le moteur thermique et 42 % pour l'électrique.",
+          "2028 : 60 % pour le moteur thermique et 40 % pour l'électrique.",
+          "2030 : un retour plus radical à des moteurs V8, avec une part hybride réduite, est attendu, selon l'AP.",
+        ],
+      },
+      {
+        type: "quote",
+        text:
+          "Je pense que l'an prochain, on fera un pas en avant, et l'année d'après, encore un autre. Il y a des choses avec lesquelles on restera coincés jusqu'en 2030, mais ça ira au moins dans la bonne direction.",
+        author: "Oscar Piastri",
+      },
+    ],
+    sources: [
+      { name: "AP (via Yahoo Sports) – 'I'm not going to miss this car': F1 drivers bid good riddance to unloved 2026 regulations", url: "https://sports.yahoo.com/f1/articles/im-not-going-miss-car-061713404.html" },
+    ],
+  },
+  {
+    slug: "test-post-saison-yas-marina-2026-qui-roule",
+    category: "Essais",
+    title: "Test post-saison à Yas Marina : qui roule mardi et pourquoi c'est important",
+    lead:
+      "Mardi 8 décembre, les écuries retrouvent Yas Marina pour une dernière journée d'essais. Au programme : les premiers tours avec les pneus Pirelli de 2027 et une voiture confiée à un jeune pilote dans chaque équipe. Max Verstappen, lui, a demandé à être dispensé.",
+    cover: {
+      src: "/articles/test-post-saison-yas-marina-2026-qui-roule.jpg",
+      alt: "La ligne droite des stands de Yas Marina en plein jour, avec le portique des feux de départ et la tour de contrôle",
+      credit:
+        "La ligne droite des stands du circuit de Yas Marina · Photo : Pi3.124 / Wikimedia Commons, licence CC BY-SA 3.0, recadrée",
+      social: "/articles/test-post-saison-yas-marina-2026-qui-roule-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-07",
+    tags: ["Essais", "Pirelli", "Pneus 2027", "Jeunes pilotes", "Cadillac", "Audi", "Yas Marina"],
+    related: {
+      drivers: ["max-verstappen", "isack-hadjar", "carlos-sainz", "sergio-perez", "valtteri-bottas"],
+      teams: ["cadillac", "audi", "redbull", "williams", "aston-martin", "haas"],
+      circuits: ["yas-marina"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "La saison est finie, mais pas tout à fait pour les écuries. Deux jours après le Grand Prix d'Abou Dhabi, le circuit de Yas Marina accueille mardi 8 décembre le traditionnel test d'après-saison. Une seule journée, avec deux objectifs : découvrir les pneus Pirelli de 2027 et donner du temps de roulage aux jeunes pilotes.",
+      },
+      { type: "h2", text: "Deux voitures, deux missions" },
+      {
+        type: "p",
+        text:
+          "Chaque équipe doit faire rouler deux pilotes. Le premier découvre les prototypes de pneus Pirelli 2027. C'est le premier vrai contact des équipes avec les gommes de la saison prochaine, et les données recueillies serviront tout l'hiver. Le second volant est réservé à un « rookie », un pilote qui compte moins de deux départs en Grand Prix.",
+      },
+      { type: "h2", text: "Cadillac mise sur Zhou et Drugovich" },
+      {
+        type: "p",
+        text:
+          "Chez Cadillac, Zhou Guanyu prendra le volant de la MAC-26 pour le test pneus. Il connaît déjà la voiture : il l'avait pilotée lors d'un test Pirelli à Barcelone en juin. Felipe Drugovich, lui, découvrira les monoplaces de 2026 lors de la journée des jeunes pilotes. Colton Herta n'a pas été retenu. Selon The Race, l'Américain hésite encore à accepter le rôle de pilote de réserve que lui propose l'équipe. Sergio Pérez et Valtteri Bottas resteront les titulaires en 2027.",
+      },
+      { type: "h2", text: "Freddie Slater découvre l'Audi" },
+      {
+        type: "p",
+        text:
+          "Chez Audi, c'est Freddie Slater qui retient l'attention. Le Britannique de 18 ans, vice-champion de Formule 3 cette saison et membre du programme de jeunes pilotes de la marque, aura droit à une journée complète au volant de la R26. Il enchaînera ensuite avec les deux jours d'essais de Formule 2 prévus à Abou Dhabi.",
+      },
+      { type: "h2", text: "Le programme, écurie par écurie" },
+      {
+        type: "list",
+        items: [
+          "McLaren : Lando Norris et Oscar Piastri se partagent la voiture équipée des pneus 2027 ; Leonardo Fornaroli pour les jeunes pilotes.",
+          "Mercedes : George Russell et Kimi Antonelli sur les pneus 2027 ; Fred Vesti chez les jeunes pilotes.",
+          "Red Bull : Isack Hadjar toute la journée ; Ayumu Iwasa chez les jeunes pilotes.",
+          "Ferrari : Charles Leclerc et Lewis Hamilton sur les pneus 2027 ; Dino Beganovic chez les jeunes pilotes.",
+          "Williams : Carlos Sainz et Alex Albon ; Luke Browning chez les jeunes pilotes.",
+          "Racing Bulls : Arvid Lindblad et Nikola Tsolov, selon RacingNews365.",
+          "Aston Martin : Jak Crawford et Mari Boya.",
+          "Haas : Rafael Câmara et Ryo Hirakawa.",
+          "Audi : Freddie Slater.",
+          "Cadillac : Zhou Guanyu et Felipe Drugovich.",
+          "Alpine : programme non communiqué.",
+        ],
+      },
+      { type: "h2", text: "Verstappen : « absolument pas »" },
+      {
+        type: "p",
+        text:
+          "Plusieurs titulaires ont choisi de faire l'impasse : Max Verstappen, Oliver Bearman, ainsi que les deux pilotes Aston Martin et les deux pilotes Cadillac. Le Néerlandais n'a pas pris de gants.",
+      },
+      {
+        type: "quote",
+        text: "Je manque le test. Ils me l'ont demandé, et c'est absolument non. Je ne toucherai plus jamais à cette voiture.",
+        author: "Max Verstappen, cité par The Race",
+      },
+      {
+        type: "p",
+        text:
+          "Carlos Sainz, lui, compte bien profiter de ces absences. « J'ai entendu que beaucoup de pilotes partent et ne veulent pas apprendre les pneus de l'an prochain. Moi, je reste, je vais essayer tous les composés et j'en apprendrai plus que ceux qui partent », a lancé le pilote Williams. Quand ses collègues lui annonçaient leur départ, il leur répondait : « Allez, allez. »",
+      },
+    ],
+    sources: [
+      { name: "The Race – Cadillac to run Drugovich and Zhou - not Herta - in F1 test", url: "https://www.the-race.com/formula-1/abu-dhabi-f1-test-line-up/" },
+      { name: "The Race – Sainz surprised F1 drivers are skipping Abu Dhabi test", url: "https://www.the-race.com/formula-1/sainz-surprised-f1-drivers-are-skipping-abu-dhabi-test/" },
+      { name: "RacingNews365 – Full driver line-ups for 2026 post-Abu Dhabi Grand Prix F1 test", url: "https://racingnews365.com/full-driver-line-ups-for-2026-post-abu-dhabi-grand-prix-f1-test" },
+    ],
+  },
+  {
+    slug: "ferrari-hamilton-rappel-brutal-chantier-2027",
+    category: "Analyse",
+    title: "Hamilton : « un rappel brutal » de tout le chemin qui reste à Ferrari",
+    lead:
+      "Sixième à Abou Dhabi, à 16 secondes du vainqueur, Lewis Hamilton a dressé un constat lucide : Ferrari perd trop en ligne droite. Malgré deux victoires et la 2e place du championnat constructeurs, la Scuderia termine la saison loin des meilleurs. Le Britannique se dit pourtant « optimiste » pour 2027.",
+    cover: {
+      src: "/articles/ferrari-hamilton-rappel-brutal-chantier-2027.jpg",
+      alt: "La Ferrari SF-26 rouge de Lewis Hamilton en piste devant un mur publicitaire",
+      credit:
+        "La Ferrari SF-26 de Lewis Hamilton lors des essais libres du GP d'Australie 2026 · Photo : Yu Chu Chin / Wikimedia Commons, licence CC BY-SA 4.0, recadrée",
+      social: "/articles/ferrari-hamilton-rappel-brutal-chantier-2027-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-07",
+    tags: ["Ferrari", "Lewis Hamilton", "Charles Leclerc", "Moteur", "Saison 2027", "GP d'Abou Dhabi"],
+    related: {
+      drivers: ["lewis-hamilton", "charles-leclerc"],
+      teams: ["ferrari", "redbull", "mercedes"],
+      circuits: ["yas-marina"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Ferrari a bouclé sa saison sans éclat. À Abou Dhabi, Lewis Hamilton a terminé 6e et Charles Leclerc 7e, tous deux à environ 16 secondes de Max Verstappen. Pour Hamilton, cette dernière course n'a fait que confirmer ce que l'équipe savait déjà.",
+      },
+      {
+        type: "quote",
+        text:
+          "Les deux dernières courses ont été très, très difficiles. Un rappel brutal de l'ampleur du retard que nous avons en ligne droite, et c'est notre point faible.",
+        author: "Lewis Hamilton, à Sky Sports",
+      },
+      {
+        type: "keyFigures",
+        title: "La saison de Ferrari",
+        items: [
+          { value: "2e", label: "place au championnat constructeurs" },
+          { value: "2", label: "victoires : Hamilton à Barcelone, Leclerc à Silverstone" },
+          { value: "40 ch", label: "perdus en ligne droite au maximum, selon Sky Sports" },
+          { value: "0,8 s", label: "au tour, le coût estimé de ce déficit" },
+        ],
+      },
+      { type: "h2", text: "Une saison en deux temps" },
+      {
+        type: "p",
+        text:
+          "La première partie de saison avait pourtant donné de l'espoir. Hamilton s'est imposé à Barcelone en juin, Leclerc à Silverstone en juillet. Mais après la pause estivale, plus rien : aucune victoire, et aucun podium lors des quatre dernières manches. Selon Sky Sports, Ferrari perdrait jusqu'à 40 chevaux en ligne droite, soit environ 0,8 seconde au tour.",
+      },
+      {
+        type: "p",
+        text:
+          "Leclerc ne se cache pas davantage. « Nous avons eu du mal. C'est quelque chose que nous devons analyser en équipe. Ce n'est pas bon », reconnaît le Monégasque, pour qui « d'autres font clairement un meilleur travail ». Son mot d'ordre pour l'hiver : « Nous devons travailler deux fois plus. »",
+      },
+      { type: "h2", text: "Le coup de pouce de la FIA" },
+      {
+        type: "p",
+        text:
+          "Ferrari aura des armes pour réagir. La FIA a jugé que son moteur accusait plus de 4 % de retard de puissance sur celui de Red Bull. Ce constat déclenche le système d'aide prévu par le règlement (les « ADUO », pour opportunités supplémentaires de développement et d'amélioration). Ferrari en a déjà obtenu deux cette saison, et deux de plus lui sont accordées pour 2027.",
+      },
+      {
+        type: "p",
+        text:
+          "Ces deux premières évolutions n'ont pas suffi à combler l'écart avec Red Bull et Mercedes, a reconnu Hamilton. Les deux suivantes seront donc décisives. Elles s'ajoutent au rééquilibrage du règlement en 2027, qui donnera plus de poids au moteur thermique.",
+      },
+      { type: "h2", text: "Hamilton « optimiste »" },
+      {
+        type: "p",
+        text:
+          "Cinquième du championnat pilotes, le septuple champion du monde ne baisse pas les bras. Il se dit fier de la 2e place chez les constructeurs, mais lucide sur le chemin à parcourir.",
+      },
+      {
+        type: "quote",
+        text:
+          "Nous avons fait un travail incroyable pour finir deuxièmes du championnat constructeurs, nous avons remporté deux victoires en équipe, mais nous savons que ce n'est pas là où nous devons être. Honnêtement, je suis optimiste pour une saison plus disputée l'an prochain.",
+        author: "Lewis Hamilton",
+      },
+    ],
+    sources: [
+      { name: "Sky Sports – Lewis Hamilton says Abu Dhabi Grand Prix was a 'stark reminder' of 'big' Ferrari deficit", url: "https://www.skysports.com/f1/news/13620688/lewis-hamilton-says-abu-dhabi-grand-prix-was-a-stark-reminder-of-big-ferrari-deficit-to-overcome-before-2027-formula-1-season" },
+    ],
+  },
+  {
+    slug: "aston-martin-honda-7-points-saison-cauchemar-2026",
+    category: "Analyse",
+    title: "Aston Martin et Honda : 7 points en 2026, la saison cauchemar",
+    lead:
+      "Pour la première saison d'Adrian Newey et du moteur Honda, Aston Martin termine 10e du championnat constructeurs avec 7 points, seulement devant Cadillac. Tous ont été marqués par Fernando Alonso. Retour sur une année noire, et sur ce que l'on peut attendre de 2027.",
+    cover: {
+      src: "/articles/aston-martin-honda-7-points-saison-cauchemar-2026.jpg",
+      alt: "L'Aston Martin AMR26 verte dans son garage, équipée d'un capteur aérodynamique, des mécaniciens autour",
+      credit:
+        "L'Aston Martin AMR26 dans son garage lors du GP de Chine 2026 · Photo : Liauzh / Wikimedia Commons, licence CC BY 4.0, recadrée",
+      social: "/articles/aston-martin-honda-7-points-saison-cauchemar-2026-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-07",
+    tags: ["Aston Martin", "Honda", "Adrian Newey", "Fernando Alonso", "Lance Stroll", "Saison 2026", "Bilan"],
+    related: {
+      drivers: ["fernando-alonso", "lance-stroll"],
+      teams: ["aston-martin", "cadillac"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Sur le papier, 2026 devait marquer le début d'une nouvelle ère pour Aston Martin : l'arrivée du génie de l'aérodynamique Adrian Newey et un partenariat d'usine avec Honda. Sur la piste, la saison a viré au cauchemar. L'écurie de Silverstone termine 10e du championnat constructeurs avec 7 points, seulement devant Cadillac, qui n'en a marqué aucun pour sa première saison.",
+      },
+      {
+        type: "keyFigures",
+        title: "Une saison en chute libre",
+        items: [
+          { value: "7", label: "points en 2026, tous marqués par Fernando Alonso" },
+          { value: "0", label: "point pour Lance Stroll, sans aucun top 10" },
+          { value: "89", label: "points en 2025, quand l'équipe finissait 7e" },
+          { value: "10e", label: "place au championnat constructeurs, devant Cadillac" },
+        ],
+      },
+      { type: "h2", text: "Un moteur Honda à la peine dès le départ" },
+      {
+        type: "p",
+        text:
+          "Les difficultés sont apparues dès le début de saison. Le moteur Honda a connu des vibrations et des pannes de batterie. Selon Crash.net, les vibrations étaient si fortes qu'on a craint des lésions nerveuses chez les pilotes. Les problèmes de fiabilité se sont ensuite enchaînés.",
+      },
+      {
+        type: "p",
+        text:
+          "Fernando Alonso a sauvé l'honneur avec trois arrivées dans les points, notamment à Monaco et à Zandvoort. Mais le double champion du monde ne garde pas un bon souvenir de l'année.",
+      },
+      {
+        type: "quote",
+        text:
+          "Je pense que cette année, c'était à la limite du dangereux. Parfois, il y avait 50 à 60 km/h de différence avec les autres voitures. Je ne me sentais pas toujours en sécurité en course.",
+        author: "Fernando Alonso, cité par Crash.net",
+      },
+      { type: "h2", text: "Newey face à un moteur en retrait" },
+      {
+        type: "p",
+        text:
+          "Adrian Newey, lui, a reconnu que Honda n'avait pas progressé aussi vite qu'espéré cette saison. Il insiste sur la nécessité de construire pour les saisons à venir plutôt que d'attendre une solution miracle. L'été dernier, l'ingénieur avait déjà assumé le choix de renoncer aux petites évolutions pour préparer un gros paquet aérodynamique.",
+      },
+      {
+        type: "quote",
+        text:
+          "C'était une décision douloureuse. Pendant que les autres ajoutaient de la performance, nous faisions en réalité du surplace en termes relatifs, donc chaque week-end peut sembler plus pénible que le précédent.",
+        author: "Adrian Newey, en juillet",
+      },
+      { type: "h2", text: "Que peut-on attendre en 2027 ?" },
+      {
+        type: "p",
+        text:
+          "Aston Martin et Honda poursuivront leur partenariat en 2027, deuxième saison sous la réglementation actuelle. Quelques signaux sont encourageants. Alonso a noté des progrès du châssis après un changement de direction à partir de Budapest. Honda, de son côté, dit avoir beaucoup appris sur le déploiement de l'énergie et la fiabilité. Le rééquilibrage de 2027 en faveur du moteur thermique pourrait aussi atténuer les faiblesses du système électrique.",
+      },
+      {
+        type: "p",
+        text:
+          "L'ambition affichée par Newey reste élevée : arriver en 2027 en candidat crédible au titre. Après une saison à 7 points, le chemin paraît immense. Mais l'histoire de la F1 compte quelques redressements spectaculaires, et Newey en a signé plusieurs.",
+      },
+    ],
+    sources: [
+      { name: "Grande Prêmio – Aston Martin loses 92% of its F1 points in disastrous first season with Honda", url: "https://grandepremio.com/en/f1/aston-martin-loses-92-of-its-f1-points-in-disastrous-first-season-with-honda/" },
+      { name: "Crash.net – Fernando Alonso brands Aston Martin F1 car “borderline unsafe” in 2026", url: "https://www.crash.net/f1/news/1112226/1/fernando-alonso-brands-aston-martin-f1-car-borderline-unsafe-2026" },
+      { name: "LAS Motorsport – Adrian Newey on Aston Martin and Honda", url: "https://las-motorsport.com/f1/news/adrian-newey-shares-a-key-insight-on-aston-martin-and-reveals-his-disappointment-with-honda/64126/" },
+      { name: "Yahoo Sports – Adrian Newey confirms Aston Martin upgrades won't stop", url: "https://sports.yahoo.com/articles/adrian-newey-confirms-aston-martin-150140953.html" },
+    ],
+  },
+  {
     slug: "red-bull-3e-constructeurs-penalite-norris-abou-dhabi",
     category: "Championnat",
     title: "Red Bull 3e au championnat constructeurs… grâce à une pénalité de Norris après la course",
