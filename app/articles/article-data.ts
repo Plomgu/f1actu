@@ -52,6 +52,152 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "saison-2026-en-chiffres-antonelli-mercedes",
+    category: "Stats",
+    title: "La saison 2026 en 10 chiffres : Antonelli et Mercedes loin devant tout le monde",
+    lead:
+      "Kimi Antonelli champion du monde à 20 ans avec 442 points et 10 victoires, Mercedes sacrée avec 13 succès en 23 Grands Prix, Red Bull troisième pour un petit point… La saison 2026 refermée à Abou Dhabi, retour sur les chiffres qui la résument.",
+    cover: {
+      src: "/articles/saison-2026-en-10-chiffres.jpg",
+      alt: "Visuel graphique bleu nuit sur lequel apparaissent en filigrane les chiffres 442, 736, 13 et 10, barré de bandes rouges",
+      credit: "Visuel : F1 Actu",
+      social: "/articles/saison-2026-en-10-chiffres-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-08",
+    tags: ["Saison 2026", "Bilan", "Kimi Antonelli", "Mercedes", "Records", "Championnat du monde"],
+    related: {
+      drivers: ["kimi-antonelli", "max-verstappen", "george-russell", "lando-norris", "isack-hadjar", "pierre-gasly"],
+      teams: ["mercedes", "redbull", "mclaren", "ferrari", "cadillac"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Le rideau est tombé dimanche à Yas Marina, sur une 76e victoire en carrière pour Max Verstappen. Mais la saison 2026, la première des nouvelles monoplaces hybrides, a surtout eu un patron : Mercedes. Et un visage : celui de Kimi Antonelli, qui a écrasé le championnat dès sa deuxième saison en Formule 1. Voici les dix chiffres à retenir.",
+      },
+      {
+        type: "keyFigures",
+        title: "La saison 2026 en bref",
+        items: [
+          { value: "23", label: "Grands Prix disputés" },
+          { value: "6", label: "vainqueurs différents" },
+          { value: "4", label: "écuries victorieuses" },
+          { value: "1953", label: "dernier titre d'un Italien avant Antonelli" },
+        ],
+      },
+      { type: "h2", text: "1. 442 points pour le champion" },
+      {
+        type: "p",
+        text:
+          "Kimi Antonelli boucle la saison avec 442 points. L'Italien de Mercedes devient le premier champion du monde transalpin depuis Alberto Ascari en 1953. Son coéquipier George Russell complète le tableau en troisième position, avec 294 points.",
+      },
+      { type: "h2", text: "2. 10 victoires" },
+      {
+        type: "p",
+        text:
+          "Antonelli a remporté 10 des 23 Grands Prix de la saison : en Chine, au Japon, à Miami, au Canada, à Monaco, en Belgique, en Italie, en Espagne, aux États-Unis et au Qatar. Il signe aussi 7 pole positions et 9 meilleurs tours en course, les meilleurs totaux de la saison dans les deux cas.",
+      },
+      { type: "h2", text: "3. 20 ans et 68 jours" },
+      {
+        type: "p",
+        text:
+          "C'est l'âge auquel Antonelli a été sacré, le 1er novembre au Grand Prix du Mexique, avec encore quatre courses à disputer. Une neuvième place lui suffisait ; il a terminé troisième, derrière Verstappen et Lewis Hamilton. Il devient ainsi le plus jeune champion du monde de l'histoire et efface Sebastian Vettel, titré à 23 ans et 134 jours à Abou Dhabi en 2010. Un record amélioré de plus de trois ans.",
+      },
+      { type: "h2", text: "4. 101 points d'avance" },
+      {
+        type: "p",
+        text:
+          "Max Verstappen termine vice-champion avec 341 points, soit 101 de moins que le champion. Le Néerlandais a gagné cinq courses, dont la finale d'Abou Dhabi, la dernière de son ingénieur de course Gianpiero Lambiase à ses côtés. Mais il n'a jamais vraiment menacé Antonelli, qui comptait déjà 119 points d'avance au soir du Grand Prix du Mexique.",
+      },
+      {
+        type: "standings",
+        title: "Championnat pilotes 2026 — classement final (top 10)",
+        rows: [
+          { position: 1, name: "Kimi Antonelli", team: "Mercedes · champion", points: 442, color: "#27F4D2", highlight: true },
+          { position: 2, name: "Max Verstappen", team: "Red Bull", points: 341, color: "#3671C6" },
+          { position: 3, name: "George Russell", team: "Mercedes", points: 294, color: "#27F4D2" },
+          { position: 4, name: "Lando Norris", team: "McLaren", points: 284, color: "#FF8000" },
+          { position: 5, name: "Lewis Hamilton", team: "Ferrari", points: 283, color: "#E8002D" },
+          { position: 6, name: "Charles Leclerc", team: "Ferrari", points: 262, color: "#E8002D" },
+          { position: 7, name: "Oscar Piastri", team: "McLaren", points: 200, color: "#FF8000" },
+          { position: 8, name: "Isack Hadjar", team: "Red Bull", points: 130, color: "#3671C6", highlight: true },
+          { position: 9, name: "Liam Lawson", team: "Racing Bulls", points: 91, color: "#1E41FF" },
+          { position: 10, name: "Pierre Gasly", team: "Alpine", points: 54, color: "#0090FF", highlight: true },
+        ],
+        note: "Classement après la pénalité de Lando Norris à Abou Dhabi. Source : Formula1.com.",
+      },
+      { type: "h2", text: "5. 736 points pour Mercedes" },
+      {
+        type: "p",
+        text:
+          "Chez les constructeurs, Mercedes s'impose avec 736 points, 191 de plus que Ferrari (545). L'écurie de Brackley avait verrouillé le titre dès le Grand Prix de São Paulo, le 8 novembre, une semaine après le sacre d'Antonelli. Elle sortait de quatre saisons sans couronne.",
+      },
+      { type: "h2", text: "6. 13 victoires" },
+      {
+        type: "p",
+        text:
+          "Mercedes a gagné 13 des 23 Grands Prix : 10 pour Antonelli, 3 pour Russell. Derrière, les miettes ont été partagées entre Red Bull (5 victoires, toutes signées Verstappen), McLaren (3, pour Norris) et Ferrari (2, une pour Hamilton et une pour Charles Leclerc).",
+      },
+      { type: "h2", text: "7. 9 titres constructeurs, autant que Williams" },
+      {
+        type: "p",
+        text:
+          "Ce sacre est le neuvième de Mercedes, après huit couronnes consécutives entre 2014 et 2021. La marque à l'étoile rejoint ainsi Williams au palmarès ; seules Ferrari (16) et McLaren (10) font mieux. Toto Wolff égale par la même occasion Sir Frank Williams, avec neuf titres constructeurs comme directeur d'équipe.",
+      },
+      { type: "h2", text: "8. 1 point entre Red Bull et McLaren" },
+      {
+        type: "p",
+        text:
+          "La lutte pour la troisième place s'est jouée après le drapeau à damier. Lando Norris avait franchi la ligne quatrième à Abou Dhabi, ce qui offrait la troisième place à McLaren. Mais les commissaires lui ont infligé 5 secondes de pénalité pour avoir quitté la piste et gagné un avantage face à Russell. Rétrogradé au cinquième rang, Norris a fait basculer le classement : Red Bull termine troisième avec 485 points, McLaren quatrième avec 484. L'écurie de Woking a fait part de son intention de faire appel.",
+      },
+      {
+        type: "standings",
+        title: "Championnat constructeurs 2026 — classement final",
+        gapFrom: "previous",
+        rows: [
+          { position: 1, name: "Mercedes", team: "Champion", points: 736, color: "#27F4D2", highlight: true },
+          { position: 2, name: "Ferrari", team: "", points: 545, color: "#E8002D" },
+          { position: 3, name: "Red Bull Racing", team: "", points: 485, color: "#3671C6", highlight: true },
+          { position: 4, name: "McLaren", team: "", points: 484, color: "#FF8000", highlight: true },
+          { position: 5, name: "Racing Bulls", team: "", points: 116, color: "#1E41FF" },
+          { position: 6, name: "Alpine", team: "", points: 89, color: "#0090FF" },
+          { position: 7, name: "Haas", team: "", points: 32, color: "#B6BABD" },
+          { position: 8, name: "Audi", team: "", points: 29, color: "#9E9E9E" },
+          { position: 9, name: "Williams", team: "", points: 16, color: "#64C4FF" },
+          { position: 10, name: "Aston Martin", team: "", points: 7, color: "#229971" },
+          { position: 11, name: "Cadillac", team: "", points: 0, color: "#003A8F" },
+        ],
+        note: "Écarts calculés par rapport à l'écurie précédente. Source : Formula1.com.",
+      },
+      { type: "h2", text: "9. 130 points pour Hadjar, meilleur Français" },
+      {
+        type: "p",
+        text:
+          "Pour sa première saison chez Red Bull, Isack Hadjar termine huitième avec 130 points, et s'est offert sa première pole position lors de la dernière course, à Abou Dhabi. Pierre Gasly, dixième avec 54 points, a lui aussi signé une pole cette saison, au Grand Prix d'Italie. Esteban Ocon, écarté par Haas en fin d'année, finit 17e avec 7 points.",
+      },
+      { type: "h2", text: "10. 0 point pour Cadillac" },
+      {
+        type: "p",
+        text:
+          "Pour ses débuts en Formule 1, Cadillac termine la saison sans le moindre point : ni Valtteri Bottas ni Sergio Pérez n'ont réussi à entrer dans le top 10. La nouvelle venue américaine est la seule des onze écuries dans ce cas. Juste devant, Aston Martin n'a sauvé que 7 points lors de sa première année avec Honda.",
+      },
+      {
+        type: "p",
+        text:
+          "Rendez-vous en mars pour la saison 2027. Mercedes partira favorite, mais ses rivaux ont tout l'hiver pour réduire l'écart.",
+      },
+    ],
+    sources: [
+      { name: "Crash.net — Formula 1 2026: Final world championship standings", url: "https://www.crash.net/f1/results/1112212/1/formula-1-2026-final-world-championship-standings" },
+      { name: "Formula1.com — Classement pilotes 2026", url: "https://www.formula1.com/en/results/2026/drivers" },
+      { name: "Formula1.com — Classement constructeurs 2026", url: "https://www.formula1.com/en/results/2026/team" },
+      { name: "Formula1.com — Résultat du Grand Prix d'Abou Dhabi 2026", url: "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/race-result" },
+      { name: "MotorsActu — Kimi Antonelli champion du monde à 20 ans, le plus jeune de l'histoire", url: "https://motorsactu.com/kimi-antonelli-champion-monde-f1-2026-plus-jeune-histoire/" },
+      { name: "MotorsActu — Mercedes fête son 9e titre constructeurs et égale Williams", url: "https://motorsactu.com/mercedes-amg-f1-titre-constructeurs-2026-antonelli-champion/" },
+    ],
+  },
+  {
     slug: "abou-dhabi-grand-prix-prolonge-jusqu-en-2040",
     category: "Calendrier",
     title: "Abou Dhabi gardera son Grand Prix jusqu'en 2040",
