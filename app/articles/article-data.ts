@@ -52,6 +52,96 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "lancement-saison-2027-milan-18-fevrier-f1-the-show",
+    category: "Saison 2027",
+    title: "La F1 lancera sa saison 2027 le 18 février à Milan",
+    lead:
+      "Après le succès de F1 75 à Londres en 2025, la Formule 1 remet ça. Le 18 février, les 22 pilotes et les patrons des 11 écuries se retrouveront sur scène au Unipol Dome de Milan pour lancer la saison 2027 et dévoiler les nouvelles livrées. Les billets seront mis en vente ce jeudi 10 décembre, à partir de 50 €.",
+    cover: {
+      src: "/articles/lancement-saison-2027-milan-18-fevrier.jpg",
+      alt: "L'Arena Santa Giulia de Milan, rebaptisée Unipol Dome, sa façade circulaire illuminée en jaune au coucher du soleil",
+      credit:
+        "Le Unipol Dome, alors Arena Santa Giulia, le 11 janvier 2026 · Photo : Marcuscalabresus / Wikimedia Commons, licence CC BY-SA 4.0, recadrée",
+      social: "/articles/lancement-saison-2027-milan-18-fevrier-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-08",
+    tags: ["Saison 2027", "F1 Live Milan", "F1 The Show", "Milan", "Livrées", "Stefano Domenicali"],
+    related: { circuits: ["monza"] },
+    body: [
+      {
+        type: "p",
+        text:
+          "C'est officiel : la saison 2027 de Formule 1 sera lancée à Milan. La F1 a confirmé ce mardi que « F1 The Show », la grande soirée de présentation de la saison, se tiendra le jeudi 18 février au Unipol Dome. Sur scène, les 22 pilotes du plateau et les directeurs des 11 écuries, mais aussi les nouvelles livrées des monoplaces 2027.",
+      },
+      {
+        type: "keyFigures",
+        title: "F1 Live Milan en bref",
+        items: [
+          { value: "18 février", label: "soirée F1 The Show au Unipol Dome" },
+          { value: "22", label: "pilotes réunis sur scène" },
+          { value: "11", label: "écuries et leurs nouvelles livrées" },
+          { value: "50 €", label: "prix des billets les moins chers" },
+        ],
+      },
+      { type: "h2", text: "Une soirée unique au Unipol Dome" },
+      {
+        type: "p",
+        text:
+          "Le show se déroulera en une seule soirée, au Unipol Dome. Cette salle de 16 000 places, située dans le quartier de Santa Giulia, à l'ouest de l'aéroport de Linate, a accueilli le tournoi de hockey sur glace des Jeux olympiques d'hiver de Milan-Cortina en février dernier, sous le nom d'Arena Santa Giulia. Musique, spectacles et présentation des livrées sont au programme.",
+      },
+      {
+        type: "quote",
+        text:
+          "Le temps fort sera F1 The Show : une soirée inoubliable, qui ne ressemble à rien de ce que nous avons fait jusqu'ici.",
+        author: "Stefano Domenicali, président de la Formule 1",
+      },
+      {
+        type: "p",
+        text:
+          "Pour justifier le choix de Milan, la F1 met en avant le statut de « capitale mondiale de la culture, de la créativité et du design » de la ville lombarde, mais aussi sa proximité avec Monza, qui accueille chaque année le Grand Prix d'Italie. Pour Domenicali, Milan est « l'endroit parfait pour lancer la saison 2027 ».",
+      },
+      { type: "h2", text: "Trois jours de fête pour les fans" },
+      {
+        type: "p",
+        text:
+          "La soirée s'inscrit dans un programme plus large, baptisé F1 Live Milan. Du 18 au 20 février, un festival gratuit, la F1 FanFest, s'installera à l'Allianz MiCo, le centre des congrès de Milan. Dès le 17 février et jusqu'au 20, la « Casa F1 » ouvrira ses portes à l'Automobile Club de Milan. Le détail des animations sera dévoilé plus tard.",
+      },
+      {
+        type: "list",
+        items: [
+          "Mercredi 17 – samedi 20 février : Casa F1, à l'Automobile Club de Milan",
+          "Jeudi 18 février au soir : F1 The Show, au Unipol Dome (payant)",
+          "Jeudi 18 – samedi 20 février : F1 FanFest, à l'Allianz MiCo (gratuit)",
+        ],
+      },
+      { type: "h2", text: "Billets en vente jeudi, dès 50 €" },
+      {
+        type: "p",
+        text:
+          "Les billets pour F1 The Show seront mis en vente ce jeudi 10 décembre. Une prévente est réservée aux membres du programme gratuit F1 Unlocked à partir de 13 h (heure de Paris), avant l'ouverture de la vente au grand public à 15 h. Les prix démarrent à 50 € en placement libre ; la grille tarifaire complète n'a pas été publiée. Le billet ne donne accès qu'au show du jeudi soir, le festival étant gratuit.",
+      },
+      { type: "h2", text: "Dans les pas de F1 75" },
+      {
+        type: "p",
+        text:
+          "La formule n'est pas nouvelle. En février 2025, pour fêter les 75 ans du championnat, la F1 avait réuni pour la première fois les dix écuries à l'O2 Arena de Londres pour une présentation commune des livrées. L'événement avait attiré 7,5 millions de téléspectateurs en direct. Il n'avait pas été reconduit en 2026, année du grand changement de réglementation.",
+      },
+      {
+        type: "p",
+        text:
+          "Pour 2027, ce sont onze écuries qui monteront sur scène, Cadillac ayant rejoint le plateau cette saison. Les modalités de diffusion de la soirée n'ont pas encore été annoncées.",
+      },
+    ],
+    sources: [
+      { name: "Formula1.com — F1 The Show : date de mise en vente des billets pour le lancement 2027 à Milan", url: "https://www.formula1.com/en/latest/article/f1-the-show-ticket-sale-date-confirmed-for-2027-season-launch-in-milan.70oBli3fXCMXrEFYpC2Qb8" },
+      { name: "Motorsport.com via Yahoo Sports — F1 to hold 2027 season launch event in Milan", url: "https://sports.yahoo.com/f1/articles/f1-hold-2027-season-launch-125732576.html" },
+      { name: "Motorsport.com — F1 announces plans for huge 2027 season launch in Milan", url: "https://www.motorsport.com/f1/news/f1-announces-plans-for-huge-2027-season-launch-in-milan/10852204/" },
+      { name: "Libnanews Italie — F1 Live Milan 2027 : billets en vente le 10 décembre", url: "https://italie.libnanews.com/f1-live-milan-2027-billetterie-10-decembre/" },
+      { name: "Canal+ Formule 1 — publication Instagram", url: "https://www.instagram.com/canalplusf1/" },
+    ],
+  },
+  {
     slug: "saison-2026-en-chiffres-antonelli-mercedes",
     category: "Stats",
     title: "La saison 2026 en 10 chiffres : Antonelli et Mercedes loin devant tout le monde",
