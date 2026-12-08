@@ -20,6 +20,13 @@ const nextConfig: NextConfig = {
     ];
   },
 
+  async redirects() {
+    return [
+      // Stake (ex-Sauber) est devenue Audi en 2026 : l'ancienne fiche renvoie vers la nouvelle.
+      { source: "/ecuries/stake", destination: "/ecuries/audi", permanent: true },
+    ];
+  },
+
   images: {
     remotePatterns: [
       { protocol: "https", hostname: "flagcdn.com" },

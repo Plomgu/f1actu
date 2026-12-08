@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import SiteHeader from "../components/SiteHeader";
 import AdBanner from "../components/AdBanner";
 import { teams } from "../ecuries/team-data";
-import { calendar2026 } from "../calendrier/calendar-data";
+import { calendar2026, getNextRace, isSeasonOver } from "../calendrier/calendar-data";
 
 const channels = [
   {
@@ -75,10 +75,9 @@ export default function ProgrammeTVPage() {
   }, []);
 
   const nextRace =
-    calendar2026.find((race) => new Date(race.raceDateIso).getTime() > currentTimestamp) ??
-    calendar2026[calendar2026.length - 1];
+    getNextRace(currentTimestamp);
 
-  const followingRaces = calendar2026
+  const followingRaces = (isSeasonOver(nextRace) ? [] : calendar2026)
     .filter((r) => r.round > nextRace.round)
     .slice(0, 5);
 
@@ -134,7 +133,7 @@ export default function ProgrammeTVPage() {
               </div>
 
               <div className="rounded-[1.5rem] border border-white/15 bg-white/10 p-4 backdrop-blur-sm shadow-xl">
-                <div className="text-[11px] font-bold uppercase tracking-[0.22em] text-white/55">Prochain Grand Prix</div>
+                <div className="text-[11px] font-bold uppercase tracking-[0.22em] text-white/55">{isSeasonOver(nextRace) ? "Saison 2026 terminée · Prochain rendez-vous" : "Prochain Grand Prix"}</div>
                 <div className="mt-2 text-xl font-black leading-tight">{nextRace.grandPrix}</div>
                 <div className="mt-1 text-sm text-white/75">
                   {nextRace.location} · {nextRace.dateRange}
@@ -164,7 +163,7 @@ export default function ProgrammeTVPage() {
             <section className="overflow-hidden rounded-[1.75rem] border border-gray-100 bg-white/80 shadow-xl backdrop-blur-sm">
               <div className="bg-gradient-to-r from-[#0A0F1E] to-[#1C2438] px-6 py-4 flex items-center justify-between">
                 <div>
-                  <div className="text-[11px] font-bold uppercase tracking-[0.25em] text-white/50">Ce week-end</div>
+                  <div className="text-[11px] font-bold uppercase tracking-[0.25em] text-white/50">{isSeasonOver(nextRace) ? "Intersaison · Prochain rendez-vous" : "Ce week-end"}</div>
                   <div className="mt-1 text-lg font-black text-white">{nextRace.grandPrix}</div>
                   <div className="text-sm text-white/65">{nextRace.location} · {nextRace.dateRange}</div>
                 </div>
@@ -175,6 +174,12 @@ export default function ProgrammeTVPage() {
 
               <div className="p-5">
                 <div className="text-[11px] font-bold uppercase tracking-[0.22em] text-gray-400 mb-3">Sessions & diffusion</div>
+
+                {nextRace.sessions.length === 0 && (
+                  <p className="rounded-2xl border border-gray-100 bg-gray-50/60 px-4 py-3 text-sm text-gray-600">
+                    La saison 2026 est terminée. Les horaires des séances et le programme de diffusion de ce Grand Prix seront publiés dès leur annonce officielle.
+                  </p>
+                )}
 
                 <div className="space-y-2">
                   {nextRace.sessions.map((session) => {

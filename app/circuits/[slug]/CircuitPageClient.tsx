@@ -10,7 +10,7 @@ import { articlesAbout } from "../../articles/article-data";
 import WeatherCard from "../../components/WeatherCard";
 import { teams } from "../../ecuries/team-data";
 import { circuitMenu, type CircuitPageData } from "../circuit-data";
-import { calendar2026 } from "../../calendrier/calendar-data";
+import { getNextRace, isSeasonOver } from "../../calendrier/calendar-data";
 
 function formatCountdown(nowTimestamp: number, targetIso: string) {
   const diff = new Date(targetIso).getTime() - nowTimestamp;
@@ -26,7 +26,7 @@ function formatCountdown(nowTimestamp: number, targetIso: string) {
 export default function CircuitPageClient({ circuit }: { circuit: CircuitPageData }) {
   const [currentTimestamp] = useState(() => Date.now());
   const [now, setNow] = useState(() => Date.now());
-  const nextRace = calendar2026.find((race) => new Date(race.raceDateIso).getTime() > currentTimestamp) ?? calendar2026[calendar2026.length - 1];
+  const nextRace = getNextRace(currentTimestamp);
 
   useEffect(() => {
     const tick = setInterval(() => setNow(Date.now()), 1000);
@@ -178,7 +178,7 @@ export default function CircuitPageClient({ circuit }: { circuit: CircuitPageDat
             <div className="rounded-3xl border border-gray-100 bg-white p-5">
               <div className="flex items-center gap-2 mb-4">
                 <span className="h-1.5 w-1.5 rounded-full bg-[#C41230]" />
-                <div className="font-bold text-gray-900 text-sm tracking-wide">Prochain Grand Prix</div>
+                <div className="font-bold text-gray-900 text-sm tracking-wide">{isSeasonOver(nextRace) ? "Saison 2026 terminée · Rendez-vous en 2027" : "Prochain Grand Prix"}</div>
               </div>
               <div className="space-y-2">
                 <div className="text-base font-black text-gray-900 leading-tight">{nextRace.grandPrix}</div>

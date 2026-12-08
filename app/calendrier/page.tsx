@@ -6,7 +6,7 @@ import { useState } from "react";
 import SiteHeader from "../components/SiteHeader";
 import AdBanner from "../components/AdBanner";
 import { teams } from "../ecuries/team-data";
-import { calendar2026, cancelledRaces2026 } from "./calendar-data";
+import { calendar2026, cancelledRaces2026, getNextRace, isSeasonOver } from "./calendar-data";
 import { latestArticleForCircuit } from "../articles/article-data";
 
 const monthAccent: Record<string, string> = {
@@ -67,8 +67,7 @@ function formatSessionDate(raceIso: string, sessionLabel: string, format: "stand
 export default function CalendrierPage() {
   const [currentTimestamp] = useState(() => Date.now());
   const nextRace =
-    calendar2026.find((race) => new Date(race.raceDateIso).getTime() > currentTimestamp) ??
-    calendar2026[calendar2026.length - 1];
+    getNextRace(currentTimestamp);
   const nextRaceArticle = latestArticleForCircuit(nextRace.circuitSlug);
   const groupedByMonth = calendar2026.reduce<Record<string, typeof calendar2026>>((acc, race) => {
     const month = getMonthLabel(race.raceDateLabel);
@@ -114,7 +113,7 @@ export default function CalendrierPage() {
               </div>
 
               <div className="rounded-[1.5rem] border border-white/15 bg-white/10 p-3.5 backdrop-blur-sm shadow-xl">
-                <div className="text-[11px] font-bold uppercase tracking-[0.22em] text-white/55">Prochain Grand Prix</div>
+                <div className="text-[11px] font-bold uppercase tracking-[0.22em] text-white/55">{isSeasonOver(nextRace) ? "Saison 2026 terminée · Prochain rendez-vous" : "Prochain Grand Prix"}</div>
                 <div className="mt-2 text-xl font-black leading-tight">{nextRace.grandPrix}</div>
                 <div className="mt-1 text-sm text-white/75">
                   {nextRace.location} • {nextRace.raceDateLabel}

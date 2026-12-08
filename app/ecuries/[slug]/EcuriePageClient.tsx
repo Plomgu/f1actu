@@ -12,7 +12,7 @@ import WeatherCard from "../../components/WeatherCard";
 import { FactCell, StatPanel } from "../../components/HeroPanels";
 import { teams, type TeamPageData } from "../team-data";
 import { driverPages } from "../../pilotes/driver-data";
-import { calendar2026 } from "../../calendrier/calendar-data";
+import { getNextRace, isSeasonOver } from "../../calendrier/calendar-data";
 import { formatCountdown } from "../../lib/countdown";
 
 // team.drivers sometimes spells a name differently (e.g. "Andrea Kimi Antonelli")
@@ -26,7 +26,7 @@ function findDriverPage(name: string) {
 export default function EcuriePageClient({ team }: { team: TeamPageData }) {
   const [currentTimestamp] = useState(() => Date.now());
   const [now, setNow] = useState(() => Date.now());
-  const nextRace = calendar2026.find((race) => new Date(race.raceDateIso).getTime() > currentTimestamp) ?? calendar2026[calendar2026.length - 1];
+  const nextRace = getNextRace(currentTimestamp);
 
   const [seasonStanding, setSeasonStanding] = useState<{ position: number; points: number } | null>(null);
   const [seasonSummary, setSeasonSummary] = useState<{ wins: number; podiums: number; poles: number } | null>(null);
@@ -233,7 +233,7 @@ export default function EcuriePageClient({ team }: { team: TeamPageData }) {
             <div className="rounded-3xl border border-gray-100 bg-white p-5">
               <div className="flex items-center gap-2 mb-4">
                 <span className="h-1.5 w-1.5 rounded-full bg-[#C41230]" />
-                <div className="font-bold text-gray-900 text-sm tracking-wide">Prochain Grand Prix</div>
+                <div className="font-bold text-gray-900 text-sm tracking-wide">{isSeasonOver(nextRace) ? "Saison 2026 terminée · Rendez-vous en 2027" : "Prochain Grand Prix"}</div>
               </div>
               <div className="space-y-2">
                 <div className="text-base font-black text-gray-900 leading-tight">{nextRace.grandPrix}</div>

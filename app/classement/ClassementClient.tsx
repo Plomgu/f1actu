@@ -8,7 +8,7 @@ import AdBanner from "../components/AdBanner";
 import WeatherCard from "../components/WeatherCard";
 import { PodiumSkeleton, StandingsRowsSkeleton, Skeleton } from "../components/Skeleton";
 import { teams } from "../ecuries/team-data";
-import { calendar2026 } from "../calendrier/calendar-data";
+import { getNextRace, isSeasonOver } from "../calendrier/calendar-data";
 import type { ConstructorStanding, DriverStanding } from "../lib/jolpica";
 
 function formatCountdown(nowTimestamp: number, targetIso: string) {
@@ -168,6 +168,10 @@ const driverVisuals: Record<string, { team: string; color: string; logo: string;
   perez:         { team: "Cadillac",        color: "#003A8F", logo: "/logos/cadillac.png",    photo: "/logos/f1.png" },
   alonso:        { team: "Aston Martin",    color: "#006F62", logo: "/logos/astonmartin.png", photo: "/drivers/alonso.png" },
   stroll:        { team: "Aston Martin",    color: "#006F62", logo: "/logos/astonmartin.png", photo: "/drivers/stroll.png" },
+  // Pilotes ayant couru en 2026 sans fiche sur le site.
+  tsunoda:       { team: "Racing Bulls",    color: "#1E41FF", logo: "/logos/rb.png",          photo: "/logos/f1.png" },
+  hirakawa:      { team: "Haas",            color: "#E6002B", logo: "/logos/haas.png",        photo: "/logos/f1.png" },
+  camara:        { team: "Haas",            color: "#E6002B", logo: "/logos/haas.png",        photo: "/logos/f1.png" },
 };
 
 const constructorVisuals: Record<string, { color: string; logo: string; drivers: string[] }> = {
@@ -191,7 +195,7 @@ export default function ClassementClient({
 }) {
   const [currentTimestamp] = useState(() => Date.now());
   const [now, setNow] = useState(() => Date.now());
-  const nextRace = calendar2026.find((race) => new Date(race.raceDateIso).getTime() > currentTimestamp) ?? calendar2026[calendar2026.length - 1];
+  const nextRace = getNextRace(currentTimestamp);
 
   const [drivers, setDrivers] = useState<DriverStanding[]>(initialStandings?.drivers ?? []);
   const [constructors, setConstructors] = useState<ConstructorStanding[]>(initialStandings?.constructors ?? []);
@@ -316,7 +320,7 @@ export default function ClassementClient({
             <div className="rounded-[1.75rem] border border-gray-100 bg-white/80 p-5 shadow-xl backdrop-blur-sm">
               <div className="flex items-center gap-2 mb-4">
                 <span className="h-1.5 w-1.5 rounded-full bg-[#C41230]" />
-                <div className="font-bold text-gray-900 text-sm tracking-wide">Prochain Grand Prix</div>
+                <div className="font-bold text-gray-900 text-sm tracking-wide">{isSeasonOver(nextRace) ? "Saison 2026 terminée · Rendez-vous en 2027" : "Prochain Grand Prix"}</div>
               </div>
               <div className="space-y-2">
                 <div className="text-base font-black text-gray-900 leading-tight">{nextRace.grandPrix}</div>

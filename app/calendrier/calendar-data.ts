@@ -450,3 +450,32 @@ export const calendar2026: CalendarRace[] = [
     ],
   },
 ];
+
+/**
+ * Premier Grand Prix 2027 (calendrier validé par la FIA), affiché comme
+ * « prochain Grand Prix » une fois la saison 2026 terminée. Les horaires
+ * officiels ne sont pas encore publiés : l'heure sert au compte à rebours.
+ */
+export const seasonOpener2027: CalendarRace = {
+  round: 1,
+  grandPrix: "Grand Prix de Bahreïn 2027",
+  location: "Sakhir",
+  country: "Bahreïn",
+  circuitSlug: "sakhir",
+  dateRange: "12 - 14 mars 2027",
+  raceDateLabel: "14 mars 2027",
+  raceDateIso: "2027-03-14T16:00:00+01:00",
+  raceTime: "Horaire à venir",
+  format: "sprint",
+  sessions: [],
+};
+
+/** Prochaine course 2026, ou l'ouverture de la saison 2027 si 2026 est terminée. */
+export function getNextRace(timestamp: number): CalendarRace {
+  return calendar2026.find((race) => new Date(race.raceDateIso).getTime() > timestamp) ?? seasonOpener2027;
+}
+
+/** Vrai quand la saison 2026 est terminée et que le prochain rendez-vous est en 2027. */
+export function isSeasonOver(race: CalendarRace) {
+  return race === seasonOpener2027;
+}
