@@ -4,6 +4,7 @@
  * et 500 requêtes/heure : les réponses sont donc mises en cache par Next.
  */
 import { driverPages } from "../pilotes/driver-data";
+import { drivers2026, SEASON_2026_ROUNDS, teams2026 } from "./season-2026";
 
 const BASE_URL = "https://api.jolpi.ca/ergast/f1";
 
@@ -33,12 +34,6 @@ const driverNameById: Record<string, string> = Object.fromEntries(
   Object.values(driverPages).map((d) => [d.standingsId, d.name]),
 );
 
-/** Pilotes du classement 2026 sans fiche sur le site. */
-const FINAL_2026_EXTRA_NAMES: Record<string, string> = {
-  tsunoda: "Yuki Tsunoda",
-  hirakawa: "Ryo Hirakawa",
-  camara: "Rafael Câmara",
-};
 
 export type JolpicaDriver = { driverId: string; givenName: string; familyName: string };
 export type JolpicaConstructor = { constructorId: string; name: string };
@@ -92,42 +87,31 @@ export type DriverStanding = { position: number; driverId: string; name: string;
 export type ConstructorStanding = { position: number; teamId: string; name: string; points: number };
 
 /**
- * Classement final 2026 (après la pénalité de Lando Norris à Abou Dhabi),
- * relevé sur formula1.com le 8 décembre 2026. Il sert tant que Jolpica ne
+ * Classement final 2026 (voir season-2026.ts). Il sert tant que Jolpica ne
  * fournit pas mieux : API bloquée (défi Cloudflare, HTTP 403), classement
  * 2026 incomplet, ou saison 2027 pas encore commencée.
  */
-const FINAL_2026_ROUNDS = 23;
-
-const FINAL_2026_DRIVERS: DriverStanding[] = (
-  [
-    ["antonelli", 442], ["max_verstappen", 341], ["russell", 294], ["norris", 284], ["hamilton", 283],
-    ["leclerc", 262], ["piastri", 200], ["hadjar", 130], ["lawson", 91], ["gasly", 54],
-    ["lindblad", 38], ["colapinto", 35], ["bearman", 24], ["bortoleto", 15], ["hulkenberg", 14],
-    ["sainz", 11], ["ocon", 7], ["alonso", 7], ["albon", 5], ["tsunoda", 1],
-    ["hirakawa", 1], ["stroll", 0], ["bottas", 0], ["perez", 0], ["camara", 0],
-  ] as const
-).map(([driverId, points], index) => ({
-  position: index + 1,
+const FINAL_2026_DRIVERS: DriverStanding[] = drivers2026.map(({ position, driverId, name, points }) => ({
+  position,
   driverId,
-  name: driverNameById[driverId] ?? FINAL_2026_EXTRA_NAMES[driverId] ?? driverId,
+  name: driverNameById[driverId] ?? name,
   points,
 }));
 
-const FINAL_2026_CONSTRUCTORS: ConstructorStanding[] = (
-  [
-    ["mercedes", 736], ["ferrari", 545], ["red_bull", 485], ["mclaren", 484], ["rb", 116], ["alpine", 89],
-    ["haas", 32], ["audi", 29], ["williams", 16], ["aston_martin", 7], ["cadillac", 0],
-  ] as const
-).map(([teamId, points], index) => ({ position: index + 1, teamId, name: TEAM_SHORT[teamId], points }));
+const FINAL_2026_CONSTRUCTORS: ConstructorStanding[] = teams2026.map(({ position, teamId, points }) => ({
+  position,
+  teamId,
+  name: TEAM_SHORT[teamId],
+  points,
+}));
 
 /** Vrai si Jolpica renvoie moins que le classement final 2026 connu. */
 function isBehindFinal2026(season: string, round: number, count: number) {
-  return count === 0 || (season === "2026" && round < FINAL_2026_ROUNDS);
+  return count === 0 || (season === "2026" && round < SEASON_2026_ROUNDS);
 }
 
 export async function getDriverStandings(): Promise<{ season: string; round: number; drivers: DriverStanding[] }> {
-  const final2026 = { season: "2026", round: FINAL_2026_ROUNDS, drivers: FINAL_2026_DRIVERS };
+  const final2026 = { season: "2026", round: SEASON_2026_ROUNDS, drivers: FINAL_2026_DRIVERS };
   try {
     const data = await fetchJolpica<DriverStandingsData>("current/driverstandings.json");
     const list = data.StandingsTable.StandingsLists[0];

@@ -12,8 +12,9 @@ import WeatherCard from "../../components/WeatherCard";
 import { FactCell, StatPanel } from "../../components/HeroPanels";
 import { teams, type TeamPageData } from "../team-data";
 import { driverPages } from "../../pilotes/driver-data";
-import { getNextRace, isSeasonOver } from "../../calendrier/calendar-data";
+import { circuitHref, daysUntil, getNextRace, hasSchedule, isSeasonOver } from "../../calendrier/calendar-data";
 import { formatCountdown } from "../../lib/countdown";
+import { drivers2026, ordinal, teamSeason2026, teamSeasonSentence } from "../../lib/season-2026";
 
 // team.drivers sometimes spells a name differently (e.g. "Andrea Kimi Antonelli")
 // than the canonical driver page (e.g. "Kimi Antonelli"), so match on the surname.
@@ -28,8 +29,15 @@ export default function EcuriePageClient({ team }: { team: TeamPageData }) {
   const [now, setNow] = useState(() => Date.now());
   const nextRace = getNextRace(currentTimestamp);
 
-  const [seasonStanding, setSeasonStanding] = useState<{ position: number; points: number } | null>(null);
-  const [seasonSummary, setSeasonSummary] = useState<{ wins: number; podiums: number; poles: number } | null>(null);
+  // Bilan 2026 connu d'avance : il est dans le HTML initial, l'API ne fait que le mettre à jour.
+  const season2026 = teamSeason2026(team.standingsId);
+  const seasonDrivers2026 = season2026 ? drivers2026.filter((d) => d.team === season2026.name) : [];
+  const [seasonStanding, setSeasonStanding] = useState<{ position: number; points: number } | null>(
+    season2026 ? { position: season2026.position, points: season2026.points } : null,
+  );
+  const [seasonSummary, setSeasonSummary] = useState<{ wins: number; podiums: number; poles: number } | null>(
+    season2026 ? { wins: season2026.wins, podiums: season2026.podiums, poles: season2026.poles } : null,
+  );
 
   useEffect(() => {
     const tick = setInterval(() => setNow(Date.now()), 1000);
@@ -53,8 +61,10 @@ export default function EcuriePageClient({ team }: { team: TeamPageData }) {
     async function loadSeasonSummary() {
       try {
         const res = await fetch("/api/season-stats", { cache: "no-store" });
+        if (!res.ok) return;
         const data = await res.json();
-        const entry = data.teams?.[team.standingsId];
+        if (!data.teams) return;
+        const entry = data.teams[team.standingsId];
         if (!cancelled) setSeasonSummary(entry ?? { wins: 0, podiums: 0, poles: 0 });
       } catch (e) {
         console.error(e);
@@ -166,7 +176,7 @@ export default function EcuriePageClient({ team }: { team: TeamPageData }) {
 
               <div className="relative grid grid-cols-1 sm:grid-cols-2 gap-4 border-t border-white/10 p-5 sm:p-6">
                 <StatPanel title="Palmarès" rows={palmares} />
-                <StatPanel title="Cette saison" live rows={seasonRows} />
+                <StatPanel title={isSeasonOver(nextRace) ? "Saison 2026" : "Cette saison"} live rows={seasonRows} />
               </div>
             </div>
 
@@ -183,6 +193,29 @@ export default function EcuriePageClient({ team }: { team: TeamPageData }) {
                   </p>
                 ))}
               </div>
+
+              {season2026 && (
+                <>
+                  <h2 className="text-xl font-bold mb-4" style={{ color: team.accentColor }}>
+                    Bilan de la saison 2026
+                  </h2>
+                  <div className="mb-8 sm:mb-10 space-y-3 border-l-2 pl-4 text-sm text-gray-700 leading-relaxed" style={{ borderColor: `${team.accentColor}55` }}>
+                    <p>{teamSeasonSentence(season2026, season2026.name)}</p>
+                    {seasonDrivers2026.length > 0 && (
+                      <p>
+                        Ses pilotes au classement final :{" "}
+                        {seasonDrivers2026
+                          .map((d) => `${d.name}, ${ordinal(d.position)} (${d.points} pt${d.points > 1 ? "s" : ""})`)
+                          .join(" ; ")}
+                        .{" "}
+                        <Link href="/classement" className="font-semibold underline decoration-gray-300 underline-offset-2 hover:text-[#C41230]">
+                          Voir le classement final 2026
+                        </Link>
+                      </p>
+                    )}
+                  </div>
+                </>
+              )}
 
               <h2 className="text-xl font-bold mb-6" style={{ color: team.accentColor }}>
                 {team.titlesHeading}
@@ -245,7 +278,7 @@ export default function EcuriePageClient({ team }: { team: TeamPageData }) {
                 <div className="rounded-2xl bg-slate-50 px-3 py-2.5">
                   <div className="text-[10px] uppercase tracking-[0.18em] text-slate-500">Compte à rebours</div>
                   <div className="mt-1 text-lg font-extrabold text-[#C41230]">
-                    {formatCountdown(now, nextRace.raceDateIso)}
+                    {hasSchedule(nextRace) ? formatCountdown(now, nextRace.raceDateIso) : daysUntil(now, nextRace)}
                   </div>
                 </div>
               </div>
@@ -259,7 +292,7 @@ export default function EcuriePageClient({ team }: { team: TeamPageData }) {
               </div>
 
               <Link
-                href={`/circuits/${nextRace.circuitSlug}`}
+                href={circuitHref(nextRace)}
                 className="mt-4 block text-center rounded-2xl bg-[#0F172A] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#C41230]"
               >
                 Voir le circuit

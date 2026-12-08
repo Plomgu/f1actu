@@ -10,7 +10,7 @@ import { articlesAbout } from "../../articles/article-data";
 import WeatherCard from "../../components/WeatherCard";
 import { teams } from "../../ecuries/team-data";
 import { circuitMenu, type CircuitPageData } from "../circuit-data";
-import { getNextRace, isSeasonOver } from "../../calendrier/calendar-data";
+import { circuitHref, daysUntil, getNextRace, hasSchedule, isSeasonOver } from "../../calendrier/calendar-data";
 
 function formatCountdown(nowTimestamp: number, targetIso: string) {
   const diff = new Date(targetIso).getTime() - nowTimestamp;
@@ -190,7 +190,7 @@ export default function CircuitPageClient({ circuit }: { circuit: CircuitPageDat
                 <div className="rounded-2xl bg-slate-50 px-3 py-2.5">
                   <div className="text-[10px] uppercase tracking-[0.18em] text-slate-500">Compte à rebours</div>
                   <div className="mt-1 text-lg font-extrabold text-[#C41230]">
-                    {formatCountdown(now, nextRace.raceDateIso)}
+                    {hasSchedule(nextRace) ? formatCountdown(now, nextRace.raceDateIso) : daysUntil(now, nextRace)}
                   </div>
                 </div>
               </div>
@@ -204,7 +204,7 @@ export default function CircuitPageClient({ circuit }: { circuit: CircuitPageDat
               </div>
 
               <Link
-                href={`/circuits/${nextRace.circuitSlug}`}
+                href={circuitHref(nextRace)}
                 className="mt-4 block text-center rounded-2xl bg-[#0F172A] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#C41230]"
               >
                 Voir le circuit

@@ -12,8 +12,9 @@ import WeatherCard from "../../components/WeatherCard";
 import { FactCell, StatPanel } from "../../components/HeroPanels";
 import { teams } from "../../ecuries/team-data";
 import { type DriverPageData } from "../driver-data";
-import { getNextRace, isSeasonOver } from "../../calendrier/calendar-data";
+import { circuitHref, daysUntil, getNextRace, hasSchedule, isSeasonOver } from "../../calendrier/calendar-data";
 import { formatCountdown } from "../../lib/countdown";
+import { driverSeason2026, driverSeasonSentence } from "../../lib/season-2026";
 
 function statValue(stats: DriverPageData["stats"], label: string) {
   return stats.find((s) => s.label === label)?.value ?? "0";
@@ -24,8 +25,14 @@ export default function PilotePageClient({ driver }: { driver: DriverPageData })
   const [now, setNow] = useState(() => Date.now());
   const nextRace = getNextRace(currentTimestamp);
 
-  const [seasonStanding, setSeasonStanding] = useState<{ position: number; points: number } | null>(null);
-  const [seasonSummary, setSeasonSummary] = useState<{ wins: number; podiums: number; poles: number } | null>(null);
+  // Bilan 2026 connu d'avance : il est dans le HTML initial, l'API ne fait que le mettre à jour.
+  const season2026 = driverSeason2026(driver.standingsId);
+  const [seasonStanding, setSeasonStanding] = useState<{ position: number; points: number } | null>(
+    season2026 ? { position: season2026.position, points: season2026.points } : null,
+  );
+  const [seasonSummary, setSeasonSummary] = useState<{ wins: number; podiums: number; poles: number } | null>(
+    season2026 ? { wins: season2026.wins, podiums: season2026.podiums, poles: season2026.poles } : null,
+  );
 
   useEffect(() => {
     const tick = setInterval(() => setNow(Date.now()), 1000);
@@ -49,8 +56,10 @@ export default function PilotePageClient({ driver }: { driver: DriverPageData })
     async function loadSeasonSummary() {
       try {
         const res = await fetch("/api/season-stats", { cache: "no-store" });
+        if (!res.ok) return;
         const data = await res.json();
-        const entry = data.drivers?.[driver.standingsId];
+        if (!data.drivers) return;
+        const entry = data.drivers[driver.standingsId];
         if (!cancelled) setSeasonSummary(entry ?? { wins: 0, podiums: 0, poles: 0 });
       } catch (e) {
         console.error(e);
@@ -157,7 +166,7 @@ export default function PilotePageClient({ driver }: { driver: DriverPageData })
 
               <div className="relative grid grid-cols-1 sm:grid-cols-2 gap-4 border-t border-white/10 p-5 sm:p-6">
                 <StatPanel title="Palmarès" rows={palmares} />
-                <StatPanel title="Cette saison" live rows={seasonRows} />
+                <StatPanel title={isSeasonOver(nextRace) ? "Saison 2026" : "Cette saison"} live rows={seasonRows} />
               </div>
             </div>
 
@@ -174,6 +183,21 @@ export default function PilotePageClient({ driver }: { driver: DriverPageData })
                   </p>
                 ))}
               </div>
+
+              {season2026 && (
+                <>
+                  <h2 className="text-xl font-bold mb-4" style={{ color: driver.accentColor }}>
+                    Bilan de la saison 2026
+                  </h2>
+                  <p className="mb-8 sm:mb-10 border-l-2 pl-4 text-sm text-gray-700 leading-relaxed" style={{ borderColor: `${driver.accentColor}55` }}>
+                    {driverSeasonSentence(season2026, driver.name)}{" "}
+                    <Link href="/classement" className="font-semibold underline decoration-gray-300 underline-offset-2 hover:text-[#C41230]">
+                      Voir le classement final 2026
+                    </Link>
+                    .
+                  </p>
+                </>
+              )}
 
               <h2 className="text-xl font-bold mb-6" style={{ color: driver.accentColor }}>
                 Parcours et faits marquants
@@ -232,7 +256,7 @@ export default function PilotePageClient({ driver }: { driver: DriverPageData })
                 <div className="rounded-2xl bg-slate-50 px-3 py-2.5">
                   <div className="text-[10px] uppercase tracking-[0.18em] text-slate-500">Compte à rebours</div>
                   <div className="mt-1 text-lg font-extrabold text-[#C41230]">
-                    {formatCountdown(now, nextRace.raceDateIso)}
+                    {hasSchedule(nextRace) ? formatCountdown(now, nextRace.raceDateIso) : daysUntil(now, nextRace)}
                   </div>
                 </div>
               </div>
@@ -246,7 +270,7 @@ export default function PilotePageClient({ driver }: { driver: DriverPageData })
               </div>
 
               <Link
-                href={`/circuits/${nextRace.circuitSlug}`}
+                href={circuitHref(nextRace)}
                 className="mt-4 block text-center rounded-2xl bg-[#0F172A] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#C41230]"
               >
                 Voir le circuit

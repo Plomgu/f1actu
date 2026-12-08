@@ -11,7 +11,7 @@ import { articles, articlesAbout } from "./articles/article-data";
  * À mettre à jour quand on modifie leur contenu : Google se fie à cette date
  * pour décider de revenir lire une page.
  */
-const PROFILES_UPDATED = new Date("2026-10-29");
+const PROFILES_UPDATED = new Date("2026-12-08");
 
 /**
  * Une fiche change aussi quand un nouvel article la mentionne (encadré

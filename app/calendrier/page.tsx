@@ -6,11 +6,12 @@ import { useState } from "react";
 import SiteHeader from "../components/SiteHeader";
 import AdBanner from "../components/AdBanner";
 import { teams } from "../ecuries/team-data";
-import { calendar2026, cancelledRaces2026, getNextRace, isSeasonOver } from "./calendar-data";
+import { calendar2027, calendar2027Notes, circuitHref, daysUntil, getNextRace, hasSchedule, isSeasonOver } from "./calendar-data";
 import { latestArticleForCircuit } from "../articles/article-data";
 
 const monthAccent: Record<string, string> = {
   mars: "from-sky-500 to-blue-600",
+  avril: "from-cyan-500 to-sky-600",
   mai: "from-emerald-500 to-teal-600",
   juin: "from-slate-500 to-slate-700",
   juillet: "from-indigo-500 to-blue-600",
@@ -68,8 +69,8 @@ export default function CalendrierPage() {
   const [currentTimestamp] = useState(() => Date.now());
   const nextRace =
     getNextRace(currentTimestamp);
-  const nextRaceArticle = latestArticleForCircuit(nextRace.circuitSlug);
-  const groupedByMonth = calendar2026.reduce<Record<string, typeof calendar2026>>((acc, race) => {
+  const nextRaceArticle = nextRace.circuitSlug ? latestArticleForCircuit(nextRace.circuitSlug) : undefined;
+  const groupedByMonth = calendar2027.reduce<Record<string, typeof calendar2027>>((acc, race) => {
     const month = getMonthLabel(race.raceDateLabel);
     if (!acc[month]) acc[month] = [];
     acc[month].push(race);
@@ -106,10 +107,24 @@ export default function CalendrierPage() {
 
             <div className="relative grid gap-4 lg:grid-cols-[1.35fr_0.9fr]">
               <div>
-                <div className="text-xs font-bold uppercase tracking-[0.3em] text-white/55">Calendrier F1 2026</div>
+                <div className="text-xs font-bold uppercase tracking-[0.3em] text-white/55">Calendrier F1 2027</div>
                 <h1 className="mt-2 max-w-3xl text-2xl font-black tracking-tight md:text-[2rem]">
-                  Toutes les dates et horaires des Grands Prix 2026.
+                  Les 24 Grands Prix de la saison 2027 : dates et circuits.
                 </h1>
+                <p className="mt-3 max-w-2xl text-sm leading-relaxed text-white/70">
+                  La saison 2027 de Formule 1 s'ouvrira le 14 mars à Bahreïn et se terminera le 12 décembre à Abou Dhabi.
+                  Au programme : 24 Grands Prix dans 22 pays, 10 week-ends sprint (contre 6 en 2026), le retour du Portugal
+                  à Portimão et celui de la Turquie à Istanbul. Les horaires des séances, en heure française, seront ajoutés
+                  dès leur publication par la F1.
+                </p>
+                <div className="mt-4 flex flex-wrap gap-2 text-xs font-bold">
+                  <Link href="/articles/calendrier-f1-2027" className="rounded-full bg-[#C41230] px-3 py-2 transition hover:bg-[#9B0E22]">
+                    Toutes les nouveautés du calendrier 2027 →
+                  </Link>
+                  <Link href="/classement" className="rounded-full bg-white/10 px-3 py-2 transition hover:bg-white/20">
+                    Classement final 2026
+                  </Link>
+                </div>
               </div>
 
               <div className="rounded-[1.5rem] border border-white/15 bg-white/10 p-3.5 backdrop-blur-sm shadow-xl">
@@ -126,7 +141,7 @@ export default function CalendrierPage() {
                   </div>
                   <div className="rounded-2xl bg-white/10 px-3 py-2">
                     <div className="text-[10px] uppercase tracking-[0.18em] text-white/50">Compte a rebours</div>
-                    <div className="mt-1 text-lg font-extrabold">{formatCountdown(currentTimestamp, nextRace.raceDateIso)}</div>
+                    <div className="mt-1 text-lg font-extrabold">{hasSchedule(nextRace) ? formatCountdown(currentTimestamp, nextRace.raceDateIso) : daysUntil(currentTimestamp, nextRace)}</div>
                   </div>
                 </div>
 
@@ -138,7 +153,7 @@ export default function CalendrierPage() {
                     </div>
                   </div>
                   <Link
-                    href={`/circuits/${nextRace.circuitSlug}`}
+                    href={circuitHref(nextRace)}
                     className="rounded-full bg-white px-3 py-2 text-xs font-bold text-[#0F172A] transition hover:bg-red-50"
                   >
                     Voir le circuit
@@ -163,28 +178,17 @@ export default function CalendrierPage() {
         </div>
 
         <div className="max-w-7xl mx-auto px-4 py-5">
-          <div className="animate-redNeonBorderPulse rounded-3xl border border-red-400/60 bg-white/90 p-3.5">
-            <div>
-              <div className="inline-flex items-center rounded-full border border-red-300 bg-red-50 px-3 py-1.5 text-xs font-extrabold tracking-[0.2em] text-red-600">
-                MISE A JOUR IMPORTANTE
-              </div>
-              <div className="mt-2.5 grid gap-2 md:grid-cols-2">
-                {cancelledRaces2026.map((race) => (
-                  <div
-                    key={race.grandPrix}
-                    className="rounded-2xl border border-red-100 bg-red-50/70 px-3 py-2.5"
-                  >
-                    <div className="text-sm font-bold leading-tight text-gray-900">{race.grandPrix}</div>
-                    <div className="mt-1 text-xs text-gray-500">Date initiale: {race.plannedDate}</div>
-                    <div className="mt-1 text-xs text-red-600">
-                      {race.note
-                        .replace("Annule", "Annulé")
-                        .replace("mise a jour", "mise à jour")}
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
+          <div className="rounded-3xl border border-gray-200 bg-white/90 p-3.5">
+            <h2 className="inline-flex items-center rounded-full border border-red-300 bg-red-50 px-3 py-1.5 text-xs font-extrabold tracking-[0.2em] text-red-600">
+              À SAVOIR SUR LE CALENDRIER 2027
+            </h2>
+            <ul className="mt-2.5 grid gap-2 md:grid-cols-3">
+              {calendar2027Notes.map((note) => (
+                <li key={note} className="rounded-2xl border border-gray-100 bg-gray-50/80 px-3 py-2.5 text-sm text-gray-700">
+                  {note}
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
 
@@ -232,13 +236,15 @@ export default function CalendrierPage() {
                           </div>
 
                           <div className="mt-3">
-                            <Link
-                              href={`/circuits/${race.circuitSlug}`}
-                              className="inline-flex items-center rounded-full bg-[#0F172A] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#C41230]"
-                            >
-                              Ouvrir la fiche circuit
-                            </Link>
-                            {latestArticleForCircuit(race.circuitSlug) && (
+                            {race.circuitSlug && (
+                              <Link
+                                href={`/circuits/${race.circuitSlug}`}
+                                className="inline-flex items-center rounded-full bg-[#0F172A] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#C41230]"
+                              >
+                                Ouvrir la fiche circuit
+                              </Link>
+                            )}
+                            {race.circuitSlug && latestArticleForCircuit(race.circuitSlug) && (
                               <Link
                                 href={`/articles/${latestArticleForCircuit(race.circuitSlug)!.slug}`}
                                 className="ml-2 inline-flex items-center rounded-full bg-[#C41230] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#9B0E22]"
@@ -251,6 +257,11 @@ export default function CalendrierPage() {
 
                         <div className="bg-white/25 p-4">
                           <div className="text-[11px] font-bold uppercase tracking-[0.22em] text-gray-400">Sessions</div>
+                          {race.sessions.length === 0 && (
+                            <p className="mt-3 rounded-2xl border border-gray-200 bg-white/85 px-3 py-2.5 text-sm text-gray-600">
+                              Horaires à venir. {race.format === "sprint" ? "Week-end sprint : une course sprint le samedi, en plus du Grand Prix." : "Week-end classique : trois séances d'essais libres, qualifications le samedi, course le dimanche."}
+                            </p>
+                          )}
                           <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
                             {race.sessions.map((session) => (
                               <div key={`${race.round}-${session.label}`} className="rounded-2xl border border-gray-200 bg-white/85 px-3 py-2.5 shadow-sm">
@@ -273,9 +284,9 @@ export default function CalendrierPage() {
 
           <aside className="space-y-6">
             <div className="rounded-[1.75rem] border border-gray-100 bg-white/80 p-5 shadow-xl backdrop-blur-sm">
-              <div className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#C41230]">Sprint 2026</div>
+              <h2 className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#C41230]">Les 10 sprints 2027</h2>
               <div className="mt-3 space-y-2">
-                {calendar2026
+                {calendar2027
                   .filter((race) => race.format === "sprint")
                   .map((race) => (
                     <div key={race.round} className="rounded-2xl border border-red-100 bg-red-50/60 px-3 py-2.5">
@@ -283,6 +294,21 @@ export default function CalendrierPage() {
                       <div className="mt-1 text-xs text-gray-500">{race.raceDateLabel}</div>
                     </div>
                   ))}
+              </div>
+            </div>
+
+            <div className="rounded-[1.75rem] border border-gray-100 bg-white/80 p-5 shadow-xl backdrop-blur-sm">
+              <h2 className="text-[11px] font-bold uppercase tracking-[0.22em] text-[#C41230]">Saison 2026 terminée</h2>
+              <p className="mt-3 text-sm leading-relaxed text-gray-600">
+                Kimi Antonelli est champion du monde 2026 avec 442 points et 10 victoires. Mercedes remporte le titre des constructeurs.
+              </p>
+              <div className="mt-3 space-y-2 text-sm font-bold">
+                <Link href="/classement" className="block rounded-2xl bg-[#0F172A] px-3 py-2.5 text-white transition hover:bg-[#C41230]">
+                  Classement final 2026 →
+                </Link>
+                <Link href="/articles/saison-2026-en-chiffres-antonelli-mercedes" className="block rounded-2xl border border-gray-200 px-3 py-2.5 text-gray-900 transition hover:border-[#C41230]">
+                  La saison 2026 en 10 chiffres →
+                </Link>
               </div>
             </div>
 

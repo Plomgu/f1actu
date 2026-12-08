@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 import SiteHeader from "../components/SiteHeader";
 import AdBanner from "../components/AdBanner";
 import { teams } from "../ecuries/team-data";
-import { calendar2026, getNextRace, isSeasonOver } from "../calendrier/calendar-data";
+import { calendar2026, circuitHref, daysUntil, getNextRace, hasSchedule, isSeasonOver } from "../calendrier/calendar-data";
 
 const channels = [
   {
@@ -145,7 +145,7 @@ export default function ProgrammeTVPage() {
                   </div>
                   <div className="rounded-2xl bg-white/10 px-3 py-2">
                     <div className="text-[10px] uppercase tracking-[0.18em] text-white/50">Compte à rebours</div>
-                    <div className="mt-1 text-base sm:text-lg font-extrabold tabular-nums whitespace-nowrap" suppressHydrationWarning>{formatCountdown(currentTimestamp, nextRace.raceDateIso)}</div>
+                    <div className="mt-1 text-base sm:text-lg font-extrabold tabular-nums whitespace-nowrap" suppressHydrationWarning>{hasSchedule(nextRace) ? formatCountdown(currentTimestamp, nextRace.raceDateIso) : daysUntil(currentTimestamp, nextRace)}</div>
                   </div>
                 </div>
               </div>
@@ -218,7 +218,7 @@ export default function ProgrammeTVPage() {
 
                 <div className="mt-4 flex justify-end">
                   <Link
-                    href={`/circuits/${nextRace.circuitSlug}`}
+                    href={circuitHref(nextRace)}
                     className="inline-flex items-center rounded-full bg-[#0F172A] px-5 py-2.5 text-xs font-bold text-white transition hover:bg-[#C41230]"
                   >
                     Voir la fiche circuit
@@ -318,11 +318,11 @@ export default function ProgrammeTVPage() {
                 <div className="rounded-2xl border border-slate-100 bg-slate-50 px-3 py-2.5">
                   <div className="text-[10px] uppercase tracking-[0.18em] text-slate-500">Compte à rebours</div>
                   <div className="mt-1 text-lg font-extrabold tabular-nums whitespace-nowrap text-[#C41230]" suppressHydrationWarning>
-                    {formatCountdown(currentTimestamp, nextRace.raceDateIso)}
+                    {hasSchedule(nextRace) ? formatCountdown(currentTimestamp, nextRace.raceDateIso) : daysUntil(currentTimestamp, nextRace)}
                   </div>
                 </div>
                 <Link
-                  href={`/circuits/${nextRace.circuitSlug}`}
+                  href={circuitHref(nextRace)}
                   className="mt-1 block text-center rounded-2xl bg-[#0F172A] px-4 py-2.5 text-xs font-bold text-white transition hover:bg-[#C41230]"
                 >
                   Voir le circuit
