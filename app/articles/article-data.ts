@@ -59,9 +59,8 @@ export const articles: Article[] = [
       "McLaren a déposé mardi soir une demande de révision de la pénalité de 5 secondes infligée à Lando Norris à Abou Dhabi. L'enjeu : la 3e place du championnat des constructeurs, perdue pour un point face à Red Bull, et environ 10 millions de dollars de primes. Mais la procédure aboutit rarement.",
     cover: {
       src: "/articles/mclaren-revision-penalite-norris-3e-place-red-bull.jpg",
-      alt: "Le circuit de Yas Marina de nuit, éclairé par les projecteurs, avec plusieurs monoplaces dans un virage",
-      credit:
-        "Le circuit de Yas Marina de nuit, lors du Grand Prix 2010 · Photo : JiteshJagadish / Wikimedia Commons, licence CC BY 2.0, recadrée",
+      alt: "La McLaren de Lando Norris et la Mercedes de George Russell côte à côte à Abou Dhabi",
+      credit: "Lando Norris et George Russell lors du Grand Prix d'Abou Dhabi 2026 · Photo : DR",
       social: "/articles/mclaren-revision-penalite-norris-3e-place-red-bull-social.jpg",
     },
     author: "La rédaction F1 Actu",
@@ -164,9 +163,8 @@ export const articles: Article[] = [
       "Huitième de sa première saison avec seulement 29 points, Audi change de braquet. Mattia Binotto annonce un groupe propulseur entièrement nouveau pour 2028, quitte à sacrifier une partie de 2027. Le cap reste le même : jouer le titre en 2030. Décryptage d'un plan à long terme.",
     cover: {
       src: "/articles/audi-sacrifie-2027-nouveau-moteur-2028-objectif-2030.jpg",
-      alt: "Le museum mobile d'Audi à Ingolstadt, bâtiment circulaire vitré éclairé de nuit",
-      credit:
-        "Le museum mobile d'Audi, au siège de la marque à Ingolstadt · Photo : Sebastian Terfloth / Wikimedia Commons, licence CC BY-SA 3.0, recadrée",
+      alt: "La monoplace Audi exposée sous un éclairage rouge, logo Audi en arrière-plan",
+      credit: "La monoplace Audi de Formule 1 exposée · Photo : DR",
       social: "/articles/audi-sacrifie-2027-nouveau-moteur-2028-objectif-2030-social.jpg",
     },
     author: "La rédaction F1 Actu",
@@ -259,9 +257,8 @@ export const articles: Article[] = [
       "Mike Krack quitte Aston Martin après cinq ans, une décision qu'il a prise lui-même. Après une saison 2026 à seulement 7 points, l'équipe de Silverstone s'apprête à réorganiser sa direction, et l'arrivée de Jonathan Wheatley est annoncée par plusieurs médias. Qui dirige vraiment Aston Martin, et que changerait ce renfort ?",
     cover: {
       src: "/articles/aston-martin-mike-krack-depart-wheatley.jpg",
-      alt: "Le bâtiment du Wing à Silverstone, avec sa toiture en vagues, au crépuscule",
-      credit:
-        "Le « Wing » de Silverstone, qui abrite les stands et le paddock, en face de l'usine Aston Martin · Photo : Supermac1961 / Flickr, via Wikimedia Commons, licence CC BY 2.0, recadrée",
+      alt: "Le siège de l'équipe Aston Martin à Silverstone, bâtiment gris aux grandes baies vitrées sous un ciel dégagé",
+      credit: "Le siège de l'équipe Aston Martin F1 à Silverstone · Photo : DR",
       social: "/articles/aston-martin-mike-krack-depart-wheatley-social.jpg",
     },
     author: "La rédaction F1 Actu",
