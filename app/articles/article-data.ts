@@ -52,6 +52,296 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "mclaren-revision-penalite-norris-3e-place-red-bull",
+    category: "Championnat",
+    title: "Pénalité de Norris : McLaren demande une révision pour reprendre la 3e place à Red Bull",
+    lead:
+      "McLaren a déposé mardi soir une demande de révision de la pénalité de 5 secondes infligée à Lando Norris à Abou Dhabi. L'enjeu : la 3e place du championnat des constructeurs, perdue pour un point face à Red Bull, et environ 10 millions de dollars de primes. Mais la procédure aboutit rarement.",
+    cover: {
+      src: "/articles/mclaren-revision-penalite-norris-3e-place-red-bull.jpg",
+      alt: "Le circuit de Yas Marina de nuit, éclairé par les projecteurs, avec plusieurs monoplaces dans un virage",
+      credit:
+        "Le circuit de Yas Marina de nuit, lors du Grand Prix 2010 · Photo : JiteshJagadish / Wikimedia Commons, licence CC BY 2.0, recadrée",
+      social: "/articles/mclaren-revision-penalite-norris-3e-place-red-bull-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-09",
+    tags: ["McLaren", "Lando Norris", "Red Bull", "FIA", "Commissaires", "GP d'Abou Dhabi", "Championnat constructeurs"],
+    related: {
+      drivers: ["lando-norris", "george-russell"],
+      teams: ["mclaren", "redbull", "mercedes"],
+      circuits: ["yas-marina"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "La saison 2026 est terminée, mais pas encore tout à fait jouée. Mardi soir, McLaren a annoncé avoir déposé une demande de révision auprès des commissaires du Grand Prix d'Abou Dhabi. Elle vise la pénalité de 5 secondes infligée à Lando Norris dimanche, qui a fait basculer la 3e place du championnat des constructeurs dans le camp de Red Bull.",
+      },
+      {
+        type: "keyFigures",
+        title: "Ce qui est en jeu",
+        items: [
+          { value: "1 pt", label: "d'écart entre Red Bull (485) et McLaren (484)" },
+          { value: "2 pts", label: "perdus par Norris, rétrogradé de la 4e à la 5e place" },
+          { value: "≈ 10 M$", label: "d'écart de primes entre la 3e et la 4e place" },
+          { value: "0", label: "date d'audience annoncée à ce stade" },
+        ],
+      },
+      { type: "h2", text: "Ce que les commissaires reprochent à Norris" },
+      {
+        type: "p",
+        text:
+          "L'incident s'est produit dans l'avant-dernier tour. À l'approche du virage 6, George Russell revenait sur Norris, alors 4e. Le pilote McLaren est sorti de la piste et a repris sa route avec 1,1 seconde d'avance sur la Mercedes. Il a ensuite laissé Russell revenir à 0,3 seconde dans les sept virages suivants, sans lui rendre la position. Russell l'a finalement dépassé au tour suivant.",
+      },
+      {
+        type: "p",
+        text:
+          "Pour les commissaires, la règle est claire : un pilote qui quitte la piste en défendant sa position doit en général la rendre. Norris a été sanctionné pour avoir « quitté la piste et obtenu un avantage durable » (article B1.8.6 du règlement). La sanction a été réduite à 5 secondes, car il avait rendu une partie du temps gagné, mais pas la position. Classé 5e au lieu de 4e, Norris a perdu 2 points, et McLaren est passée de 486 à 484 points, un de moins que Red Bull.",
+      },
+      {
+        type: "quote",
+        text:
+          "L'équipe n'est pas d'accord avec la décision prise par les commissaires ce soir et étudiera, dans les délais prévus par le règlement, la possibilité de demander une révision.",
+        author: "Andrea Stella, directeur de McLaren, dimanche soir",
+      },
+      { type: "h2", text: "Une révision, pas un appel" },
+      {
+        type: "p",
+        text:
+          "McLaren s'appuie sur l'article 14 du Code sportif international de la FIA, le « droit de révision ». Ce n'est pas un appel devant un tribunal : la demande est examinée par les commissaires qui ont pris la décision. Et elle se déroule en deux temps.",
+      },
+      {
+        type: "list",
+        items: [
+          "D'abord, la recevabilité : McLaren doit présenter un élément nouveau, significatif et pertinent, qui n'était pas disponible au moment de la décision. Une simple contestation de l'interprétation des commissaires ne suffit pas.",
+          "Ensuite, seulement si cette première étape est franchie, une seconde audience réexamine la pénalité elle-même. Ces audiences se tiennent souvent par visioconférence.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Selon The Race, les équipes disposent de 96 heures après l'épreuve pour déposer leur demande. McLaren l'a fait mardi, dans les temps. Aucune date d'audience n'a été annoncée, et l'équipe n'a pas dévoilé l'élément nouveau qu'elle compte présenter.",
+      },
+      { type: "h2", text: "Deux précédents, deux échecs pour McLaren" },
+      {
+        type: "p",
+        text:
+          "McLaren connaît bien cette procédure, et ses précédentes tentatives se sont soldées par des échecs. En 2023, sa demande de révision d'une pénalité de Norris au Grand Prix du Canada avait été rejetée : les commissaires avaient jugé les quatre éléments présentés significatifs, mais ni nouveaux ni pertinents. En 2024, rebelote après le Grand Prix des États-Unis, où Norris avait été pénalisé pour avoir dépassé Max Verstappen hors de la piste : la demande avait été rejetée faute d'« élément nouveau pertinent ».",
+      },
+      {
+        type: "p",
+        text:
+          "Côté Red Bull, qui n'était pas partie à l'affaire, Laurent Mekies a reconnu une situation inhabituelle. « Dans n'importe quelle autre course, nous aurions été très confiants sur le fait qu'il écope d'une pénalité », a expliqué le directeur de l'équipe, qui a assisté à la décision sans pouvoir y prendre part.",
+      },
+      { type: "h2", text: "Pourquoi un point vaut 10 millions" },
+      {
+        type: "p",
+        text:
+          "En Formule 1, une grande partie des revenus distribués aux équipes dépend de leur classement final chez les constructeurs. Chaque place gagnée rapporte une part plus importante de la cagnotte. Entre la 3e et la 4e place, l'écart est estimé à une dizaine de millions de dollars, selon Crash.net et The Race. Pour McLaren, double championne des constructeurs en 2024 et 2025, l'enjeu est donc autant financier que sportif, dans une saison 2026 déjà décevante.",
+      },
+      {
+        type: "p",
+        text:
+          "La décision des commissaires sera suivie de près à Milton Keynes comme à Woking. En attendant, le classement final reste celui publié dimanche soir : Red Bull 3e avec 485 points, McLaren 4e avec 484.",
+      },
+    ],
+    sources: [
+      { name: "Formula1.com — McLaren lodge petition against Norris' Abu Dhabi penalty", url: "https://www.formula1.com/en/latest/article/mclaren-lodge-petition-against-norris-abu-dhabi-penalty.3aV6ewbzlCR1oqwJTaPZOK" },
+      { name: "Formula1.com — Norris handed post-race penalty at Abu Dhabi GP as McLaren lose P3", url: "https://www.formula1.com/en/latest/article/norris-handed-post-race-penalty-at-abu-dhabi-gp-as-mclaren-lose-p3-in-constructors-championship.44zdcszmuvGWjc0At8N9SP" },
+      { name: "Formula1.com — « The team disagrees with the decision » : Stella", url: "https://www.formula1.com/en/latest/article/the-team-disagrees-with-the-decision-stella-reflects-on-mclaren-losing-p3-in-standings-after-norris-penalty.5W4cW45o9Gw652o9WYmRyE" },
+      { name: "Crash.net — McLaren lodges right of review request", url: "https://www.crash.net/f1/news/1112287/1/mclaren-lodges-right-review-request-over-costly-lando-norris-abu-dhabi-gp-penalty" },
+      { name: "The Race — McLaren weighing up challenging costly Norris penalty", url: "https://www.the-race.com/formula-1/mclaren-weighs-up-challenging-lando-norris-f1-abu-dhabi-penalty/" },
+      { name: "Formula1.com — Révision rejetée pour la pénalité du Canada (2023)", url: "https://www.formula1.com/en/latest/article/mclarens-right-of-review-over-norriss-canadian-gp-penalty-rejected-by-the.1sUxh4k9Xa0o55mCwo43J3" },
+      { name: "Formula1.com — Révision rejetée pour la pénalité d'Austin (2024)", url: "https://www.formula1.com/en/latest/article/breaking-mclarens-right-of-review-over-norriss-austin-penalty-rejected.3O3z2puoHI5YvK74UbyiM9" },
+    ],
+  },
+  {
+    slug: "audi-sacrifie-2027-nouveau-moteur-2028-objectif-titre-2030",
+    category: "Analyse",
+    title: "Audi sacrifie une partie de 2027 pour un nouveau moteur en 2028, objectif titre en 2030",
+    lead:
+      "Huitième de sa première saison avec seulement 29 points, Audi change de braquet. Mattia Binotto annonce un groupe propulseur entièrement nouveau pour 2028, quitte à sacrifier une partie de 2027. Le cap reste le même : jouer le titre en 2030. Décryptage d'un plan à long terme.",
+    cover: {
+      src: "/articles/audi-sacrifie-2027-nouveau-moteur-2028-objectif-2030.jpg",
+      alt: "Le museum mobile d'Audi à Ingolstadt, bâtiment circulaire vitré éclairé de nuit",
+      credit:
+        "Le museum mobile d'Audi, au siège de la marque à Ingolstadt · Photo : Sebastian Terfloth / Wikimedia Commons, licence CC BY-SA 3.0, recadrée",
+      social: "/articles/audi-sacrifie-2027-nouveau-moteur-2028-objectif-2030-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-09",
+    tags: ["Audi", "Mattia Binotto", "Moteur", "Saison 2027", "Règlement 2026", "Stratégie"],
+    related: {
+      drivers: ["nico-hulkenberg", "gabriel-bortoleto"],
+      teams: ["audi"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Pour sa première saison comme écurie d'usine, après avoir repris Sauber, Audi n'a pas fait de miracle : 8e du championnat des constructeurs avec 29 points, devancée par Haas pour la 7e place. Ses pilotes ont souvent fini au pied des points, à la 11e place. À Abou Dhabi, Mattia Binotto a tiré les leçons de cette année et dévoilé un plan qui assume de reculer pour mieux sauter.",
+      },
+      {
+        type: "keyFigures",
+        title: "Le calendrier d'Audi",
+        items: [
+          { value: "2026", label: "premier moteur maison : 8e, 29 points" },
+          { value: "2027", label: "simple évolution de l'ensemble actuel" },
+          { value: "2028", label: "moteur, hybride et boîte entièrement nouveaux" },
+          { value: "2030", label: "objectif : se battre pour le titre" },
+        ],
+      },
+      { type: "h2", text: "Un moteur à plus de 4 % de la référence" },
+      {
+        type: "p",
+        text:
+          "Le point faible d'Audi en 2026, c'est son moteur. Selon les dernières évaluations du dispositif ADUO, publiées en novembre, son moteur thermique accusait plus de 4 % de déficit de puissance sur la référence, Red Bull. Ce mécanisme de la FIA accorde des possibilités de développement supplémentaires aux motoristes en retard. Mais même avec ce coup de pouce, Binotto estime que rattraper l'écart « n'est pas un simple développement ».",
+      },
+      {
+        type: "quote",
+        text:
+          "Quand on compare les performances de ce moteur, notre tout premier, c'est là que l'écart avec les meilleures équipes est le plus grand.",
+        author: "Mattia Binotto",
+      },
+      { type: "h2", text: "Tout repartir de zéro pour 2028" },
+      {
+        type: "p",
+        text:
+          "Plutôt que d'empiler les évolutions, Audi a donc choisi de tout reprendre. La refonte complète du moteur a commencé il y a environ un mois. Elle concerne aussi le système hybride et la boîte de vitesses : c'est tout le groupe propulseur qui sera nouveau en 2028. En 2027, l'équipe se contentera de faire évoluer l'ensemble actuel.",
+      },
+      {
+        type: "quote",
+        text:
+          "Sur notre chemin vers 2030, nous avons décidé que nous allions peut-être sacrifier une partie de 2027 au profit de 2028.",
+        author: "Mattia Binotto, à Abou Dhabi",
+      },
+      {
+        type: "p",
+        text:
+          "Le patron d'Audi refuse toutefois de parler d'une saison blanche : l'équipe « ne va pas du tout abandonner 2027 » et espère au moins démarrer l'année dans une bonne position. Mais il prévient qu'il faudra « gérer les attentes ». Gagner des courses l'an prochain ? « Pas du tout. Parce qu'au final, c'est mathématique », tranche-t-il.",
+      },
+      { type: "h2", text: "2030, l'horizon du titre" },
+      {
+        type: "p",
+        text:
+          "Ce choix n'a de sens qu'à long terme. Un nouveau moteur demande des années de travail, pas quelques mois, et Audi a fixé son objectif dès le lancement du projet : jouer le championnat à l'horizon 2030. Binotto le répète, il ne faut pas perdre de vue cette ambition. Une stratégie classique pour un constructeur qui débute : accepter des saisons de transition pour bâtir des fondations solides. Mercedes avait suivi un chemin comparable avant sa domination à partir de 2014.",
+      },
+      {
+        type: "quote",
+        text: "En 2030, nous visons la lutte pour le titre, et nous ne devons pas perdre cette ambition.",
+        author: "Mattia Binotto",
+      },
+      {
+        type: "p",
+        text:
+          "Le chantier est aussi physique. À Hinwil, en Suisse, l'usine de l'équipe est en pleine transformation. « Si vous visitez Hinwil, à côté de l'atelier de stratification, c'est un vrai chantier, avec des ouvriers qui construisent des murs à côté de la voiture de course », raconte Binotto.",
+      },
+      { type: "h2", text: "Une équipe cliente d'ici 2030" },
+      {
+        type: "p",
+        text:
+          "Dernier volet du plan : trouver un client. Selon Motorsport.com, Audi devra fournir ses moteurs à une deuxième équipe d'ici 2030, date à laquelle la F1 doit encadrer le nombre d'écuries qu'un motoriste peut équiper. Binotto ne s'en cache pas, tout en temporisant : « J'aimerais fournir une autre équipe un jour. Mais pour l'instant, c'est trop tôt. » Pour un constructeur qui découvre la discipline, motoriser une équipe cliente, c'est aussi doubler les données récoltées en piste, à condition d'avoir les ressources pour gérer deux structures.",
+      },
+    ],
+    sources: [
+      { name: "Autosport — Audi to build new engine for F1 2028 amid plan to become title contender in 2030", url: "https://www.autosport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881312/" },
+      { name: "F1 Chronicle via Yahoo Sports — Binotto says Audi « may sacrifice » part of 2027", url: "https://sports.yahoo.com/f1/articles/mattia-binotto-says-audi-may-070014317.html" },
+      { name: "Nextgen-Auto — Audi willing to « sacrifice » 2027 for engine overhaul", url: "https://motorsport.nextgen-auto.com/en/formula-1/audi-willing-to-sacrifice-2027-for-engine-overhaul,214195.html" },
+      { name: "GrandPrix.com — Audi targets full powertrain redesign for 2028", url: "https://www.grandprix.com/news/audi-targets-full-powertrain-redesign-for-2028.html" },
+    ],
+  },
+  {
+    slug: "aston-martin-mike-krack-depart-wheatley-remaniement",
+    category: "Coulisses",
+    title: "Aston Martin : Mike Krack s'en va, le grand remaniement se prépare",
+    lead:
+      "Mike Krack quitte Aston Martin après cinq ans, une décision qu'il a prise lui-même. Après une saison 2026 à seulement 7 points, l'équipe de Silverstone s'apprête à réorganiser sa direction, et l'arrivée de Jonathan Wheatley est annoncée par plusieurs médias. Qui dirige vraiment Aston Martin, et que changerait ce renfort ?",
+    cover: {
+      src: "/articles/aston-martin-mike-krack-depart-wheatley.jpg",
+      alt: "Le bâtiment du Wing à Silverstone, avec sa toiture en vagues, au crépuscule",
+      credit:
+        "Le « Wing » de Silverstone, qui abrite les stands et le paddock, en face de l'usine Aston Martin · Photo : Supermac1961 / Flickr, via Wikimedia Commons, licence CC BY 2.0, recadrée",
+      social: "/articles/aston-martin-mike-krack-depart-wheatley-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-09",
+    tags: ["Aston Martin", "Mike Krack", "Jonathan Wheatley", "Adrian Newey", "Transferts", "Coulisses"],
+    related: {
+      drivers: ["fernando-alonso", "lance-stroll"],
+      teams: ["aston-martin", "audi"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Aston Martin l'a annoncé lundi, au lendemain de la finale d'Abou Dhabi : Mike Krack quitte l'équipe à la fin de la saison 2026. « Après cinq ans au sein de l'équipe, Mike Krack a pris la décision de relever de nouveaux défis », indique l'écurie, qui le remercie pour son « dévouement » et son « professionnalisme ». Le personnel avait été prévenu pendant le week-end.",
+      },
+      {
+        type: "quote",
+        text:
+          "Nous avons vécu cinq très, très belles années, avec des podiums et beaucoup de bons résultats. Je vais changer de camp : je serai un fan moi aussi, et je serai le premier à applaudir.",
+        author: "Mike Krack, dans sa vidéo d'adieu",
+      },
+      { type: "h2", text: "Cinq ans, trois rôles" },
+      {
+        type: "p",
+        text:
+          "L'ingénieur luxembourgeois, passé par BMW et Porsche, était arrivé début 2022 comme directeur d'équipe, à la place d'Otmar Szafnauer. Son heure de gloire : la saison 2023, avec huit podiums de Fernando Alonso et une 5e place chez les constructeurs (280 points). Le soufflé est ensuite retombé (94 points en 2024). En janvier 2025, Andy Cowell a pris la direction de l'équipe et Krack est devenu responsable des opérations en piste.",
+      },
+      {
+        type: "keyFigures",
+        title: "Mike Krack chez Aston Martin",
+        items: [
+          { value: "2022", label: "arrivée comme directeur d'équipe" },
+          { value: "8", label: "podiums d'Alonso en 2023" },
+          { value: "2025", label: "passe responsable des opérations en piste" },
+          { value: "7", label: "points en 2026, sa dernière saison" },
+        ],
+      },
+      { type: "h2", text: "Qui dirige vraiment Aston Martin ?" },
+      {
+        type: "p",
+        text:
+          "Depuis la fin 2025, c'est Adrian Newey qui porte le titre de directeur d'équipe, en plus de ses responsabilités techniques. Mais le génie de l'aérodynamique a choisi de travailler surtout depuis l'usine de Silverstone, laissant à Krack la direction des opérations sur les circuits. Krack restait donc le visage de l'équipe le week-end, l'homme qui gérait la course pendant que Newey dessinait les voitures.",
+      },
+      {
+        type: "p",
+        text:
+          "Son départ laisse ce poste vacant, au pire moment. La première saison avec Honda a viré au cauchemar : 7 points seulement, 10e place sur 11 chez les constructeurs. Selon Formula1.com et The Race, Krack avait pris sa décision dès l'été, et l'équipe aurait aimé le garder dans un rôle d'ingénieur. Plusieurs médias évoquent des raisons personnelles, notamment l'envie de passer plus de temps en famille en Allemagne, sans confirmation officielle.",
+      },
+      { type: "h2", text: "RUMEUR : Jonathan Wheatley attendu" },
+      {
+        type: "p",
+        text:
+          "Pour le remplacer, un nom revient avec insistance : Jonathan Wheatley. Selon The Race, l'ancien patron d'Audi devrait être confirmé comme nouveau directeur d'équipe, avec une prise de fonction en janvier 2027. Auto Motor und Sport, cité par F1-Fansite, juge en revanche ses responsabilités exactes encore floues. Aston Martin n'a rien annoncé à ce stade : il s'agit d'une rumeur, pas d'une officialisation.",
+      },
+      {
+        type: "p",
+        text:
+          "Le profil a de quoi séduire. Wheatley a passé près de vingt ans chez Red Bull, dont il est devenu le directeur sportif, avant de prendre la tête d'Audi. Il en est parti brusquement en mars dernier, moins d'un an après sa prise de fonction, selon The Race.",
+      },
+      { type: "h2", text: "Ce que changerait son arrivée" },
+      {
+        type: "p",
+        text:
+          "Si elle se confirme, l'arrivée de Wheatley clarifierait le partage des rôles. Newey pourrait se concentrer pleinement sur la conception de la voiture 2027, sa spécialité, tandis qu'un homme de terrain rompu aux week-ends de course et aux règlements sportifs piloterait l'équipe sur les circuits. Une organisation proche de celle qui a fait le succès de Red Bull, où les deux hommes ont travaillé ensemble pendant des années.",
+      },
+      {
+        type: "p",
+        text:
+          "Reste à savoir qui aura le dernier mot, et quelle place exacte occupera chacun dans l'organigramme voulu par Lawrence Stroll. Une chose est sûre : après une saison 2026 manquée, Aston Martin ne peut pas se permettre de commencer 2027 sans un chef de bord clairement identifié.",
+      },
+    ],
+    sources: [
+      { name: "Formula1.com — Mike Krack confirms departure from Aston Martin ahead of 2027", url: "https://www.formula1.com/en/latest/article/krack-confirms-departure-from-aston-martin-ahead-of-2027.5rqSfD73TUARjk6nlUFepT" },
+      { name: "The Race — Krack leaves Aston Martin, Wheatley expected to join", url: "https://www.the-race.com/formula-1/krack-leaves-aston-martin-wheatley-expected-to-join/" },
+      { name: "F1 Chronicle via Yahoo Sports — Mike Krack walks away from Aston Martin", url: "https://sports.yahoo.com/f1/articles/mike-krack-walks-away-aston-053929303.html" },
+      { name: "Backfire Racing via Yahoo Sports — Mike Krack leaves Aston Martin after 5 years", url: "https://sports.yahoo.com/f1/articles/mike-krack-leaves-aston-martin-160000903.html" },
+      { name: "F1-Fansite — Krack quits Aston Martin after five years & Wheatley lined up", url: "https://www.f1-fansite.com/f1-news/krack-quits-aston-martin-after-five-years-wheatley-lined-up/" },
+    ],
+  },
+  {
     slug: "lancement-saison-2027-milan-18-fevrier-f1-the-show",
     category: "Saison 2027",
     title: "La F1 lancera sa saison 2027 le 18 février à Milan",
