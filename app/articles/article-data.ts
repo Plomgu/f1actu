@@ -59,13 +59,13 @@ export const articles: Article[] = [
       "Six semaines après son titre décroché au Mexique, Kimi Antonelli reçoit ce samedi le trophée de champion du monde lors du gala de la FIA, à Shanghai. Pourquoi a-t-il fallu attendre si longtemps, et que retenir de sa saison record ? Le point avant la cérémonie, prévue à 13h, heure de Paris.",
     cover: {
       src: "/articles/antonelli-trophee-gala-fia-shanghai.jpg",
-      alt: "Des voitures de course championnes alignées de nuit devant la façade illuminée de la Hofburg, à Vienne",
-      credit:
-        "Les voitures championnes exposées devant la Hofburg lors du gala de la FIA à Vienne, en 2016 · Photo : EKSRX / Wikimedia Commons, licence CC BY 2.0, recadrée",
+      alt: "Le West Bund International Convention Center de Shanghai à la tombée de la nuit, grand bâtiment de verre aux arêtes illuminées",
+      credit: "Le West Bund International Convention Center, à Shanghai, où se tient le gala de la FIA · Photo : DR",
       social: "/articles/antonelli-trophee-gala-fia-shanghai-social.jpg",
     },
     author: "La rédaction F1 Actu",
     publishedAt: "2026-12-12",
+    updatedAt: "2026-12-12",
     tags: ["Kimi Antonelli", "Mercedes", "FIA", "Gala de la FIA", "Champion du monde", "Saison 2026"],
     related: {
       drivers: ["kimi-antonelli", "max-verstappen", "george-russell"],
