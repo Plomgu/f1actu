@@ -52,6 +52,270 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "antonelli-trophee-champion-du-monde-gala-fia-shanghai",
+    category: "Championnat",
+    title: "Antonelli soulève enfin son trophée : sacre officiel ce soir à Shanghai",
+    lead:
+      "Six semaines après son titre décroché au Mexique, Kimi Antonelli reçoit ce samedi le trophée de champion du monde lors du gala de la FIA, à Shanghai. Pourquoi a-t-il fallu attendre si longtemps, et que retenir de sa saison record ? Le point avant la cérémonie, prévue à 13h, heure de Paris.",
+    cover: {
+      src: "/articles/antonelli-trophee-gala-fia-shanghai.jpg",
+      alt: "Des voitures de course championnes alignées de nuit devant la façade illuminée de la Hofburg, à Vienne",
+      credit:
+        "Les voitures championnes exposées devant la Hofburg lors du gala de la FIA à Vienne, en 2016 · Photo : EKSRX / Wikimedia Commons, licence CC BY 2.0, recadrée",
+      social: "/articles/antonelli-trophee-gala-fia-shanghai-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-12",
+    tags: ["Kimi Antonelli", "Mercedes", "FIA", "Gala de la FIA", "Champion du monde", "Saison 2026"],
+    related: {
+      drivers: ["kimi-antonelli", "max-verstappen", "george-russell"],
+      teams: ["mercedes"],
+      circuits: ["mexico", "shanghai"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Il est champion du monde depuis le 1er novembre, mais il n'a pas encore tenu son trophée entre les mains. C'est pour ce samedi soir : Kimi Antonelli reçoit la récompense suprême de la Formule 1 lors de la remise des prix annuelle de la FIA, organisée cette année à Shanghai, au West Bund International Convention Center. La cérémonie doit commencer vers 20h, heure locale, soit 13h à Paris.",
+      },
+      {
+        type: "keyFigures",
+        title: "Le champion 2026 en chiffres",
+        items: [
+          { value: "442", label: "points au championnat, 101 de plus que Verstappen" },
+          { value: "10", label: "victoires en 23 Grands Prix" },
+          { value: "20 ans", label: "le plus jeune champion de l'histoire" },
+          { value: "6", label: "semaines entre le titre et la remise du trophée" },
+        ],
+      },
+      { type: "h2", text: "Pourquoi le trophée n'est remis qu'au gala" },
+      {
+        type: "p",
+        text:
+          "Le titre s'est joué au Grand Prix du Mexique, avec encore quatre courses à disputer. Ce jour-là, Antonelli a fini 3e, et la Formule 1 aurait aimé lui remettre le trophée dans la foulée, sur place. Selon GPFans, la demande a été faite et la FIA l'a refusée. Selon ESPN, Liberty Media, le propriétaire de la discipline, a poussé dans ce sens, avant qu'il soit convenu de s'en tenir à l'usage des saisons précédentes.",
+      },
+      {
+        type: "p",
+        text:
+          "La raison tient à la répartition des rôles. La FIA est l'autorité sportive du championnat, et le trophée de champion du monde relève d'elle, pas de la Formule 1. D'après ESPN, son règlement prévoit que ce trophée soit remis lors de son gala annuel. GPFans parle plutôt d'une tradition. Dans les deux cas, l'argument avancé est le même : tant que la saison n'est pas close, des réclamations restent possibles et le classement peut encore bouger.",
+      },
+      {
+        type: "p",
+        text:
+          "L'argument a ses limites, souligne ESPN : les trophées de chaque Grand Prix, eux, sont remis dès l'arrivée, alors que le résultat peut aussi être modifié ensuite. Mais il a pris un peu de sens cette semaine, avec la demande de révision déposée par McLaren pour la pénalité de Lando Norris à Abou Dhabi, qui pourrait faire bouger la 3e place des constructeurs. Le titre d'Antonelli, lui, n'a jamais été en danger.",
+      },
+      { type: "h2", text: "Une saison record" },
+      {
+        type: "p",
+        text:
+          "Sacré à 20 ans et 68 jours, Antonelli est devenu le plus jeune champion du monde de l'histoire de la Formule 1. Il efface Sebastian Vettel, titré à 23 ans et 134 jours en 2010, et améliore le record de plus de trois ans. Il est aussi le premier Italien champion du monde depuis Alberto Ascari, en 1953.",
+      },
+      {
+        type: "list",
+        items: [
+          "442 points, soit 101 de plus que Max Verstappen, vice-champion avec 341 points.",
+          "10 victoires en 23 Grands Prix, de la Chine au Qatar, en passant par Monaco et Monza.",
+          "7 pole positions et 9 meilleurs tours en course, les meilleurs totaux de la saison.",
+          "18 podiums, et un titre assuré avec quatre courses d'avance.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Ce titre est aussi celui de Mercedes, sacrée chez les constructeurs pour la neuvième fois de son histoire, avec 736 points. Antonelli n'en est pourtant qu'à sa deuxième saison en Formule 1. Interrogé par Speedweek avant de s'envoler pour Shanghai, il a reconnu que tout cela lui semblait « encore un peu irréel ».",
+      },
+      { type: "h2", text: "Une soirée pour tous les champions de la FIA" },
+      {
+        type: "p",
+        text:
+          "Antonelli ne sera pas seul sur scène. La remise des prix de la FIA récompense chaque année les champions de toutes ses disciplines : rallye (WRC), endurance (WEC), Formule E, rallye-raid ou karting. Pour ceux qui voudront revivre le moment, la FIA proposera des extraits et un résumé de la cérémonie, gratuitement, sur sa chaîne YouTube officielle.",
+      },
+      {
+        type: "p",
+        text:
+          "Après ce dernier rendez-vous de 2026, la page se tournera pour de bon. La saison 2027 sera lancée le 18 février à Milan, et Antonelli y portera pour la première fois le statut de champion du monde en titre.",
+      },
+    ],
+    sources: [
+      { name: "GPFans — How to watch the 2026 FIA Prize Giving Gala live", url: "https://www.gpfans.com/en/f1-news/1094150/2026-fia-prizegiving-gala-f1-trophy-kimi-antonelli-watch-live/?language=en&page=article&uid=1094150" },
+      { name: "Speedweek — F1 World Champion Kimi Antonelli: « It still feels a bit surreal »", url: "https://www.speedweek.com/en/a/formula-1/f1-world-champion-kimi-antonelli" },
+      { name: "ESPN — Why Kimi Antonelli has to wait for his F1 trophy", url: "https://www.espn.com/f1/story/_/id/50354613/kimi-antonelli-f1-champion-why-trophy-2026" },
+    ],
+  },
+  {
+    slug: "verstappen-russell-pas-un-vrai-rival-antonelli",
+    category: "Coulisses",
+    title: "Verstappen pique Russell : « il n'a pas été un vrai rival » pour Antonelli",
+    lead:
+      "Max Verstappen salue la saison « vraiment impressionnante » de Kimi Antonelli, mais en relativise la portée : selon lui, le seul vrai rival du champion était George Russell, et il ne l'a finalement pas vraiment été. Une nouvelle pique dans une rivalité qui a pris feu à Las Vegas.",
+    cover: {
+      src: "/articles/verstappen-russell-pas-un-vrai-rival-antonelli.jpg",
+      alt: "La Red Bull de Max Verstappen en pleine vitesse le long d'un panneau publicitaire vert",
+      credit:
+        "Max Verstappen en qualifications du Grand Prix de Chine, en mars 2026 · Photo : Liauzh / Wikimedia Commons, licence CC BY 4.0, recadrée",
+      social: "/articles/verstappen-russell-pas-un-vrai-rival-antonelli-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-12",
+    tags: ["Max Verstappen", "George Russell", "Kimi Antonelli", "Toto Wolff", "Red Bull", "Mercedes"],
+    related: {
+      drivers: ["max-verstappen", "george-russell", "kimi-antonelli"],
+      teams: ["redbull", "mercedes"],
+      circuits: ["las-vegas"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Le jour où Kimi Antonelli reçoit son trophée de champion du monde, Max Verstappen apporte un bémol. Dans une interview accordée au site néerlandais Formule1.nl et reprise par PlanetF1, le quadruple champion du monde ne retire rien au talent de l'Italien. Mais il estime que son titre a été gagné sans véritable adversité, et il vise directement George Russell.",
+      },
+      { type: "h2", text: "« Impressionnant », mais sans vrai rival" },
+      {
+        type: "p",
+        text:
+          "Verstappen commence par saluer la saison d'Antonelli, qu'il juge « vraiment impressionnante ». Puis il nuance. Selon lui, le seul vrai rival du pilote Mercedes était son propre coéquipier, et Russell ne s'est finalement pas montré à la hauteur de ce rôle. Il est donc difficile, à ses yeux, de juger aujourd'hui ce que vaut Antonelli dans une lutte pour le titre.",
+      },
+      {
+        type: "p",
+        text:
+          "Le Néerlandais insiste : une vraie bataille pour le championnat entre deux écuries n'a rien à voir. Elle crée une dynamique complètement différente, et personne ne peut savoir comment Antonelli s'en sortirait dans ce cas. Les chiffres vont dans son sens sur un point : Antonelli a gagné 10 Grands Prix, Russell 3, et le titre était joué dès le Mexique, avec quatre courses d'avance.",
+      },
+      { type: "h2", text: "Une réponse à Toto Wolff" },
+      {
+        type: "p",
+        text:
+          "Ces propos répondent aussi à Toto Wolff. Après le titre, le patron de Mercedes avait présenté Antonelli comme un champion d'un genre nouveau, porteur de valeurs comme l'humilité, l'intégrité, la loyauté et le respect. Il avait ajouté que le modèle du pilote prêt à gagner à tout prix, égoïste et impitoyable, était « mort ». Difficile de ne pas y voir une allusion à Verstappen.",
+      },
+      {
+        type: "p",
+        text:
+          "Le Néerlandais a choisi de ne pas surenchérir. Chacun a sa personnalité, a-t-il répondu en substance, et Wolff a le droit de penser ce qu'il veut. Il s'est tout de même permis une pointe d'ironie : selon PlanetF1, il a plaisanté sur le fait qu'Antonelli était sans doute le champion le moins cher de l'ère Wolff. D'après les chiffres de Forbes cités par le site, l'Italien toucherait un salaire de base d'environ 5 millions de dollars, plus 10 à 12 millions d'euros de primes liées au titre, bien moins que les quelque 26 millions de dollars attribués à Russell.",
+      },
+      { type: "h2", text: "Verstappen-Russell, une rivalité qui dure" },
+      {
+        type: "p",
+        text:
+          "La pique n'arrive pas par hasard. Verstappen et Russell ont un long passif. En 2025 déjà, au Grand Prix d'Espagne, le Néerlandais avait percuté la Mercedes et écopé de 10 secondes de pénalité. Et la saison 2026 a ravivé les tensions, jusqu'à l'explosion de Las Vegas.",
+      },
+      {
+        type: "p",
+        text:
+          "Tout est parti d'un contact roue contre roue lors des essais libres. Furieux, Russell a lancé qu'il n'accepterait pas qu'on le « piège » de la sorte et que quelqu'un devait tenir tête à Verstappen. Le Britannique avait aussi opposé l'attitude du Néerlandais aux valeurs de « grâce » et de « dignité » de Lewis Hamilton. En course, Russell a fini dans le mur. Verstappen, lui, a gagné, et il n'a pas manqué d'ironiser sur le karma.",
+      },
+      {
+        type: "p",
+        text:
+          "Avec cette nouvelle sortie, Verstappen rappelle qu'il compte bien être là en 2027 pour offrir à Antonelli ce « vrai » duel entre écuries qu'il décrit. Russell, lui, aura tout l'hiver pour préparer sa réponse.",
+      },
+    ],
+    sources: [
+      { name: "PlanetF1 — Max Verstappen takes fresh shot at George Russell after Antonelli defeat", url: "https://www.planetf1.com/news/max-verstappen-george-russell-kimi-antonelli-no-rival" },
+    ],
+  },
+  {
+    slug: "williams-bilan-2026-chute-5e-9e-annee-noire",
+    category: "Analyse",
+    title: "Williams, la chute libre : de 5e en 2025 à 9e en 2026",
+    lead:
+      "Cinquième en 2025 avec deux podiums, Williams termine la saison 2026 au 9e rang avec 16 points, sans jamais faire mieux que 8e en course. Monoplace en retard et trop lourde, dépassement du plafond budgétaire : retour sur l'année noire du projet de James Vowles, et sur ce qui attend l'équipe en 2027.",
+    cover: {
+      src: "/articles/williams-bilan-2026-annee-noire.jpg",
+      alt: "La Williams FW48 bleue d'Alex Albon en pleine vitesse devant un panneau publicitaire vert",
+      credit:
+        "Alex Albon en qualifications du Grand Prix de Chine, en mars 2026 · Photo : Liauzh / Wikimedia Commons, licence CC BY 4.0, recadrée",
+      social: "/articles/williams-bilan-2026-annee-noire-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-12",
+    tags: ["Williams", "James Vowles", "Carlos Sainz", "Alexander Albon", "Plafond budgétaire", "Bilan 2026", "Saison 2027"],
+    related: {
+      drivers: ["carlos-sainz", "alexander-albon"],
+      teams: ["williams"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Il y a un an, Williams pensait avoir changé de dimension. Cinquième du championnat des constructeurs en 2025 avec 137 points, son meilleur résultat depuis 2017, l'équipe de Grove avait aussi signé deux podiums grâce à Carlos Sainz, à Bakou et au Qatar. La saison 2026 a tout effacé. Dans son bulletin de fin d'année, le magazine américain Autoweek lui attribue la note E. Le constat est sans appel : contrairement à Cadillac, équipe débutante, ou à Aston Martin, qui peut accuser Honda, Williams ne peut s'en prendre qu'à elle-même.",
+      },
+      {
+        type: "keyFigures",
+        title: "La saison 2026 de Williams",
+        items: [
+          { value: "9e", label: "au championnat des constructeurs, contre 5e en 2025" },
+          { value: "16 pts", label: "contre 137 en 2025" },
+          { value: "8e", label: "meilleur résultat en course de la saison" },
+          { value: "627 000 £", label: "de dépassement du plafond budgétaire 2025" },
+        ],
+      },
+      { type: "h2", text: "Une FW48 en retard et trop lourde" },
+      {
+        type: "p",
+        text:
+          "Le changement de réglementation de 2026 devait être une chance. Il a été un piège. Concevoir une voiture entièrement nouvelle, plutôt que de faire évoluer la précédente, a révélé des faiblesses de structure au sein de l'équipe. La FW48 est arrivée en retard, ce qui a coûté plusieurs semaines, et trop lourde, un handicap que Williams a traîné toute l'année, selon Autoweek.",
+      },
+      {
+        type: "p",
+        text:
+          "Les résultats ont suivi. Hormis une double arrivée dans les points à Miami, point haut de la saison, Williams n'a jamais fait mieux que 8e en course. Le Grand Prix de Grande-Bretagne, à domicile, a servi de révélateur : le rythme y était si faible qu'il annonçait la suite. Bilan : 16 points, 11 pour Sainz et 5 pour Albon. Seules Aston Martin (7 points) et Cadillac (0) font moins bien.",
+      },
+      {
+        type: "quote",
+        text:
+          "C'est une année absolument épouvantable. Nous avons deux pilotes de classe mondiale, et nous ne leur avons pas donné une voiture qui soit ne serait-ce qu'à la hauteur de leur talent.",
+        author: "James Vowles, directeur de Williams, cité par Autoweek",
+      },
+      {
+        type: "p",
+        text:
+          "Le directeur de l'équipe compare la saison à la construction d'un avion en plein vol. Il en tire une leçon : Williams a prouvé en 2025 qu'elle savait produire une voiture correcte dans un règlement stable, mais pas qu'elle savait le faire d'une année sur l'autre, à travers un changement de réglementation. « Une année difficile, mais je pense que nous devions passer par là », résume-t-il.",
+      },
+      { type: "h2", text: "Le plafond budgétaire dépassé" },
+      {
+        type: "p",
+        text:
+          "À ce tableau s'est ajouté un dossier financier. Le 25 novembre, la FIA a publié les résultats de son contrôle des comptes 2025 : Williams a dépassé le plafond budgétaire de 627 000 livres, soit environ 800 000 dollars et 0,48 % du plafond. La FIA a retenu un « dépassement mineur » involontaire, assorti d'une infraction de procédure. Elle n'a relevé ni avantage sportif ou financier, ni mauvaise foi.",
+      },
+      {
+        type: "p",
+        text:
+          "En cause : des frais administratifs (ressources humaines, juridique, finance) liés à la restructuration de l'entreprise. Williams pensait qu'ils n'entraient pas dans le plafond, avant d'accepter l'interprétation de la FIA. James Vowles a expliqué que la structure de la société avait peu changé depuis 1977 et qu'elle n'était plus adaptée au monde moderne.",
+      },
+      {
+        type: "list",
+        items: [
+          "Une amende, dont le montant n'a pas été rendu public, à régler sous 30 jours.",
+          "Le remboursement des frais d'enquête de la FIA.",
+          "Une réduction de 1,5 % du temps de soufflerie et de simulation aérodynamique (CFD) sur les douze mois suivants, une période qui couvre le développement de la voiture 2027.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Vowles a minimisé l'impact sportif de la sanction, qu'il juge négligeable à l'échelle d'une saison. Autosport l'évalue à environ six heures d'occupation de soufflerie et trente modifications de géométrie en simulation. Mais pour une équipe déjà en retard, chaque heure de développement compte.",
+      },
+      { type: "h2", text: "2027, l'année de vérité" },
+      {
+        type: "p",
+        text:
+          "Le plus frustrant concerne les pilotes. Carlos Sainz, vainqueur de Grands Prix avec Ferrari il y a deux ans, et Alex Albon sont devenus, selon Autoweek, de simples pilotes d'essais pendant une bonne partie de la saison, une fois les objectifs de l'équipe revus à la baisse. Sainz a continué de devancer Albon, comme lors de la deuxième moitié de 2025, mais il ne s'agissait plus que de grappiller un point de temps en temps.",
+      },
+      {
+        type: "p",
+        text:
+          "Le projet de James Vowles, arrivé en 2023 avec l'ambition de jouer le titre en 2028, sort donc fragilisé de cette saison. Autoweek retient pourtant un motif d'espoir : beaucoup de ce qui a mal tourné en 2026 peut être corrigé rapidement. À une condition, prévient le magazine : si 2027 ne marque pas un grand pas en avant, des questions plus difficiles se poseront.",
+      },
+    ],
+    sources: [
+      { name: "Autoweek, via AOL — Williams F1 2026 Report Card: A Huge Step Back", url: "https://www.aol.com/articles/williams-f1-2026-report-card-031506000.html" },
+      { name: "Formula1.com — FIA confirm Williams minor overspend breach in 2025 cost cap review", url: "https://www.formula1.com/en/latest/article/fia-confirm-williams-minor-overspend-breach-in-2025-cost-cap-review.12rGorQ1pzc6aH0LX2WdLZ" },
+      { name: "PlanetF1 — Williams respond to FIA cost cap breach", url: "https://www.planetf1.com/news/williams-response-fia-cost-cap-breach" },
+      { name: "Autosport — Why Williams breached the 2025 F1 cost cap", url: "https://www.autosport.com/f1/news/why-williams-breached-the-2025-f1-cost-cap/10878549/" },
+      { name: "GPFans — Vowles explains Williams' cost cap breach", url: "https://www.gpfans.com/en/f1-news/1093643/f1-team-boss-blames-fia-cost-cap-rule-break-on-issue-started-49-years-ago/" },
+      { name: "Williams — Our 2025 season in numbers", url: "https://www.williamsf1.com/articles/49bff22a-6ffa-4943-af61-975a09a33fc9/in-numbers-our-stellar-2025-season-in-stats" },
+    ],
+  },
+  {
     slug: "mclaren-revision-penalite-norris-3e-place-red-bull",
     category: "Championnat",
     title: "Pénalité de Norris : McLaren demande une révision pour reprendre la 3e place à Red Bull",
