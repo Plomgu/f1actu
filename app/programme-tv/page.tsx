@@ -181,6 +181,12 @@ export default function ProgrammeTVPage() {
                   </p>
                 )}
 
+                {nextRace.sessions.length > 0 && !nextRace.sessions.some((session) => session.label === "EL1") && (
+                  <p className="mb-2 rounded-2xl border border-gray-100 bg-gray-50/60 px-4 py-3 text-sm text-gray-600">
+                    Les horaires des essais libres de ce Grand Prix ne sont pas encore publiés.
+                  </p>
+                )}
+
                 <div className="space-y-2">
                   {nextRace.sessions.map((session) => {
                     const isCourse = session.label === "Course";

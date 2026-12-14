@@ -453,10 +453,10 @@ export const calendar2026: CalendarRace[] = [
 
 /**
  * Calendrier 2027 validé par le Conseil mondial de la FIA : 24 Grands Prix,
- * dont 10 week-ends sprint. Heures de départ des courses publiées par la FIA
- * le 9 décembre 2026, converties à l'heure de Paris (`raceDateIso`, `raceTime`).
- * Les autres séances ne sont pas encore reprises : `sessions` est vide et le
- * compte à rebours reste en jours.
+ * dont 10 week-ends sprint. Horaires publiés par la F1 le 9 décembre 2026,
+ * convertis à l'heure de Paris. Week-ends sprint : toutes les séances.
+ * Week-ends classiques : seules les qualifications et la course sont connues,
+ * les essais libres seront ajoutés à leur publication.
  * Le Portugal et la Turquie n'ont pas de fiche circuit (`circuitSlug` vide).
  */
 export const calendar2027: CalendarRace[] = [
@@ -471,7 +471,13 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-03-14T16:00:00+01:00",
     raceTime: "16h00",
     format: "sprint",
-    sessions: [],
+    sessions: [
+      { label: "EL1", time: "12h30 - 13h30" },
+      { label: "Qualifs Sprint", time: "16h30 - 17h15" },
+      { label: "Sprint", time: "13h00 - 14h00" },
+      { label: "Qualifications", time: "17h00 - 18h00" },
+      { label: "Course", time: "16h00" },
+    ],
   },
   {
     round: 2,
@@ -484,7 +490,10 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-03-21T19:00:00+01:00",
     raceTime: "19h00",
     format: "standard",
-    sessions: [],
+    sessions: [
+      { label: "Qualifications", time: "18h00 - 19h00" },
+      { label: "Course", time: "19h00" },
+    ],
   },
   {
     round: 3,
@@ -497,7 +506,13 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-04-04T07:00:00+02:00",
     raceTime: "07h00",
     format: "sprint",
-    sessions: [],
+    sessions: [
+      { label: "EL1", time: "03h30 - 04h30" },
+      { label: "Qualifs Sprint", time: "07h30 - 08h15" },
+      { label: "Sprint", time: "03h00 - 04h00" },
+      { label: "Qualifications", time: "07h00 - 08h00" },
+      { label: "Course", time: "07h00" },
+    ],
   },
   {
     round: 4,
@@ -510,7 +525,13 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-04-11T08:00:00+02:00",
     raceTime: "08h00",
     format: "sprint",
-    sessions: [],
+    sessions: [
+      { label: "EL1", time: "04h30 - 05h30" },
+      { label: "Qualifs Sprint", time: "08h30 - 09h15" },
+      { label: "Sprint", time: "04h00 - 05h00" },
+      { label: "Qualifications", time: "08h00 - 09h00" },
+      { label: "Course", time: "08h00" },
+    ],
   },
   {
     round: 5,
@@ -523,7 +544,10 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-04-18T09:00:00+02:00",
     raceTime: "09h00",
     format: "standard",
-    sessions: [],
+    sessions: [
+      { label: "Qualifications", time: "10h00 - 11h00" },
+      { label: "Course", time: "09h00" },
+    ],
   },
   {
     round: 6,
@@ -536,7 +560,10 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-05-02T22:00:00+02:00",
     raceTime: "22h00",
     format: "standard",
-    sessions: [],
+    sessions: [
+      { label: "Qualifications", time: "22h00 - 23h00" },
+      { label: "Course", time: "22h00" },
+    ],
   },
   {
     round: 7,
@@ -549,7 +576,13 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-05-23T21:00:00+02:00",
     raceTime: "21h00",
     format: "sprint",
-    sessions: [],
+    sessions: [
+      { label: "EL1", time: "18h30 - 19h30" },
+      { label: "Qualifs Sprint", time: "22h30 - 23h15" },
+      { label: "Sprint", time: "18h00 - 19h00" },
+      { label: "Qualifications", time: "22h00 - 23h00" },
+      { label: "Course", time: "21h00" },
+    ],
   },
   {
     round: 8,
@@ -562,7 +595,13 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-06-06T15:00:00+02:00",
     raceTime: "15h00",
     format: "sprint",
-    sessions: [],
+    sessions: [
+      { label: "EL1", time: "12h30 - 13h30" },
+      { label: "Qualifs Sprint", time: "16h30 - 17h15" },
+      { label: "Sprint", time: "12h00 - 13h00" },
+      { label: "Qualifications", time: "16h00 - 17h00" },
+      { label: "Course", time: "15h00" },
+    ],
   },
   {
     round: 9,
@@ -575,7 +614,10 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-06-20T16:00:00+02:00",
     raceTime: "16h00",
     format: "standard",
-    sessions: [],
+    sessions: [
+      { label: "Qualifications", time: "17h00 - 18h00" },
+      { label: "Course", time: "16h00" },
+    ],
   },
   {
     round: 10,
@@ -588,7 +630,13 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-07-04T16:00:00+02:00",
     raceTime: "16h00",
     format: "sprint",
-    sessions: [],
+    sessions: [
+      { label: "EL1", time: "13h30 - 14h30" },
+      { label: "Qualifs Sprint", time: "17h30 - 18h15" },
+      { label: "Sprint", time: "13h00 - 14h00" },
+      { label: "Qualifications", time: "17h00 - 18h00" },
+      { label: "Course", time: "16h00" },
+    ],
   },
   {
     round: 11,
@@ -601,7 +649,10 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-07-11T15:00:00+02:00",
     raceTime: "15h00",
     format: "standard",
-    sessions: [],
+    sessions: [
+      { label: "Qualifications", time: "16h00 - 17h00" },
+      { label: "Course", time: "15h00" },
+    ],
   },
   {
     round: 12,
@@ -614,7 +665,10 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-07-25T15:00:00+02:00",
     raceTime: "15h00",
     format: "standard",
-    sessions: [],
+    sessions: [
+      { label: "Qualifications", time: "16h00 - 17h00" },
+      { label: "Course", time: "15h00" },
+    ],
   },
   {
     round: 13,
@@ -627,7 +681,10 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-08-01T15:00:00+02:00",
     raceTime: "15h00",
     format: "standard",
-    sessions: [],
+    sessions: [
+      { label: "Qualifications", time: "16h00 - 17h00" },
+      { label: "Course", time: "15h00" },
+    ],
   },
   {
     round: 14,
@@ -640,7 +697,13 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-09-05T15:00:00+02:00",
     raceTime: "15h00",
     format: "sprint",
-    sessions: [],
+    sessions: [
+      { label: "EL1", time: "12h30 - 13h30" },
+      { label: "Qualifs Sprint", time: "16h30 - 17h15" },
+      { label: "Sprint", time: "12h00 - 13h00" },
+      { label: "Qualifications", time: "16h00 - 17h00" },
+      { label: "Course", time: "15h00" },
+    ],
   },
   {
     round: 15,
@@ -653,7 +716,10 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-09-12T15:00:00+02:00",
     raceTime: "15h00",
     format: "standard",
-    sessions: [],
+    sessions: [
+      { label: "Qualifications", time: "16h00 - 17h00" },
+      { label: "Course", time: "15h00" },
+    ],
   },
   {
     round: 16,
@@ -666,7 +732,10 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-09-26T13:00:00+02:00",
     raceTime: "13h00",
     format: "standard",
-    sessions: [],
+    sessions: [
+      { label: "Qualifications", time: "14h00 - 15h00" },
+      { label: "Course", time: "13h00" },
+    ],
   },
   {
     round: 17,
@@ -679,7 +748,10 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-10-03T14:00:00+02:00",
     raceTime: "14h00",
     format: "standard",
-    sessions: [],
+    sessions: [
+      { label: "Qualifications", time: "15h00 - 16h00" },
+      { label: "Course", time: "14h00" },
+    ],
   },
   {
     round: 18,
@@ -692,7 +764,10 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-10-10T14:00:00+02:00",
     raceTime: "14h00",
     format: "standard",
-    sessions: [],
+    sessions: [
+      { label: "Qualifications", time: "15h00 - 16h00" },
+      { label: "Course", time: "14h00" },
+    ],
   },
   {
     round: 19,
@@ -705,7 +780,10 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-10-24T22:00:00+02:00",
     raceTime: "22h00",
     format: "standard",
-    sessions: [],
+    sessions: [
+      { label: "Qualifications", time: "23h00 - 00h00" },
+      { label: "Course", time: "22h00" },
+    ],
   },
   {
     round: 20,
@@ -718,7 +796,10 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-10-31T21:00:00+01:00",
     raceTime: "21h00",
     format: "standard",
-    sessions: [],
+    sessions: [
+      { label: "Qualifications", time: "23h00 - 00h00" },
+      { label: "Course", time: "21h00" },
+    ],
   },
   {
     round: 21,
@@ -731,7 +812,13 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-11-07T18:00:00+01:00",
     raceTime: "18h00",
     format: "sprint",
-    sessions: [],
+    sessions: [
+      { label: "EL1", time: "15h30 - 16h30" },
+      { label: "Qualifs Sprint", time: "19h30 - 20h15" },
+      { label: "Sprint", time: "15h00 - 16h00" },
+      { label: "Qualifications", time: "19h00 - 20h00" },
+      { label: "Course", time: "18h00" },
+    ],
   },
   {
     round: 22,
@@ -744,7 +831,10 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-11-21T05:00:00+01:00",
     raceTime: "05h00",
     format: "standard",
-    sessions: [],
+    sessions: [
+      { label: "Qualifications", time: "05h00 - 06h00" },
+      { label: "Course", time: "05h00" },
+    ],
   },
   {
     round: 23,
@@ -757,7 +847,13 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-12-05T17:00:00+01:00",
     raceTime: "17h00",
     format: "sprint",
-    sessions: [],
+    sessions: [
+      { label: "EL1", time: "14h30 - 15h30" },
+      { label: "Qualifs Sprint", time: "18h30 - 19h15" },
+      { label: "Sprint", time: "15h00 - 16h00" },
+      { label: "Qualifications", time: "19h00 - 20h00" },
+      { label: "Course", time: "17h00" },
+    ],
   },
   {
     round: 24,
@@ -770,7 +866,13 @@ export const calendar2027: CalendarRace[] = [
     raceDateIso: "2027-12-12T14:00:00+01:00",
     raceTime: "14h00",
     format: "sprint",
-    sessions: [],
+    sessions: [
+      { label: "EL1", time: "10h30 - 11h30" },
+      { label: "Qualifs Sprint", time: "14h30 - 15h15" },
+      { label: "Sprint", time: "11h00 - 12h00" },
+      { label: "Qualifications", time: "15h00 - 16h00" },
+      { label: "Course", time: "14h00" },
+    ],
   },
 ];
 
@@ -778,10 +880,10 @@ export const calendar2027: CalendarRace[] = [
 export const calendar2027Notes = [
   "Le Grand Prix de Turquie (3 octobre) reste soumis à l'homologation du circuit d'Istanbul.",
   "Le Grand Prix de Las Vegas se court le samedi 20 novembre à 20h en local, soit le dimanche 21 novembre à 5h en France.",
-  "Heures de départ des courses à l'heure de Paris. Les horaires des essais et des qualifications seront ajoutés plus tard.",
+  "Tous les horaires sont à l'heure de Paris. Pour les week-ends classiques, les horaires des essais libres ne sont pas encore publiés.",
 ];
 
-/** Vrai si la course a ses horaires de séances (faux pour 2027 pour l'instant). */
+/** Vrai si la course a ses horaires de séances. */
 export function hasSchedule(race: CalendarRace) {
   return race.sessions.length > 0;
 }

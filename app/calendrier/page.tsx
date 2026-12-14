@@ -262,6 +262,11 @@ export default function CalendrierPage() {
                               Horaires des essais et des qualifications à venir. {race.format === "sprint" ? "Week-end sprint : une course sprint le samedi, en plus du Grand Prix." : "Week-end classique : trois séances d'essais libres, qualifications le samedi, course le dimanche."}
                             </p>
                           )}
+                          {race.sessions.length > 0 && !race.sessions.some((session) => session.label === "EL1") && (
+                            <p className="mt-3 rounded-2xl border border-gray-200 bg-white/85 px-3 py-2.5 text-sm text-gray-600">
+                              Horaires des essais libres à venir.
+                            </p>
+                          )}
                           <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
                             {race.sessions.map((session) => (
                               <div key={`${race.round}-${session.label}`} className="rounded-2xl border border-gray-200 bg-white/85 px-3 py-2.5 shadow-sm">
