@@ -259,7 +259,7 @@ export default function CalendrierPage() {
                           <div className="text-[11px] font-bold uppercase tracking-[0.22em] text-gray-400">Sessions</div>
                           {race.sessions.length === 0 && (
                             <p className="mt-3 rounded-2xl border border-gray-200 bg-white/85 px-3 py-2.5 text-sm text-gray-600">
-                              Horaires à venir. {race.format === "sprint" ? "Week-end sprint : une course sprint le samedi, en plus du Grand Prix." : "Week-end classique : trois séances d'essais libres, qualifications le samedi, course le dimanche."}
+                              Horaires des essais et des qualifications à venir. {race.format === "sprint" ? "Week-end sprint : une course sprint le samedi, en plus du Grand Prix." : "Week-end classique : trois séances d'essais libres, qualifications le samedi, course le dimanche."}
                             </p>
                           )}
                           <div className="mt-3 grid gap-2.5 sm:grid-cols-2">

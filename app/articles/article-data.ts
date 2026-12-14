@@ -52,6 +52,142 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "horaires-f1-2027-heure-francaise",
+    category: "Saison 2027",
+    title: "F1 2027 : les horaires de tous les Grands Prix à l'heure française",
+    lead:
+      "La FIA a publié les heures de départ des 24 courses de la saison 2027. De Bahreïn le 14 mars à Abou Dhabi le 12 décembre, voici à quelle heure suivre chaque Grand Prix et chaque sprint depuis la France. Prévoyez un réveil à 5h pour Las Vegas.",
+    cover: {
+      src: "/articles/horaires-f1-2027-heure-francaise.jpg",
+      alt: "Un cadran de 24 heures entouré de points blancs, un par Grand Prix 2027, placés à leur heure de départ à Paris ; l'aiguille rouge pointe sur 5 heures",
+      credit: "Visuel F1 Actu",
+      social: "/articles/horaires-f1-2027-heure-francaise-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-14",
+    tags: ["Saison 2027", "Calendrier", "Horaires", "Sprint", "Las Vegas", "Bahreïn", "FIA"],
+    related: {
+      circuits: ["sakhir", "djeddah", "melbourne", "montreal", "las-vegas", "yas-marina"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Le calendrier était connu depuis novembre, il ne manquait que les horaires. La FIA les a publiés le 9 décembre : 24 Grands Prix, dont 10 week-ends sprint contre 6 cette saison. La plupart des courses partent à 15h, heure locale. Pour les fans français, cela donne des dimanches après-midi en Europe, des réveils matinaux en Asie et en Océanie, et des soirées tardives sur le continent américain.",
+      },
+      {
+        type: "keyFigures",
+        title: "La saison 2027 en heures de Paris",
+        items: [
+          { value: "24", label: "Grands Prix, du 14 mars au 12 décembre" },
+          { value: "10", label: "week-ends sprint, contre 6 en 2026" },
+          { value: "5h", label: "le départ le plus matinal : Las Vegas" },
+          { value: "22h", label: "les départs les plus tardifs : Miami et Austin" },
+        ],
+      },
+      { type: "h2", text: "Tous les départs à l'heure de Paris" },
+      {
+        type: "p",
+        text:
+          "Les heures ci-dessous sont celles du départ de la course, converties à l'heure de Paris. Elles tiennent compte des changements d'heure en France, mais aussi dans les pays hôtes. Les week-ends marqués « sprint » comptent une course supplémentaire le samedi.",
+      },
+      {
+        type: "list",
+        items: [
+          "Dimanche 14 mars – GP de Bahreïn (sprint) : 16h",
+          "Dimanche 21 mars – GP d'Arabie saoudite : 19h",
+          "Dimanche 4 avril – GP d'Australie (sprint) : 7h",
+          "Dimanche 11 avril – GP du Japon (sprint) : 8h",
+          "Dimanche 18 avril – GP de Chine : 9h",
+          "Dimanche 2 mai – GP de Miami : 22h",
+          "Dimanche 23 mai – GP du Canada (sprint) : 21h",
+          "Dimanche 6 juin – GP de Monaco (sprint) : 15h",
+          "Dimanche 20 juin – GP du Portugal (Portimão) : 16h",
+          "Dimanche 4 juillet – GP de Grande-Bretagne (sprint) : 16h",
+          "Dimanche 11 juillet – GP d'Autriche : 15h",
+          "Dimanche 25 juillet – GP de Belgique : 15h",
+          "Dimanche 1er août – GP de Hongrie : 15h",
+          "Dimanche 5 septembre – GP d'Italie (sprint) : 15h",
+          "Dimanche 12 septembre – GP d'Espagne (Madrid) : 15h",
+          "Dimanche 26 septembre – GP d'Azerbaïdjan : 13h",
+          "Dimanche 3 octobre – GP de Turquie : 14h",
+          "Dimanche 10 octobre – GP de Singapour : 14h",
+          "Dimanche 24 octobre – GP des États-Unis (Austin) : 22h",
+          "Dimanche 31 octobre – GP du Mexique : 21h",
+          "Dimanche 7 novembre – GP du Brésil (sprint) : 18h",
+          "Dimanche 21 novembre – GP de Las Vegas : 5h (samedi 20h en local)",
+          "Dimanche 5 décembre – GP du Qatar (sprint) : 17h",
+          "Dimanche 12 décembre – GP d'Abou Dhabi (sprint) : 14h",
+        ],
+      },
+      { type: "h2", text: "Les 10 courses sprint, le samedi" },
+      {
+        type: "p",
+        text:
+          "Le nombre de sprints passe de 6 à 10. Pour la première fois, la saison s'ouvre sur un week-end sprint, à Bahreïn, et Monaco accueille sa toute première course sprint. Toutes se disputent le samedi. Attention à l'Australie : la course sprint est programmée à 3h du matin en France.",
+      },
+      {
+        type: "list",
+        items: [
+          "Samedi 13 mars – Bahreïn : 13h",
+          "Samedi 3 avril – Australie : 3h",
+          "Samedi 10 avril – Japon : 4h",
+          "Samedi 22 mai – Canada : 18h",
+          "Samedi 5 juin – Monaco : 12h",
+          "Samedi 3 juillet – Grande-Bretagne : 13h",
+          "Samedi 4 septembre – Italie : 12h",
+          "Samedi 6 novembre – Brésil : 15h",
+          "Samedi 4 décembre – Qatar : 15h",
+          "Samedi 11 décembre – Abou Dhabi : 11h",
+        ],
+      },
+      { type: "h2", text: "Ce qui change par rapport à 2026" },
+      {
+        type: "p",
+        text:
+          "Bahreïn, absent cette saison, revient avec son créneau de nuit : départ à 18h en local, soit 16h en France. Une semaine plus tard, Djeddah part à 21h en local (19h à Paris), une heure plus tard que lors de ses précédentes éditions. C'est le départ le plus tardif de l'année en heure locale.",
+      },
+      {
+        type: "p",
+        text:
+          "Le Canada fait le chemin inverse. En 2026, le départ avait été repoussé à 16h en local pour ne pas croiser les 500 Miles d'Indianapolis, couru le même jour. Les deux courses n'ont plus lieu le même week-end en 2027 : Montréal revient à 15h, soit 21h en France au lieu de 22h. Au Japon, c'est l'inverse : la course part une heure plus tard qu'en 2026, à 8h en France au lieu de 7h.",
+      },
+      {
+        type: "p",
+        text:
+          "Las Vegas reste la seule course du samedi. Le départ est donné le 20 novembre à 20h en local, ce qui correspond au dimanche 21 novembre à 5h du matin en France. C'est le rendez-vous le plus difficile de l'année pour les fans français.",
+      },
+      { type: "h2", text: "Attention aux changements d'heure" },
+      {
+        type: "p",
+        text:
+          "Plusieurs changements d'heure tombent pendant la saison, dont deux en plein week-end de course. La France passe à l'heure d'été le 28 mars, entre Djeddah et Melbourne. L'Australie, elle, quitte son heure d'été dans la nuit du samedi 3 au dimanche 4 avril, en plein week-end du Grand Prix. Le décalage avec Paris passe donc de 10 à 8 heures en une nuit : la course sprint du samedi est à 3h en France, la course du dimanche à 7h.",
+      },
+      {
+        type: "p",
+        text:
+          "Enfin, la France revient à l'heure d'hiver le dimanche 31 octobre, jour du Grand Prix du Mexique. La course partira à 14h en local, soit 21h à Paris, à l'heure d'hiver.",
+      },
+      { type: "h2", text: "Matins, après-midi et soirées : le rythme de la saison" },
+      {
+        type: "p",
+        text:
+          "En résumé, la saison 2027 se découpe en trois types de dimanches pour les fans français. Les matins sont pour l'Australie (7h), le Japon (8h) et la Chine (9h), auxquels s'ajoute Las Vegas (5h). Les après-midi concernent l'Europe, le Moyen-Orient et l'Asie du Sud-Est, entre 13h et 19h, avec le créneau de 15h comme référence de l'été. Les soirées sont réservées au continent américain : 21h pour le Canada et le Mexique, 22h pour Miami et Austin, 18h pour le Brésil.",
+      },
+      {
+        type: "p",
+        text:
+          "Les horaires des essais libres et des qualifications seront ajoutés à notre calendrier au fil de la saison. Comme chaque année, ils peuvent encore être ajustés par la FIA avant chaque Grand Prix.",
+      },
+    ],
+    sources: [
+      { name: "Formula1.com — Official Grand Prix start times for 2027 F1 season confirmed", url: "https://www.formula1.com/en/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G" },
+      { name: "GPblog — F1 2027 start times confirmed: new sprint slots, Saturday night in Vegas and a 21:00 Saudi finish", url: "https://www.gpblog.com/en/breaking-news/f1-2027-start-times-confirmed-new-sprint-slots-saturday-night-in-vegas-and-a-2100-saudi-finish" },
+      { name: "RacingNews365 — 2027 F1 calendar grand prix start times confirmed", url: "https://racingnews365.com/2027-f1-calendar-grand-prix-start-times-confirmed-by-fia" },
+      { name: "GrandPrix.com — FIA confirms 2027 race start times", url: "https://www.grandprix.com/news/fia-confirms-2027-race-start-times.html" },
+    ],
+  },
+  {
     slug: "antonelli-trophee-champion-du-monde-gala-fia-shanghai",
     category: "Championnat",
     title: "Antonelli soulève enfin son trophée : sacre officiel ce soir à Shanghai",
