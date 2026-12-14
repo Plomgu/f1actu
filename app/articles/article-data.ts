@@ -52,6 +52,111 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "ferrari-frederic-vasseur-demission",
+    category: "Coulisses",
+    title: "Coup de tonnerre chez Ferrari : Frédéric Vasseur démissionne",
+    lead:
+      "Frédéric Vasseur n'est plus le directeur de la Scuderia Ferrari. Le Français a démissionné ce lundi, avec effet immédiat, en invoquant des « raisons personnelles ». Le patron de Ferrari, Benedetto Vigna, assure l'intérim, et un successeur doit être nommé avant le début de la saison 2027.",
+    cover: {
+      src: "/articles/ferrari-frederic-vasseur-demission.jpg",
+      alt: "Frédéric Vasseur, casque Ferrari sur les oreilles, la main devant la bouche, le regard pensif sur le muret des stands",
+      credit: "Frédéric Vasseur sur le muret des stands Ferrari · Photo : DR",
+      social: "/articles/ferrari-frederic-vasseur-demission-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-14",
+    tags: ["Ferrari", "Frédéric Vasseur", "Benedetto Vigna", "John Elkann", "Lewis Hamilton", "Charles Leclerc", "Saison 2027"],
+    related: {
+      drivers: ["lewis-hamilton", "charles-leclerc"],
+      teams: ["ferrari"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "La nouvelle est tombée ce lundi matin, une semaine après la finale d'Abou Dhabi. Ferrari a annoncé avoir accepté la démission de Frédéric Vasseur de ses fonctions de directeur de l'équipe et de directeur général de la Scuderia, « avec effet immédiat ». Le Français, arrivé à Maranello début 2023, quitte l'équipe à trois mois du premier Grand Prix de la saison 2027.",
+      },
+      {
+        type: "quote",
+        text:
+          "Après quatre ans à la tête de la Scuderia Ferrari HP, j'ai décidé, pour des raisons personnelles, de mettre un terme à mon aventure professionnelle à Maranello.",
+        author: "Frédéric Vasseur",
+      },
+      {
+        type: "p",
+        text:
+          "Dans son message, Vasseur remercie Ferrari pour « la confiance » qui lui a été accordée, les femmes et les hommes avec qui il a travaillé, ainsi que les tifosi. « J'emporterai cette expérience avec moi et je souhaite le meilleur à la Scuderia Ferrari pour l'avenir », conclut-il.",
+      },
+      {
+        type: "keyFigures",
+        title: "L'ère Vasseur chez Ferrari",
+        items: [
+          { value: "4", label: "saisons à la tête de la Scuderia (2023-2026)" },
+          { value: "8", label: "victoires en Grand Prix" },
+          { value: "51", label: "podiums" },
+          { value: "2", label: "places de vice-champion constructeurs (2024, 2026)" },
+        ],
+      },
+      { type: "h2", text: "Benedetto Vigna assure l'intérim" },
+      {
+        type: "p",
+        text:
+          "En attendant un successeur, c'est Benedetto Vigna, le directeur général de Ferrari, qui prend la responsabilité de la Scuderia. Il supervisera toutes les activités de l'équipe pendant la préparation de la saison 2027. Ferrari indique que la recherche d'un nouveau directeur commence immédiatement, qu'elle portera sur des candidats internes comme externes, et qu'elle sera bouclée avant le début du championnat. Celui-ci s'ouvre le 14 mars à Bahreïn.",
+      },
+      {
+        type: "quote",
+        text:
+          "Nous respectons sa décision et lui souhaitons le meilleur pour l'avenir.",
+        author: "John Elkann, président de Ferrari",
+      },
+      {
+        type: "p",
+        text:
+          "John Elkann dit aussi croire « fermement » au talent des équipes de Maranello. L'objectif reste de bâtir une équipe gagnante, « dans la lignée des plus belles traditions de Ferrari ».",
+      },
+      { type: "h2", text: "Des raisons vraiment personnelles ?" },
+      {
+        type: "p",
+        text:
+          "Officiellement, le départ est un choix personnel. Mais il intervient après une fin de saison agitée en interne. Au Mexique, début novembre, Lewis Hamilton et Charles Leclerc s'étaient accrochés dès le premier tour. À Las Vegas, nouvel incident entre les deux pilotes, et un Vasseur furieux : « Pour la deuxième fois en trois courses, quelque chose d'inacceptable s'est produit entre nos pilotes, et cela ne peut pas continuer. » Au Qatar, ce sont les consignes d'équipe qui avaient fait grincer des dents.",
+      },
+      {
+        type: "p",
+        text:
+          "Sky Sports comme Eurosport posent la question : Vasseur est-il parti de lui-même, ou Ferrari a-t-elle fini par perdre patience ? Eurosport estime que le Français a peut-être laissé courir trop longtemps les tensions entre ses pilotes. Aucune source ne fait état, à ce stade, d'un départ forcé. Le timing surprend d'autant plus que Vasseur avait signé une prolongation de plusieurs années en juillet 2025.",
+      },
+      { type: "h2", text: "Un bilan sans titre" },
+      {
+        type: "p",
+        text:
+          "Arrivé de Sauber pour remplacer Mattia Binotto, Vasseur avait pour mission de ramener Ferrari au sommet. Il a notamment attiré Lewis Hamilton, arrivé de Mercedes en 2025 à la place de Carlos Sainz. Mais aucun titre n'est venu : Ferrari attend toujours sa première couronne depuis 2007 chez les pilotes et 2008 chez les constructeurs.",
+      },
+      {
+        type: "p",
+        text:
+          "En 2026, première année du nouveau règlement, la Scuderia a terminé deuxième du championnat constructeurs avec 545 points, loin derrière Mercedes (736). Elle n'a gagné que deux courses. Hamilton finit 5e du championnat pilotes (283 points), Leclerc 6e (262). Une monoplace trop lente en ligne droite, de l'aveu même de Hamilton après la finale.",
+      },
+      { type: "h2", text: "Qui pour lui succéder ?" },
+      {
+        type: "p",
+        text:
+          "Ferrari n'a donné aucun nom. Selon Sky Sports, Christian Horner, écarté de Red Bull en 2025, sera forcément cité. En octobre, l'Anglais avait qualifié un poste chez Ferrari de « rêve » qui pourrait le faire revenir sur un muret des stands. Rien n'indique pour l'instant que des discussions aient eu lieu.",
+      },
+      {
+        type: "p",
+        text:
+          "Le calendrier est serré. La nouvelle monoplace doit être prête pour les essais d'hiver, et les onze écuries présenteront leurs livrées le 18 février à Milan, à quelques kilomètres de Monza. Si son choix n'est pas fait d'ici là, la Scuderia s'y présentera sans directeur d'équipe.",
+      },
+    ],
+    sources: [
+      { name: "Formula1.com — Ferrari announce shock resignation of Fred Vasseur as Team Principal", url: "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw" },
+      { name: "Ferrari — Ferrari announces the resignation of Frédéric Vasseur", url: "https://www.ferrari.com/en-EN/formula1/articles/2026-vasseur-press-release" },
+      { name: "Sky Sports — Fred Vasseur announces resignation as Ferrari team principal", url: "https://www.skysports.com/f1/news/13623639/fred-vasseur-announces-resignation-as-ferrari-team-principal" },
+      { name: "Eurosport — Énorme surprise : Frédéric Vasseur démissionne", url: "https://www.eurosport.fr/formule-1/enorme-surprise-frederic-vasseur-demissionne-de-son-poste-de-manager-general-de-ferrari_sto23364490/story.shtml" },
+      { name: "Motorsport Week — Fred Vasseur quits as Ferrari Team Principal", url: "https://www.motorsportweek.com/2026/12/14/ferrari-fred-vasseur-quits/" },
+    ],
+  },
+  {
     slug: "horaires-f1-2027-heure-francaise",
     category: "Saison 2027",
     title: "F1 2027 : les horaires de tous les Grands Prix à l'heure française",

@@ -228,7 +228,7 @@ export const teamPages: Record<string, TeamPageData> = {
     drivers: ["Charles Leclerc", "Lewis Hamilton"],
     founded: "1950",
     base: "Maranello, Italie",
-    teamPrincipal: "Fred Vasseur",
+    teamPrincipal: "Benedetto Vigna (intérim)",
     powerUnit: "Ferrari",
     standingsId: "ferrari",
     titlesHeading: "Titres mondiaux pilotes Ferrari",
