@@ -59,7 +59,7 @@ export const articles: Article[] = [
       "La FIA a publié les heures de départ des 24 courses de la saison 2027. De Bahreïn le 14 mars à Abou Dhabi le 12 décembre, voici à quelle heure suivre chaque Grand Prix et chaque sprint depuis la France. Prévoyez un réveil à 5h pour Las Vegas.",
     cover: {
       src: "/articles/horaires-f1-2027-heure-francaise.jpg",
-      alt: "Un cadran de 24 heures entouré de points blancs, un par Grand Prix 2027, placés à leur heure de départ à Paris ; l'aiguille rouge pointe sur 5 heures",
+      alt: "Une monoplace de dos devant une carte du monde de nuit, avec les heures de départ à Paris : Austin et Miami 22h, Las Vegas 5h, Europe 15h, Japon 8h, Singapour 14h",
       credit: "Visuel F1 Actu",
       social: "/articles/horaires-f1-2027-heure-francaise-social.jpg",
     },
