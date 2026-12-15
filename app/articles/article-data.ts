@@ -52,6 +52,116 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "ferrari-succession-vasseur-rivola-coletta-horner",
+    category: "Coulisses",
+    title: "Succession de Vasseur : Rivola, Coletta, Horner… Qui pour prendre la tête de Ferrari ?",
+    lead:
+      "Au lendemain de la démission de Frédéric Vasseur, Ferrari cherche son nouveau directeur d'équipe. La Scuderia promet un nom avant la saison 2027. En attendant, la presse avance des pistes : Massimo Rivola, Antonello Coletta, Christian Horner. Aucune n'est confirmée.",
+    cover: {
+      src: "/articles/ferrari-succession-vasseur-rivola-coletta-horner.jpg",
+      alt: "Frédéric Vasseur en tenue Ferrari, de profil, dans un paddock éclairé de lumières violettes",
+      credit: "Frédéric Vasseur dans le paddock · Photo : DR",
+      social: "/articles/ferrari-succession-vasseur-rivola-coletta-horner-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-15",
+    tags: ["Ferrari", "Frédéric Vasseur", "Massimo Rivola", "Antonello Coletta", "Christian Horner", "Benedetto Vigna", "Saison 2027"],
+    related: {
+      teams: ["ferrari"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Le fauteuil est vide depuis lundi. Frédéric Vasseur a quitté Ferrari avec effet immédiat, et la Scuderia doit maintenant lui trouver un successeur. Ferrari a fixé le cadre : le processus, mené par le président John Elkann, prendra en compte des candidats internes comme externes, et doit aboutir avant le début de la saison 2027. Le premier Grand Prix aura lieu le 14 mars à Bahreïn.",
+      },
+      { type: "h2", text: "Vigna en intérim, pas sur le muret" },
+      {
+        type: "p",
+        text:
+          "En attendant, c'est le directeur général de Ferrari, Benedetto Vigna, qui supervise l'équipe. Mais l'intérim ne devrait pas durer. Selon Craig Slater, journaliste de Sky Sports, Vigna n'a pas vocation à occuper le poste et ne sera pas sur le muret des stands l'an prochain. Le même journaliste affirme que Ferrari était au courant du départ de Vasseur depuis quelques jours : le Français aurait pris sa décision après Abou Dhabi.",
+      },
+      {
+        type: "p",
+        text:
+          "Autre enseignement : la piste interne la plus évidente, Jérôme d'Ambrosio, semble écartée. L'ancien pilote belge est directeur d'équipe adjoint, mais c'est Vigna, et non lui, qui a été chargé de l'intérim. Pour Motorsport Italie, si Ferrari avait voulu le promouvoir, elle l'aurait fait tout de suite.",
+      },
+      { type: "h2", text: "Massimo Rivola, le nom qui revient le plus" },
+      {
+        type: "p",
+        text:
+          "Le nom le plus cité est celui de Massimo Rivola, 55 ans, actuel patron d'Aprilia en MotoGP. L'Italien connaît bien la maison : passé par Minardi puis Toro Rosso, il a rejoint Ferrari en 2009 comme directeur sportif, et y a notamment travaillé avec Fernando Alonso puis Sebastian Vettel. Il a ensuite dirigé la Ferrari Driver Academy, où il a accompagné les débuts de Charles Leclerc. Depuis 2019, il dirige Aprilia, qui a remporté cette année ses premiers titres en MotoGP.",
+      },
+      {
+        type: "quote",
+        text:
+          "Si l'on doit parler de favori, d'après mes informations, c'est Massimo Rivola.",
+        author: "Craig Slater, journaliste de Sky Sports",
+      },
+      {
+        type: "p",
+        text:
+          "Motorsport Italie le place aussi parmi les profils étudiés par Ferrari. Mais aucun contact n'a été confirmé, ni par Ferrari ni par Aprilia.",
+      },
+      { type: "h2", text: "Antonello Coletta, la piste interne qui hésite" },
+      {
+        type: "p",
+        text:
+          "Antonello Coletta, 59 ans, est le patron des programmes d'endurance et de course clients de Ferrari. Son bilan est impressionnant : trois victoires de suite aux 24 Heures du Mans (2023, 2024 et 2025) et les titres mondiaux d'endurance en 2025. Pour Sky Sports, il est « assurément un candidat interne ».",
+      },
+      {
+        type: "p",
+        text:
+          "Reste à savoir s'il veut le poste. Selon le Corriere della Sera, cité par GPblog, John Elkann et Benedetto Vigna auraient tenté de le convaincre, mais Coletta hésiterait faute d'expérience directe de la F1. Motorsport Italie affirme qu'il souhaite rester à la tête du programme d'endurance. Sur Sky Italie, Vicky Piria résume : « On dit qu'il n'a pas vraiment envie de se lancer dans l'aventure F1. »",
+      },
+      { type: "h2", text: "Christian Horner : beaucoup de bruit, aucune approche" },
+      {
+        type: "p",
+        text:
+          "Libre depuis son licenciement de Red Bull en juillet 2025, Christian Horner, 53 ans, est le nom le plus spectaculaire. Il a déjà dit que Ferrari était la seule équipe qu'il accepterait de diriger sans en être actionnaire, avant de nuancer ses propos. Mais pour l'heure, rien ne se concrétise.",
+      },
+      {
+        type: "quote",
+        text:
+          "D'après mes informations, il n'y a eu aucune approche vers Horner pour l'instant.",
+        author: "Craig Slater, journaliste de Sky Sports",
+      },
+      {
+        type: "p",
+        text:
+          "Le journaliste ajoute que Ferrari devra « évaluer » si elle souhaite le contacter. Motorsport Italie va plus loin : selon le média, l'Anglais n'est plus dans les plans de la Scuderia. Plusieurs obstacles sont évoqués : le contrôle qu'il exigerait, une installation en Italie, et sa relation avec Lewis Hamilton, qu'il a longtemps affronté à la tête de Red Bull.",
+      },
+      { type: "h2", text: "Andrea Stella, le rêve impossible" },
+      {
+        type: "p",
+        text:
+          "Un dernier nom circule : Andrea Stella, le directeur de McLaren. Passé par Ferrari de 2000 à 2014, il aurait le profil idéal. Mais selon des sources chez McLaren citées par Sky Sports, la piste est bouchée : Stella ne souhaite pas partir, il est sous contrat longue durée, et Ferrari ne lui offrirait sans doute pas autant de pouvoir qu'à Woking.",
+      },
+      { type: "h2", text: "Ce qu'il faut retenir" },
+      {
+        type: "list",
+        items: [
+          "Officiel : Benedetto Vigna assure l'intérim, et Ferrari veut un nouveau directeur avant le début de la saison 2027.",
+          "Rumeur : Massimo Rivola (Aprilia) serait le favori, selon Sky Sports.",
+          "Rumeur : Antonello Coletta serait candidat en interne, mais hésiterait à quitter l'endurance.",
+          "Rumeur : Christian Horner n'a pas été approché, selon Sky Sports, et ne serait plus dans les plans, selon Motorsport Italie.",
+          "Peu probable : Andrea Stella, sous contrat chez McLaren.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Ferrari n'a confirmé aucun nom, ni aucun contact. Le temps presse : les onze écuries présenteront leurs livrées le 18 février à Milan, et la nouvelle monoplace doit rouler dès les essais d'hiver.",
+      },
+    ],
+    sources: [
+      { name: "Sky Sports — Fred Vasseur : the potential candidates for Ferrari's next team principal", url: "https://www.skysports.com/f1/news/13623791/fred-vasseur-the-potential-candidates-for-ferraris-next-team-principal-including-christian-horner-andrea-stella-massimo-rivola" },
+      { name: "SPORTbible — Sky F1 reporter on Fred Vasseur's exit and Ferrari's replacement", url: "https://www.sportbible.com/formula-1/ferrari/fred-vasseur-ferrari-resignation-team-principal-replacement-update-764806-20261214" },
+      { name: "Crash.net — Here's who Italian media think is getting the top job at Ferrari", url: "https://www.crash.net/f1/news/1112380/1/heres-who-italian-media-think-getting-top-job-ferrari-new-name-emerges" },
+      { name: "GPblog — Five candidates to replace Fred Vasseur as Ferrari team principal", url: "https://www.gpblog.com/en/analysis/five-candidates-to-replace-fred-vasseur-as-ferrari-team-principal" },
+    ],
+  },
+  {
     slug: "ferrari-frederic-vasseur-demission",
     category: "Coulisses",
     title: "Coup de tonnerre chez Ferrari : Frédéric Vasseur démissionne",
