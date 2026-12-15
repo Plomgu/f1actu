@@ -52,6 +52,104 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "mclaren-recours-rejete-penalite-norris-red-bull-3e",
+    category: "Championnat",
+    title: "Pénalité de Norris : McLaren perd son recours, Red Bull garde la 3e place",
+    lead:
+      "Les commissaires du Grand Prix d'Abou Dhabi ont rejeté la demande de révision de McLaren. La pénalité de 5 secondes infligée à Lando Norris est maintenue, et Red Bull conserve la 3e place du championnat constructeurs pour un point. Pour McLaren, la facture est d'au moins 10 millions de dollars.",
+    cover: {
+      src: "/articles/mclaren-recours-rejete-penalite-norris-red-bull-3e.jpg",
+      alt: "La McLaren orange et noire de Lando Norris en pleine courbe sur le circuit de Yas Marina, de nuit",
+      credit: "Lando Norris lors du Grand Prix d'Abou Dhabi 2026 · Photo : DR",
+      social: "/articles/mclaren-recours-rejete-penalite-norris-red-bull-3e-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-15",
+    tags: ["McLaren", "Lando Norris", "Red Bull", "FIA", "Commissaires", "GP d'Abou Dhabi", "Championnat constructeurs"],
+    related: {
+      drivers: ["lando-norris", "george-russell"],
+      teams: ["mclaren", "redbull"],
+      circuits: ["yas-marina"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Fin de l'histoire. Après avoir entendu McLaren vendredi 11 décembre, les commissaires du Grand Prix d'Abou Dhabi ont rendu leur décision samedi : la demande de révision est rejetée. La pénalité de 5 secondes infligée à Lando Norris le 6 décembre, pour avoir gardé un avantage durable après être sorti de la piste face à George Russell, reste en vigueur.",
+      },
+      {
+        type: "p",
+        text:
+          "Le classement final ne bouge donc pas. Norris reste 5e de la course, et Red Bull termine 3e du championnat constructeurs, juste devant McLaren.",
+      },
+      {
+        type: "standings",
+        title: "Championnat constructeurs 2026 — la lutte pour la 3e place",
+        rows: [
+          { position: 3, name: "Red Bull", team: "", points: 485, color: "#3671C6", highlight: true },
+          { position: 4, name: "McLaren", team: "", points: 484, color: "#FF8000" },
+        ],
+      },
+      { type: "h2", text: "Une vidéo nouvelle, mais pas décisive" },
+      {
+        type: "p",
+        text:
+          "Pour obtenir une révision, une équipe doit apporter un élément nouveau, pertinent, significatif, et qui n'était pas disponible au moment de la décision. McLaren misait sur des images d'une caméra à 360 degrés. Les commissaires ont admis que la vidéo était nouvelle et pertinente. Mais ils ont jugé qu'elle n'était pas assez significative, et qu'elle n'était pas réellement inaccessible lors de la première décision.",
+      },
+      {
+        type: "quote",
+        text:
+          "La demande ne répond pas aux exigences : il n'existe pas d'élément nouveau, significatif et pertinent qui n'était pas disponible au moment de la décision.",
+        author: "Décision des commissaires",
+      },
+      {
+        type: "p",
+        text:
+          "Lors de leur première analyse, les commissaires avaient déjà étudié les images de neuf caméras, dont trois caméras embarquées. Ce nouvel angle n'a pas suffi à changer leur lecture de l'incident.",
+      },
+      { type: "h2", text: "Au moins 10 millions de dollars envolés" },
+      {
+        type: "p",
+        text:
+          "L'enjeu était avant tout financier. Les primes versées par la F1 dépendent du classement des constructeurs, et l'écart entre la 3e et la 4e place est estimé par Reuters à au moins 10 millions de dollars. Un manque à gagner qui se joue à un point : avant la pénalité, McLaren comptait 486 points ; elle en termine avec 484, contre 485 pour Red Bull.",
+      },
+      {
+        type: "p",
+        text:
+          "Et il n'y a plus de recours possible. Selon le Code sportif international, la décision rendue sur une demande de révision n'est pas susceptible d'appel. McLaren avait déjà renoncé à faire appel de la pénalité elle-même : la révision était sa dernière carte.",
+      },
+      { type: "h2", text: "McLaren s'incline, mais pose deux questions" },
+      {
+        type: "p",
+        text:
+          "Dans un communiqué, McLaren « prend acte » de la décision et reconnaît les « exigences strictes » de la procédure. Mais l'équipe estime que le dossier laisse « deux questions fondamentales sans réponse » :",
+      },
+      {
+        type: "list",
+        items: [
+          "« Quelles options a un pilote qui doit quitter la piste pour éviter une collision, à part recevoir une pénalité ou céder la position ? »",
+          "« Comment concilier les appréciations différentes des incidents Norris/Russell et Hadjar/Russell lors du même événement, au sujet de l'avantage durable rendu ? »",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "La deuxième question renvoie à un incident survenu plus tôt dans la course, au même endroit : Isack Hadjar était lui aussi sorti de la piste en défendant face à Russell, mais il avait échappé à toute sanction après avoir finalement perdu la position. McLaren dit vouloir continuer à travailler « de manière constructive » avec la FIA pour obtenir des clarifications et davantage de cohérence à l'avenir.",
+      },
+      {
+        type: "p",
+        text:
+          "La saison 2026 est donc définitivement close, au moins sur le papier : Red Bull 3e, McLaren 4e, à un point d'écart.",
+      },
+    ],
+    sources: [
+      { name: "Crash.net — McLaren wants “two fundamental questions” answered after penalty review denied", url: "https://www.crash.net/f1/news/1112365/1/mclaren-wants-two-fundamental-questions-answered-after-penalty-review-denied" },
+      { name: "Auto Action — McLaren loses Norris Abu Dhabi penalty review", url: "https://autoaction.com.au/2026/12/13/mclaren-norris-abu-dhabi-penalty-review-rejected" },
+      { name: "Pit Debrief — McLaren's Right of Review from 2026 F1 Abu Dhabi GP rejected", url: "https://www.pitdebrief.com/post/mclarens-right-of-review-from-2026-f1-abu-dhabi-gp-rejected-team-releases-punchy-statement/" },
+      { name: "Yahoo Sports — McLaren's Abu Dhabi challenge ends with Norris penalty upheld", url: "https://sports.yahoo.com/f1/articles/mclaren-abu-dhabi-challenge-ends-001309878.html" },
+    ],
+  },
+  {
     slug: "ferrari-succession-vasseur-rivola-coletta-horner",
     category: "Coulisses",
     title: "Succession de Vasseur : Rivola, Coletta, Horner… Qui pour prendre la tête de Ferrari ?",
