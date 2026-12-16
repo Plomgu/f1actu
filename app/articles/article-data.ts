@@ -52,6 +52,96 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "verstappen-mercedes-dtm-classe-1-portimao",
+    category: "People",
+    title: "Verstappen ressort une Mercedes DTM « Classe 1 » à Portimão",
+    lead:
+      "La saison de F1 est finie, pas celle de Max Verstappen. Mardi, le quadruple champion du monde a été aperçu à Portimão au volant d'une Mercedes-AMG C63 DTM, un monstre à moteur V8 de la grande époque du championnat allemand, peint aux couleurs de son équipe Verstappen Racing. Mercedes n'a donné aucune explication.",
+    cover: {
+      src: "/articles/verstappen-mercedes-dtm-portimao.jpg",
+      alt: "Une Mercedes-AMG GT3 bleue aux couleurs de Red Bull, numéro 3, dans la voie des stands du Nürburgring",
+      credit: "La Mercedes-AMG GT3 de Verstappen Racing au Nürburgring · Photo : ADAC Nordrhein",
+      social: "/articles/verstappen-mercedes-dtm-portimao-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-16",
+    tags: ["Max Verstappen", "Mercedes", "DTM", "Portimão", "Verstappen Racing", "24 Heures de Daytona", "Dani Juncadella"],
+    related: {
+      drivers: ["max-verstappen"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Il était un peu moins de 10h, mardi 15 décembre, quand une drôle de voiture est sortie des stands de l'Autódromo Internacional do Algarve. Une Mercedes DTM, mais pas dans une livrée connue de l'histoire du championnat : elle portait le rouge et le bleu de Red Bull, aux couleurs de Verstappen Racing. Quand elle est rentrée au stand, c'est bien Max Verstappen qui en est sorti, raconte Motorsport.com.",
+      },
+      {
+        type: "keyFigures",
+        title: "La Mercedes-AMG C63 DTM en bref",
+        items: [
+          { value: "2018", label: "année probable du modèle, selon Motorsport.com" },
+          { value: "V8", label: "4,0 litres atmosphérique" },
+          { value: "≈ 500 ch", label: "puissance annoncée pour cette génération" },
+          { value: "56", label: "tours bouclés dans la journée, selon Grande Prêmio" },
+        ],
+      },
+      { type: "h2", text: "Une voiture de la grande époque du DTM" },
+      {
+        type: "p",
+        text:
+          "La voiture est une Mercedes-AMG C63 DTM, développée par HWA, la structure qui faisait rouler les Mercedes en DTM. Ce modèle a couru de 2015 à 2018, avant le retrait de la marque à l'étoile du championnat. D'après Motorsport.com, il s'agirait de la version 2018 : la calandre porte des lamelles verticales, alors qu'elles étaient encore horizontales en 2017.",
+      },
+      {
+        type: "p",
+        text:
+          "Ces voitures appartiennent à l'ère des constructeurs du DTM, celle du règlement dit « Classe 1 » : des prototypes à silhouette de coupé, très appuyés, sans aucun rapport avec les GT3 qui courent aujourd'hui dans le championnat. Le moteur est un V8 atmosphérique de 4,0 litres, d'environ 500 chevaux. Selon le média brésilien Grande Prêmio, la journée était organisée par l'équipe Motopark.",
+      },
+      { type: "h2", text: "Juncadella dans la boucle" },
+      {
+        type: "p",
+        text:
+          "Verstappen n'était pas seul. Dani Juncadella, son équipier en GT3 et en simulation, a lui aussi pris le volant. L'Espagnol connaît parfaitement ce type de voiture : il a couru en DTM avec Mercedes, et s'était imposé à Brands Hatch en 2018. Selon Grande Prêmio et Formule1nieuws.nl, le Britannique Chris Lulham, autre pilote de Verstappen Racing, était aussi présent. Le trio aurait bouclé 56 tours.",
+      },
+      {
+        type: "p",
+        text:
+          "Côté chrono, rien d'officiel. Selon des échos rapportés par Motorsport.com, Verstappen aurait tourné en 1'37\" bas. À titre de comparaison, les prototypes DTM auraient signé des temps en 1'36\" haut lors d'essais à Portimão en février 2017, mais là non plus, aucun temps officiel n'a jamais été publié. Et rien ne dit que la voiture roulait dans les mêmes réglages.",
+      },
+      { type: "h2", text: "Pourquoi ce test ?" },
+      {
+        type: "p",
+        text:
+          "Mystère. Ni Mercedes ni Verstappen n'ont commenté. Formule1nieuws.nl évoque une hypothèse simple : Verstappen se ferait plaisir avec une nouvelle pièce de sa collection. Motorsport.com rappelle que Fernando Alonso avait lui aussi racheté une Aston Martin de DTM à HWA en 2023. Mais aucune source ne confirme que la voiture appartient désormais à Verstappen Racing.",
+      },
+      { type: "h2", text: "Prochaine étape : Daytona" },
+      {
+        type: "p",
+        text:
+          "Ce roulage s'inscrit en tout cas dans une intersaison très chargée. Après les 24 Heures du Nürburgring en 2026, Verstappen disputera les 24 Heures de Daytona, première manche du championnat américain IMSA, les 30 et 31 janvier. Il pilotera la Mercedes-AMG GT3 n°03 de Verstappen Racing, en catégorie GTD Pro, avec Jules Gounon et Dani Juncadella. La voiture sera exploitée par l'équipe américaine Lone Star.",
+      },
+      {
+        type: "list",
+        items: [
+          "Décembre : absent du test officiel de l'IMSA à Daytona, en raison d'engagements avec Red Bull et du gala de la FIA à Shanghai, le 12 décembre",
+          "22-24 janvier : le Roar Before the Rolex 24, ses premiers tours officiels à Daytona",
+          "30-31 janvier : les 24 Heures de Daytona, sa première course d'endurance aux États-Unis",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Le quadruple champion du monde ne compte visiblement pas rester au repos cet hiver.",
+      },
+    ],
+    sources: [
+      { name: "Motorsport.com via Yahoo Sports — Max Verstappen tests Class 1 DTM Mercedes: what is going on in Portimao?", url: "https://sports.yahoo.com/f1/articles/max-verstappen-tests-class-1-181806704.html" },
+      { name: "Grande Prêmio — Verstappen completa teste com Mercedes ao lado de Juncadella e Lulham em Portimão", url: "https://grandepremio.com/br/endurance/verstappen-completa-teste-com-mercedes-ao-lado-de-juncadella-e-lulham-em-portimao/" },
+      { name: "Formule1nieuws.nl — Verstappen duikt op bij geheime Mercedes DTM-test in Portugal", url: "https://formule1nieuws.nl/nieuws/verstappen-duikt-op-bij-geheime-mercedes-dtm-test-in-portugal" },
+      { name: "Sportscar365 — Verstappen to contest Rolex 24 in Mercedes-AMG", url: "https://sportscar365.com/imsa/iwsc/verstappen-to-contest-rolex-24-in-mercedes-amg/" },
+      { name: "Sportscar365 — Verstappen ruled out of IMSA-sanctioned Daytona test", url: "https://sportscar365.com/imsa/iwsc/verstappen-ruled-out-of-imsa-sanctioned-daytona-test/" },
+    ],
+  },
+  {
     slug: "mclaren-recours-rejete-penalite-norris-red-bull-3e",
     category: "Championnat",
     title: "Pénalité de Norris : McLaren perd son recours, Red Bull garde la 3e place",
