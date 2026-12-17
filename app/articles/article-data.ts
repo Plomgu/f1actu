@@ -52,6 +52,114 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "calendrier-hiver-f1-2027-toutes-les-dates",
+    category: "Saison 2027",
+    title: "Hiver 2027 : toutes les dates jusqu'au premier Grand Prix",
+    lead:
+      "Livrées, présentations, show de Milan, essais à Bahreïn, premier départ : voici toutes les dates à retenir d'ici le 14 mars 2027. Cette page sera mise à jour à chaque nouvelle annonce.",
+    cover: {
+      src: "/articles/calendrier-hiver-f1-2027.jpg",
+      alt: "Des monoplaces McLaren et Mercedes de nuit sur le circuit de Sakhir, devant la tour illuminée du circuit de Bahreïn",
+      credit: "Le circuit de Sakhir, à Bahreïn · Photo : DR",
+      social: "/articles/calendrier-hiver-f1-2027-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-17",
+    tags: ["Saison 2027", "Calendrier", "Présentations", "Essais hivernaux", "Bahreïn", "Williams", "Ferrari", "F1 Live Milan"],
+    related: {
+      teams: ["williams", "ferrari"],
+      circuits: ["sakhir"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "La saison 2026 est à peine terminée que l'hiver se remplit déjà. En 2027, le calendrier d'avant-saison est très court : un seul test de quatre jours, un grand show commun à Milan et un premier Grand Prix moins de trois semaines plus tard. Voici les dates connues à ce jour, dans l'ordre.",
+      },
+      {
+        type: "keyFigures",
+        title: "La saison 2027 en chiffres",
+        items: [
+          { value: "24", label: "Grands Prix au calendrier" },
+          { value: "10", label: "sprints, un record (6 en 2026)" },
+          { value: "4", label: "jours d'essais hivernaux seulement" },
+          { value: "14 mars", label: "premier départ, à Bahreïn" },
+        ],
+      },
+      { type: "h2", text: "8 février : Williams ouvre le bal, 50 ans jour pour jour" },
+      {
+        type: "p",
+        text:
+          "C'est Williams qui ouvrira la saison des présentations. L'équipe dévoilera sa livrée 2027 le 8 février à Londres, 50 ans jour pour jour après la création de Williams Grand Prix Engineering, en 1977. Pour marquer le coup, la voiture s'appellera FW50 : Williams saute le nom FW49, comme elle était passée de la FW38 à la FW40 pour ses 40 ans.",
+      },
+      {
+        type: "p",
+        text:
+          "Attention, le 8 février, ce sera la livrée et pas forcément la voiture : selon Autosport, la vraie FW50 sera montrée plus tard. Les fans londoniens pourront aussi visiter « W50 Live », une exposition payante organisée du 11 au 28 février à Waterloo.",
+      },
+      { type: "h2", text: "17 février : la Ferrari, à la veille de Milan" },
+      {
+        type: "p",
+        text:
+          "La nouvelle Ferrari doit être présentée le 17 février, la veille du grand show de Milan. C'est la date qui circule, mais la Scuderia ne l'a pas encore officialisée, et elle n'a donné ni le lieu ni le format. La présentation aura lieu dans un contexte particulier : Frédéric Vasseur a démissionné et l'équipe cherche toujours son successeur.",
+      },
+      { type: "h2", text: "18 février : les 11 écuries à Milan" },
+      {
+        type: "p",
+        text:
+          "Après le « F1 75 » de Londres en 2025, la F1 refait un lancement commun. Le 18 février, les 11 écuries et les 22 pilotes seront réunis à l'Unipol Dome de Milan, une salle de 16 000 places, pour « F1 The Show ». Chaque équipe y dévoilera sa livrée 2027. Autour du show, un festival gratuit se tiendra à côté, à l'Allianz MiCo, du 18 au 20 février. Les billets sont en vente depuis le 10 décembre, à partir de 50 euros.",
+      },
+      {
+        type: "p",
+        text:
+          "Comme en 2025, plusieurs équipes devraient quand même organiser leur propre présentation avant ou après Milan. Nous ajouterons leurs dates ici dès qu'elles seront annoncées.",
+      },
+      { type: "h2", text: "24 au 27 février : le seul test de l'hiver, à Bahreïn" },
+      {
+        type: "p",
+        text:
+          "En 2026, les nouvelles règles avaient justifié trois tests. En 2027, il n'y en aura qu'un : quatre jours à Sakhir, du mercredi 24 au samedi 27 février, comme l'a confirmé RacingNews365. Les équipes auront donc très peu de temps pour régler leurs voitures avant de revenir au même endroit pour la première course.",
+      },
+      { type: "h2", text: "12 au 14 mars : premier Grand Prix, avec un sprint" },
+      {
+        type: "p",
+        text:
+          "La saison s'ouvre à Bahreïn, et pas en Australie comme les années précédentes. Sakhir accueillera aussi son tout premier sprint. Le programme à l'heure française :",
+      },
+      {
+        type: "list",
+        items: [
+          "Vendredi 12 mars : essais libres 1 à 12h30, qualifications sprint à 16h30",
+          "Samedi 13 mars : sprint à 13h00, qualifications à 17h00",
+          "Dimanche 14 mars : course à 16h00",
+        ],
+      },
+      { type: "h2", text: "Le récapitulatif" },
+      {
+        type: "list",
+        items: [
+          "8 février : présentation de la livrée Williams à Londres (FW50)",
+          "11 au 28 février : exposition « W50 Live » à Londres",
+          "17 février : présentation de la Ferrari (date à confirmer)",
+          "18 février : lancement des 11 écuries à Milan (Unipol Dome)",
+          "24 au 27 février : essais à Bahreïn",
+          "12 au 14 mars : Grand Prix de Bahreïn, avec un sprint",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Les autres équipes n'ont pas encore annoncé leur date. Gardez cette page dans vos favoris : nous la mettrons à jour à chaque nouvelle annonce. Les horaires de toute la saison sont dans notre calendrier.",
+      },
+    ],
+    sources: [
+      { name: "Autosport — Williams to unveil F1 2027 livery in February", url: "https://www.autosport.com/f1/news/williams-to-unveil-f1-2027-livery-in-february/10883003/" },
+      { name: "RacingNews365 — 2027 F1 pre-season testing dates confirmed", url: "https://racingnews365.com/2027-f1-pre-season-testing-dates-confirmed" },
+      { name: "Formula1.com — Formula 1 reveals calendar for 2027 season with 10 Sprint events", url: "https://www.formula1.com/en/latest/article/formula-1-reveals-calendar-for-2027-season-with-10-sprint-events.5J8ePLyjRuMyWEIDNUKgY4" },
+      { name: "PlanetF1 — F1 Live Milan: everything you need to know about the F1 2027 season launch", url: "https://www.planetf1.com/news/f1-live-milan-2027-how-to-buy-tickets-prices" },
+    ],
+  },
+  {
     slug: "verstappen-mercedes-dtm-classe-1-portimao",
     category: "People",
     title: "Verstappen ressort une Mercedes DTM « Classe 1 » à Portimão",
