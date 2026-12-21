@@ -52,6 +52,123 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "duels-coequipiers-f1-2026-ferrari-red-bull-mclaren-alpine",
+    category: "Stats",
+    title: "Duels entre coéquipiers 2026 : Hamilton devant Leclerc, Verstappen écrase Hadjar",
+    lead:
+      "Hamilton bat Leclerc 13-10 en course, mais Leclerc gagne les qualifications sur le même score. Verstappen domine Hadjar 17-3. Norris garde la main sur Piastri, Gasly sur Colapinto. Le bilan des duels internes chez Ferrari, Red Bull, McLaren et Alpine.",
+    cover: {
+      src: "/articles/duels-coequipiers-f1-2026.jpg",
+      alt: "Les Ferrari de Lewis Hamilton et de Charles Leclerc en piste, l'une au-dessus de l'autre",
+      credit:
+        "Lewis Hamilton et Charles Leclerc (Ferrari) au GP d'Italie 2025 · Photos : Eustace Bagge / Wikimedia Commons, licence CC BY 4.0, recadrées et assemblées",
+      social: "/articles/duels-coequipiers-f1-2026-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-21",
+    tags: ["Saison 2026", "Duels entre coéquipiers", "Lewis Hamilton", "Charles Leclerc", "Max Verstappen", "Isack Hadjar", "Lando Norris", "Oscar Piastri", "Pierre Gasly", "Franco Colapinto", "Ferrari", "Red Bull", "McLaren", "Alpine"],
+    related: {
+      drivers: ["lewis-hamilton", "charles-leclerc", "max-verstappen", "isack-hadjar", "lando-norris", "oscar-piastri", "pierre-gasly", "franco-colapinto"],
+      teams: ["ferrari", "redbull", "mclaren", "alpine"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Le premier adversaire d'un pilote, c'est son coéquipier : même voiture, mêmes pièces, mêmes chances. Voici le bilan des duels internes de 2026 dans quatre équipes : Ferrari, Red Bull, McLaren et Alpine. En course, on compte qui a terminé devant l'autre au classement final, abandons compris. En qualifications, qui a pris la meilleure place sur la grille. Les sprints ne sont pas comptés.",
+      },
+      { type: "h2", text: "Ferrari : Hamilton en course, Leclerc sur un tour" },
+      {
+        type: "keyFigures",
+        title: "Hamilton - Leclerc en 2026",
+        items: [
+          { value: "13-10", label: "en course, pour Hamilton" },
+          { value: "10-13", label: "en qualifications, pour Leclerc" },
+          { value: "283-262", label: "points marqués" },
+          { value: "7-6", label: "podiums" },
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "C'est le duel le plus serré des quatre, et le plus paradoxal. Sur un tour, Charles Leclerc garde l'avantage : il est devant 13 fois sur 23 en qualifications. Mais c'est Lewis Hamilton qui a signé la seule pole de Ferrari cette saison. Et le dimanche, le Britannique prend le dessus : 13 courses à 10, 21 points de plus au championnat, et un podium de plus. Chacun a gagné une course.",
+      },
+      {
+        type: "p",
+        text:
+          "Le score reste serré quand on enlève les abandons : sur les 19 courses terminées par les deux pilotes, Hamilton mène seulement 10-9. Pour sa deuxième saison en rouge, l'ancien champion du monde termine devant son coéquipier au championnat, 5e contre 6e.",
+      },
+      { type: "h2", text: "Red Bull : Verstappen sans partage" },
+      {
+        type: "keyFigures",
+        title: "Verstappen - Hadjar en 2026",
+        items: [
+          { value: "17-3", label: "en course, pour Verstappen" },
+          { value: "13-6", label: "en qualifications" },
+          { value: "341-130", label: "points marqués" },
+          { value: "15-0", label: "quand les deux ont terminé" },
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Le duel le plus déséquilibré. Max Verstappen termine devant Isack Hadjar dans 17 des 20 courses qu'ils ont disputées ensemble. Les trois succès du Français ont une explication : ce sont trois abandons de Verstappen, en Chine, à Monaco et à Silverstone. Quand les deux Red Bull ont vu l'arrivée, Verstappen a toujours fini devant : 15-0.",
+      },
+      {
+        type: "p",
+        text:
+          "Hadjar, blessé au poignet pendant la trêve estivale, a manqué trois Grands Prix (Pays-Bas, Italie, Espagne), où Liam Lawson l'a remplacé. En qualifications, l'écart est moins brutal : 13-6 sur les 19 séances communes. Hadjar a même offert une pole à Red Bull à Abou Dhabi, et compte trois podiums pour sa première saison dans l'équipe. Mais avec 130 points contre 341, il n'a jamais menacé le quadruple champion du monde.",
+      },
+      { type: "h2", text: "McLaren : Norris garde la main" },
+      {
+        type: "keyFigures",
+        title: "Norris - Piastri en 2026",
+        items: [
+          { value: "13-10", label: "en course, pour Norris" },
+          { value: "15-8", label: "en qualifications" },
+          { value: "284-200", label: "points marqués" },
+          { value: "3-0", label: "victoires" },
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Le champion du monde 2025 a confirmé son ascendant. Lando Norris bat Oscar Piastri 15-8 en qualifications et 13-10 en course. L'écart se voit surtout quand les deux McLaren terminent : 11-6 pour Norris. Il repart avec les trois victoires de l'équipe, ses quatre poles et 84 points d'avance sur son coéquipier, malgré la pénalité d'Abou Dhabi. Piastri, lui, termine la saison sans victoire.",
+      },
+      { type: "h2", text: "Alpine : Gasly devant, Colapinto pas si loin le dimanche" },
+      {
+        type: "keyFigures",
+        title: "Gasly - Colapinto en 2026",
+        items: [
+          { value: "13-10", label: "en course, pour Gasly" },
+          { value: "18-5", label: "en qualifications" },
+          { value: "54-35", label: "points marqués" },
+          { value: "1-0", label: "pole position" },
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Sur un tour, Pierre Gasly ne laisse presque rien : 18 qualifications à 5, et la seule pole d'Alpine de la saison. Le dimanche, Franco Colapinto réduit l'écart : Gasly ne l'emporte que 13-10, et 11-8 quand les deux voitures terminent. Avec 54 points contre 35, le Français reste le leader de l'équipe, mais l'Argentin a progressé en course.",
+      },
+      { type: "h2", text: "Ce qu'il faut retenir" },
+      {
+        type: "list",
+        items: [
+          "Ferrari : Hamilton 13-10 en course, Leclerc 13-10 en qualifications. Le duel le plus serré.",
+          "Red Bull : Verstappen 17-3 en course, 13-6 en qualifications. Hadjar n'a battu Verstappen que sur ses abandons.",
+          "McLaren : Norris 13-10 en course, 15-8 en qualifications, et toutes les victoires de l'équipe.",
+          "Alpine : Gasly 13-10 en course, 18-5 en qualifications.",
+        ],
+      },
+    ],
+    sources: [
+      { name: "Jolpica F1 API — résultats et qualifications 2026", url: "https://api.jolpi.ca/ergast/f1/2026/results/" },
+      { name: "Formula 1 — Classements 2026", url: "https://www.formula1.com/en/results/2026/drivers" },
+      { name: "Formula 1 — Red Bull confirm Hadjar to miss Dutch Grand Prix as Lawson steps up and Tsunoda returns", url: "https://www.formula1.com/en/latest/article/red-bull-confirm-hadjar-to-miss-dutch-grand-prix-as-lawson-steps-up-and-tsunoda-returns.3D3k7oc9dUwwEBZC7upjR1" },
+    ],
+  },
+  {
     slug: "ferrari-massimo-rivola-offre-succession-vasseur",
     category: "Coulisses",
     title: "Ferrari : Massimo Rivola, l'homme du MotoGP pour succéder à Vasseur ?",
