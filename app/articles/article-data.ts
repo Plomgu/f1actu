@@ -52,6 +52,98 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "ferrari-massimo-rivola-offre-succession-vasseur",
+    category: "Coulisses",
+    title: "Ferrari : Massimo Rivola, l'homme du MotoGP pour succéder à Vasseur ?",
+    lead:
+      "Selon la presse italienne, Ferrari aurait fait une offre à Massimo Rivola, le patron d'Aprilia en MotoGP, pour devenir son directeur d'équipe. Stefano Domenicali soutiendrait sa candidature. Mais rien n'est officiel : ni Ferrari, ni Aprilia, ni l'intéressé n'ont confirmé.",
+    cover: {
+      src: "/articles/ferrari-massimo-rivola-offre-succession-vasseur.jpg",
+      alt: "Massimo Rivola, lunettes de soleil rouges et chemise Aprilia Racing, bras croisés sous une tribune",
+      credit: "Massimo Rivola, patron d'Aprilia Racing · Photo : DR",
+      social: "/articles/ferrari-massimo-rivola-offre-succession-vasseur-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-21",
+    tags: ["Ferrari", "Massimo Rivola", "Frédéric Vasseur", "Stefano Domenicali", "Aprilia", "MotoGP", "John Elkann", "Benedetto Vigna", "Saison 2027", "Rumeur"],
+    related: {
+      teams: ["ferrari"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Une semaine après la démission de Frédéric Vasseur, une piste prend de l'épaisseur. Selon le site italien AutoRacer, Ferrari aurait fait une offre formelle à Massimo Rivola pour devenir son nouveau directeur d'équipe. L'information a été reprise par plusieurs médias italiens, qui parlent eux-mêmes de « reconstitutions journalistiques ». Il s'agit donc d'une rumeur : Ferrari n'a communiqué aucun nom.",
+      },
+      { type: "h2", text: "Une offre, mais pas encore de oui" },
+      {
+        type: "p",
+        text:
+          "D'après ces informations, Rivola n'a pas accepté. Il ne discuterait pas d'argent, mais de pouvoir. Avant de revenir à Maranello, il voudrait savoir quelle sera sa marge de manœuvre réelle, et comment s'organiseront ses relations avec le président John Elkann, le directeur général Benedetto Vigna et Antonello Coletta, le patron des programmes d'endurance.",
+      },
+      {
+        type: "quote",
+        text:
+          "Il est peu probable qu'un dirigeant de son expérience vienne à Maranello pour un rôle de façade, avec une marge de manœuvre très limitée par l'organisation actuelle.",
+        author: "AutoRacer, cité par F1 Chronicle",
+      },
+      {
+        type: "p",
+        text:
+          "Ferrari aurait déjà commencé à réfléchir à la question. Selon la même source, la Scuderia envisagerait de revoir son organigramme pour laisser plus de place à un directeur d'équipe fort, Coletta pouvant hériter d'un rôle de supervision. Rien de tout cela n'est confirmé.",
+      },
+      { type: "h2", text: "Domenicali en soutien" },
+      {
+        type: "p",
+        text:
+          "Autre élément rapporté ce week-end : Stefano Domenicali, le patron de la F1, verrait d'un bon œil l'arrivée de Rivola. Les deux hommes se connaissent bien : quand Rivola est devenu directeur sportif de Ferrari en 2009, c'est Domenicali qui dirigeait l'équipe. Ce soutien n'a été évoqué que par une seule source, et Domenicali ne s'est pas exprimé.",
+      },
+      {
+        type: "p",
+        text:
+          "Son avis compte, sans être décisif : le choix appartient à Ferrari, et donc à John Elkann et Benedetto Vigna, qui supervise l'équipe par intérim. Mais Domenicali pourrait faciliter les choses côté MotoGP. Depuis 2025, la F1 et le MotoGP appartiennent au même propriétaire, Liberty Media. Rivola vient par ailleurs de terminer son mandat de deux ans à la tête de l'association des constructeurs MotoGP, ce qui lève un obstacle de plus.",
+      },
+      { type: "h2", text: "Pourquoi Rivola ?" },
+      {
+        type: "p",
+        text:
+          "Né à Faenza en 1971, Massimo Rivola a fait toute sa carrière en sport automobile avant de passer à la moto. Il a débuté chez Minardi en 2000, l'année des débuts de Fernando Alonso en F1, puis a suivi l'équipe devenue Toro Rosso jusqu'en 2008, avec Sebastian Vettel. Il a ensuite passé dix ans chez Ferrari, d'abord comme directeur sportif, puis à la tête de la Ferrari Driver Academy, où il a fait signer Charles Leclerc.",
+      },
+      {
+        type: "p",
+        text:
+          "Depuis janvier 2019, il dirige Aprilia Racing. Il a transformé une équipe longtemps en retrait en championne : en 2026, Aprilia a remporté ses premiers titres en MotoGP, chez les constructeurs comme chez les équipes. Un profil de bâtisseur, qui connaît Maranello de l'intérieur, et qui manque justement à Ferrari.",
+      },
+      {
+        type: "p",
+        text:
+          "Les autres pistes se sont refroidies. Antonello Coletta aurait fait savoir qu'il préférait rester dans l'endurance. Les rumeurs autour de Christian Horner sont retombées. Le directeur d'équipe adjoint, Jérôme d'Ambrosio, n'a pas été choisi pour l'intérim. Quant à Andrea Stella, il est sous contrat avec McLaren.",
+      },
+      { type: "h2", text: "Ce qu'il faut retenir" },
+      {
+        type: "list",
+        items: [
+          "Officiel : Frédéric Vasseur a démissionné, Benedetto Vigna assure l'intérim, et Ferrari veut un nouveau directeur avant la saison 2027.",
+          "Rumeur : Ferrari aurait fait une offre à Massimo Rivola, selon AutoRacer. Il n'aurait pas encore accepté.",
+          "Rumeur : Rivola demanderait des garanties sur son autonomie, plus que sur son salaire.",
+          "Rumeur : Stefano Domenicali soutiendrait sa candidature, selon une seule source.",
+          "Aucune confirmation de Ferrari, d'Aprilia ni de Rivola.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Selon la presse italienne, Ferrari espère trancher dans les premières semaines de 2027. Le calendrier est serré : les livrées seront présentées le 18 février à Milan, et le premier Grand Prix aura lieu le 14 mars à Bahreïn. D'autres candidats, internes ou externes, resteraient à l'étude si les discussions avec Rivola échouaient.",
+      },
+    ],
+    sources: [
+      { name: "F1 Chronicle (Yahoo Sports) — Ferrari makes team principal offer to Massimo Rivola, he places a condition before signing", url: "https://sports.yahoo.com/f1/articles/ferrari-makes-team-principal-offer-212854704.html" },
+      { name: "QuiFinanza — Ferrari punta su Rivola di Aprilia come team principal: cosa chiede", url: "https://quifinanza.it/sport-economy/ferrari-rivola-team-principal-offerta-aprilia/1028572/" },
+      { name: "F1 Live Pulse — Domenicali reportedly backs Rivola as Ferrari's new boss", url: "https://blog.f1livepulse.com/domenicali-backs-rivola-ferrari-team-principal-report" },
+      { name: "Flashscore — Why Massimo Rivola is most likely to be the next Ferrari team principal", url: "https://www.flashscore.com/news/why-massimo-rivola-is-most-likely-to-be-the-next-ferrari-team-principal/xhpnm0p2/" },
+    ],
+  },
+  {
     slug: "calendrier-hiver-f1-2027-toutes-les-dates",
     category: "Saison 2027",
     title: "Hiver 2027 : toutes les dates jusqu'au premier Grand Prix",
