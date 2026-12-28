@@ -19,6 +19,8 @@ export type ArticleBlock =
       note?: string;
       /** Écart affiché par rapport au premier de la liste (défaut) ou au précédent. */
       gapFrom?: "first" | "previous";
+      /** Unité affichée après chaque valeur (défaut : « pts »). */
+      unit?: string;
       rows: { position: number; name: string; team: string; points: number; color: string; highlight?: boolean }[];
     };
 
@@ -51,6 +53,297 @@ export type Article = {
 };
 
 export const articles: Article[] = [
+  {
+    slug: "verstappen-a-failli-arreter-f1-2026-retraite",
+    category: "People",
+    title: "Verstappen : « Je pensais sérieusement à arrêter » – le champion a failli quitter la F1 en 2026",
+    lead:
+      "Max Verstappen a sérieusement pensé à prendre sa retraite au début de la saison 2026. Il ne supportait pas le nouveau règlement moteur et avait même prévenu ses proches que ce serait peut-être sa dernière année. Quelques mois plus tard, il prolongeait chez Red Bull jusqu'en 2030.",
+    cover: {
+      src: "/articles/verstappen-a-failli-arreter-f1-2026.jpg",
+      alt: "Illustration : Max Verstappen, pensif, la main sous le menton, devant un écran montrant 2026, « Retraite ? » et le V8 de 2030",
+      credit: "Illustration : DR",
+      social: "/articles/verstappen-a-failli-arreter-f1-2026-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-28",
+    tags: ["Max Verstappen", "Red Bull", "Retraite", "Règlement 2026", "V8", "Règlement 2030", "Kelly Piquet", "Jos Verstappen", "Saison 2026"],
+    related: {
+      drivers: ["max-verstappen", "kimi-antonelli"],
+      teams: ["redbull"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "La Formule 1 est passée tout près de perdre sa plus grande star. Dans un entretien de fin d'année à Motorsport.com, relayé ce week-end par de nombreux médias, Max Verstappen raconte qu'il a sérieusement envisagé d'arrêter au début de la saison 2026. Le quadruple champion du monde ne supportait pas les nouvelles règles, et il l'avait dit à ses proches.",
+      },
+      {
+        type: "quote",
+        text: "Au début de la saison, j'y ai pensé sérieusement, et assez souvent.",
+        author: "Max Verstappen, à Motorsport.com",
+      },
+      { type: "h2", text: "« Ça pourrait bien être ma dernière année »" },
+      {
+        type: "p",
+        text:
+          "Verstappen n'a pas gardé ses doutes pour lui. Il en a parlé à sa compagne Kelly Piquet, à son père Jos et à son manager Raymond Vermeulen. Chez Red Bull, la direction voulait ouvrir tôt les discussions sur la suite de son contrat. Il leur a demandé d'attendre.",
+      },
+      {
+        type: "quote",
+        text:
+          "J'ai même dit à la maison : « Ça pourrait bien être ma dernière année. » Pas seulement à Kelly, mais aussi à mon père et à Raymond.",
+        author: "Max Verstappen",
+      },
+      {
+        type: "quote",
+        text: "Mettons ces discussions en pause, parce que je ne sais vraiment pas ce que je veux en ce moment.",
+        author: "Max Verstappen, à Red Bull en début de saison",
+      },
+      { type: "h2", text: "Un règlement « insupportable »" },
+      {
+        type: "p",
+        text:
+          "En cause : les moteurs de 2026, dont la puissance vient à peu près pour moitié du moteur thermique et pour moitié de la partie électrique. Dès les essais d'hiver, Verstappen avait critiqué ces monoplaces obligées de gérer leur énergie en permanence. Il les avait comparées à une « Formule E sous stéroïdes ». Les premières courses, en Australie, en Chine et au Japon, ont été particulièrement pénibles pour lui.",
+      },
+      {
+        type: "quote",
+        text: "Je trouvais simplement que toute la formule était tellement mauvaise. C'était juste insupportable.",
+        author: "Max Verstappen",
+      },
+      {
+        type: "p",
+        text:
+          "Le Néerlandais insiste : il ne s'agissait pas de résultats. « Ce n'était pas une question de me dire : j'ai besoin de ces changements pour que ça aille mieux pour moi », explique-t-il. « Je tiens à ce sport. Et je sais que je peux être rapide avec ce que nous avons. »",
+      },
+      { type: "h2", text: "Ce qui l'a fait rester" },
+      {
+        type: "p",
+        text:
+          "Le tournant n'a pas été immédiat. La FIA a apporté de premières corrections avant le Grand Prix de Miami, mais Verstappen avoue qu'il a continué à y penser après. Il a surtout eu de nombreuses discussions avec la F1 et la FIA, qui ont accepté d'aller plus loin : moins de puissance électrique en 2027 et 2028, plus de place pour le moteur thermique, puis le retour des V8 en 2030.",
+      },
+      {
+        type: "quote",
+        text: "Ils ont toujours été ouverts à ces discussions.",
+        author: "Max Verstappen, à propos de la F1 et de la FIA",
+      },
+      {
+        type: "p",
+        text:
+          "Fin novembre, la FIA a fixé le calendrier de ce retour : gel des V6 hybrides à la mi-2028, premiers essais des V8 au banc la même année, et arrivée en course en 2030. 2030, c'est aussi la dernière année de son nouveau contrat avec Red Bull.",
+      },
+      { type: "h2", text: "Prolongé jusqu'en 2030, vice-champion du monde" },
+      {
+        type: "keyFigures",
+        title: "La saison 2026 de Verstappen",
+        items: [
+          { value: "2e", label: "au championnat, derrière Kimi Antonelli" },
+          { value: "341", label: "points" },
+          { value: "5", label: "victoires, toutes dans les 8 dernières courses" },
+          { value: "2030", label: "fin de son contrat avec Red Bull" },
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "En août, avant le Grand Prix des Pays-Bas, Red Bull a annoncé sa prolongation jusqu'à fin 2030. Sur la piste, la saison a fini par tourner. Sans victoire lors des 15 premières courses, Verstappen en a remporté cinq lors des huit dernières, dont la finale à Abou Dhabi. Il termine vice-champion du monde derrière Kimi Antonelli.",
+      },
+      {
+        type: "p",
+        text:
+          "Ses mots montrent tout de même que rien n'est acquis. « Ils ne feront pas ce choix à ma place », prévient-il, en rappelant qu'il réfléchit toujours très longuement avant de décider. Verstappen n'a jamais caché qu'il ne courrait pas éternellement. Cette fois, la F1 a changé ses règles avant qu'il ne parte.",
+      },
+    ],
+    sources: [
+      { name: "PlanetF1 — 'Unbearable' rules prompted Max Verstappen F1 retirement talks", url: "https://planetf1.com/news/max-verstappen-f1-2026-rules-retirement" },
+      { name: "MotorBiscuit — Verstappen reveals he told his family 2026 might be his last year in F1", url: "https://www.motorbiscuit.com/verstappen-reveals-he-told-his-family-2026-might-be-his-last-year-in-f1/" },
+      { name: "TheJudge13 — Max Verstappen admits he came close to quitting Formula 1 during 2026 season", url: "https://thejudge13.com/2026/12/28/max-verstappen-reveals-how-close-he-came-to-quitting-formula-1-2026/" },
+    ],
+  },
+  {
+    slug: "ferrari-sans-patron-janvier-horner-rivola",
+    category: "Coulisses",
+    title: "Ferrari sans patron jusqu'en janvier : Horner revient dans la course face à Rivola",
+    lead:
+      "Ferrari ne nommera pas son nouveau directeur d'équipe avant la reprise, début janvier. Selon la presse italienne, John Elkann aurait repris contact avec Christian Horner, alors que Massimo Rivola pose ses conditions. Deux profils, deux visions de la Scuderia. Rien n'est officiel.",
+    cover: {
+      src: "/articles/ferrari-sans-patron-horner-rivola.jpg",
+      alt: "Illustration : Christian Horner en veste Red Bull et un homme en veste Aprilia Racing, de part et d'autre de l'entrée de l'usine Ferrari",
+      credit: "Illustration : DR",
+      social: "/articles/ferrari-sans-patron-horner-rivola-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-28",
+    tags: ["Ferrari", "Christian Horner", "Massimo Rivola", "John Elkann", "Benedetto Vigna", "Jérôme d'Ambrosio", "Frédéric Vasseur", "Saison 2027", "Rumeur"],
+    related: {
+      teams: ["ferrari", "redbull"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Deux semaines après la démission de Frédéric Vasseur, Ferrari n'a toujours pas de directeur d'équipe, et n'en aura pas avant janvier. Depuis notre article du 21 décembre, qui faisait de Massimo Rivola le favori, la situation a changé : selon la Gazzetta dello Sport et le Corriere della Sera, Christian Horner est revenu dans la course.",
+      },
+      { type: "h2", text: "Ce qui est confirmé" },
+      {
+        type: "p",
+        text:
+          "Frédéric Vasseur a démissionné le 14 décembre, avec effet immédiat, pour « raisons personnelles ». Le directeur général de Ferrari, Benedetto Vigna, assure l'intérim. Ferrari s'est engagée à nommer un successeur avant le début de la saison 2027, et Vigna a précisé qui déciderait.",
+      },
+      {
+        type: "quote",
+        text: "John et moi déciderons.",
+        author: "Benedetto Vigna, le 16 décembre, à propos du choix du successeur de Vasseur",
+      },
+      { type: "h2", text: "Pause jusqu'au 6 janvier" },
+      {
+        type: "p",
+        text:
+          "Selon la Gazzetta dello Sport, reprise par PlanetF1, la décision est en suspens jusqu'à la réouverture de la Gestione Sportiva, le département course de Ferrari, fermé du 23 décembre au 6 janvier. D'autres sources évoquent plutôt la mi-janvier. Les discussions, elles, peuvent continuer pendant les fêtes. Le temps presse : la nouvelle Ferrari doit être présentée le 17 février.",
+      },
+      { type: "h2", text: "Horner, l'homme politique du paddock" },
+      {
+        type: "p",
+        text:
+          "D'après la presse italienne, John Elkann aurait repris contact avec Christian Horner. Les deux hommes auraient déjà échangé en 2022, quand Ferrari cherchait un remplaçant à Mattia Binotto. Libre depuis son licenciement de Red Bull en juillet 2025, l'Anglais a un bilan que personne n'égale parmi les candidats : vingt ans à la tête de Red Bull, six titres constructeurs et huit titres pilotes.",
+      },
+      {
+        type: "p",
+        text:
+          "Mais Horner a un prix, et pas seulement financier. Il a toujours dit qu'il voulait des parts dans l'équipe qu'il dirigerait, tout en se disant prêt à faire une exception pour Ferrari. Selon plusieurs médias, il demanderait une large autonomie, peu d'interférences de la direction et un contrat de longue durée. C'est un homme de pouvoir, habile dans les coulisses de la F1, qui a construit Red Bull autour de lui. Ce modèle est très loin de la culture de Maranello.",
+      },
+      { type: "h2", text: "Rivola, l'ancien de la maison" },
+      {
+        type: "p",
+        text:
+          "En face, Massimo Rivola incarne l'option inverse. L'actuel patron d'Aprilia en MotoGP a passé dix ans chez Ferrari, comme directeur sportif puis à la tête de la Ferrari Driver Academy. Il connaît les équipes, la culture de la maison et ses pièges. Selon la Gazzetta, Ferrari lui aurait fait une offre, et il aurait répondu par une liste de conditions. Comme Horner, il veut savoir quelle autonomie il aurait vraiment.",
+      },
+      { type: "h2", text: "Une direction divisée ?" },
+      {
+        type: "p",
+        text:
+          "Selon plusieurs médias, la direction ne serait pas d'accord sur Horner. John Elkann pousserait pour l'Anglais, et Piero Ferrari, le fils du fondateur, le soutiendrait aussi. Benedetto Vigna pencherait plutôt pour Rivola, voire pour une promotion interne de Jérôme d'Ambrosio, le directeur d'équipe adjoint. D'autres observateurs y voient moins une fracture qu'une façon d'explorer deux pistes en parallèle. Ferrari n'a confirmé aucun contact ni aucun désaccord.",
+      },
+      { type: "h2", text: "Ce qu'il faut retenir" },
+      {
+        type: "list",
+        items: [
+          "Officiel : Vasseur a démissionné le 14 décembre, Vigna assure l'intérim, et le successeur sera choisi par Elkann et Vigna avant la saison 2027.",
+          "Rumeur : la décision est suspendue jusqu'à la réouverture de la Gestione Sportiva, le 6 janvier.",
+          "Rumeur : Elkann aurait repris contact avec Christian Horner.",
+          "Rumeur : Massimo Rivola aurait reçu une offre, mais poserait des conditions sur son autonomie.",
+          "Rumeur : la direction serait divisée, Elkann penchant pour Horner, Vigna pour Rivola ou d'Ambrosio.",
+        ],
+      },
+    ],
+    sources: [
+      { name: "PlanetF1 — Ferrari puts Christian Horner, Massimo Rivola team principal decision on hold (d'après la Gazzetta dello Sport et le Corriere della Sera)", url: "https://www.planetf1.com/news/ferrari-team-principal-christian-horner-massimo-rivola-decision" },
+      { name: "F1 Live Pulse — Are Ferrari's bosses really split over the next team principal?", url: "https://blog.f1livepulse.com/ferrari-elkann-vigna-team-principal-split-horner-rivola" },
+      { name: "TheJudge13 — Ferrari's leadership battle deepens as Vigna backs d'Ambrosio and Elkann pursues Horner", url: "https://thejudge13.com/2026/12/28/ferrari-leadership-battle-vigna-dambrosio-elkann-horner-rivola/" },
+    ],
+  },
+  {
+    slug: "salaires-f1-2026-forbes-verstappen-hamilton-antonelli",
+    category: "Business",
+    title: "Salaires F1 2026 : Verstappen devance Hamilton, Antonelli touche 24 M$ de primes",
+    lead:
+      "Selon les estimations de Forbes, Max Verstappen est le pilote le mieux payé de 2026, avec 72,5 millions de dollars. Le paradoxe : Kimi Antonelli, champion du monde, n'est que 6e. Son salaire est modeste, mais il touche la plus grosse prime de la grille.",
+    cover: {
+      src: "/articles/salaires-f1-2026-forbes.jpg",
+      alt: "Infographie des revenus estimés 2026 : Verstappen, Hamilton, Norris, Leclerc, Russell et Antonelli, chacun au-dessus d'une barre à la couleur de son équipe",
+      credit: "Infographie : DR · Chiffres : Forbes (estimations)",
+      social: "/articles/salaires-f1-2026-forbes-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-28",
+    tags: ["Salaires", "Forbes", "Max Verstappen", "Lewis Hamilton", "Kimi Antonelli", "Lando Norris", "Charles Leclerc", "George Russell", "Saison 2026"],
+    related: {
+      drivers: ["max-verstappen", "lewis-hamilton", "lando-norris", "charles-leclerc", "george-russell", "kimi-antonelli"],
+      teams: ["redbull", "ferrari", "mclaren", "mercedes"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Gagner le championnat et gagner le plus d'argent : en F1, ce ne sont pas les mêmes courses. Le dernier classement de Forbes le montre bien. Selon le magazine américain, Max Verstappen a été le pilote le mieux payé de la saison 2026, juste devant Lewis Hamilton. Le champion du monde, Kimi Antonelli, n'arrive qu'en 6e position.",
+      },
+      {
+        type: "p",
+        text:
+          "Précision importante : ce sont des estimations, pas des contrats officiels. Forbes les a établies avec la société spécialisée Formula Money, à partir de documents financiers, d'articles de presse et d'échanges avec des sources du milieu. Elles ne comptent que les revenus liés à la piste, c'est-à-dire le salaire et les primes. Les contrats publicitaires et les affaires personnelles ne sont pas inclus. Les montants sont arrondis au demi-million de dollars, avant impôts et frais d'agent.",
+      },
+      {
+        type: "standings",
+        title: "Revenus estimés en 2026, en millions de dollars (salaire + primes)",
+        note: "Estimations Forbes, hors contrats publicitaires.",
+        unit: "M$",
+        rows: [
+          { position: 1, name: "Max Verstappen", team: "Red Bull", points: 72.5, color: "#1E41FF" },
+          { position: 2, name: "Lewis Hamilton", team: "Ferrari", points: 71.5, color: "#DC0000" },
+          { position: 3, name: "Lando Norris", team: "McLaren", points: 44.5, color: "#FF8700" },
+          { position: 4, name: "Charles Leclerc", team: "Ferrari", points: 31.5, color: "#DC0000" },
+          { position: 5, name: "George Russell", team: "Mercedes", points: 29.5, color: "#00D2BE" },
+          { position: 6, name: "Kimi Antonelli", team: "Mercedes", points: 29, color: "#00D2BE", highlight: true },
+          { position: 7, name: "Fernando Alonso", team: "Aston Martin", points: 24.5, color: "#006F62" },
+          { position: 8, name: "Oscar Piastri", team: "McLaren", points: 17, color: "#FF8700" },
+          { position: 9, name: "Pierre Gasly", team: "Alpine", points: 12.5, color: "#0090FF" },
+          { position: 10, name: "Lance Stroll", team: "Aston Martin", points: 12, color: "#006F62" },
+        ],
+      },
+      { type: "h2", text: "Verstappen et Hamilton, un million d'écart" },
+      {
+        type: "p",
+        text:
+          "Verstappen est en tête pour la cinquième année de suite. Forbes estime son salaire à 65 millions de dollars, auxquels s'ajoutent 7,5 millions de primes, pour un total de 72,5 millions. Hamilton suit à un million près : 71,5 millions, dont 70 millions de salaire fixe et seulement 1,5 million de primes. Depuis la création de ce classement il y a six ans, les deux hommes ont toujours occupé les deux premières places.",
+      },
+      {
+        type: "p",
+        text:
+          "Derrière, l'écart se creuse. Lando Norris, champion 2025, est 3e avec 44,5 millions, dont 14,5 millions de primes. Charles Leclerc gagne 31,5 millions, et George Russell 29,5 millions, grâce à 12,5 millions de primes.",
+      },
+      { type: "h2", text: "Antonelli, le champion à petit salaire" },
+      {
+        type: "keyFigures",
+        title: "Le paradoxe Antonelli",
+        items: [
+          { value: "5 M$", label: "de salaire estimé" },
+          { value: "24 M$", label: "de primes, le record de la grille" },
+          { value: "29 M$", label: "au total, 6e place du classement" },
+          { value: "10", label: "victoires en Grand Prix en 2026" },
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Kimi Antonelli est l'exception du classement. Son salaire, estimé à 5 millions de dollars, est celui d'un jeune pilote, signé avant sa percée. Mais sa saison a fait grimper ses primes : 10 victoires, 18 podiums en 23 courses, et le titre de plus jeune champion du monde de l'histoire, à 20 ans. Résultat : 24 millions de primes selon Forbes, plus que n'importe quel autre pilote. Sans elles, il ne serait même pas dans le top 10.",
+      },
+      {
+        type: "p",
+        text:
+          "Ce paradoxe ne devrait pas durer. Un champion du monde a les arguments pour renégocier. Verstappen, lui, a prolongé en août jusqu'en 2030, et son salaire devrait dépasser les 80 millions de dollars en 2027, selon Crash.net.",
+      },
+      { type: "h2", text: "Un marché qui se tasse" },
+      {
+        type: "p",
+        text:
+          "Au total, les dix pilotes les mieux payés ont gagné 344,5 millions de dollars en 2026, selon Forbes. C'est 5 % de moins qu'en 2025, mais 63 % de plus qu'il y a cinq ans. Une seule nouvelle tête dans le top 10 : Pierre Gasly, qui prend la place de Carlos Sainz. Les salaires des pilotes ne sont pas soumis au plafond budgétaire des équipes, ce qui explique ces montants.",
+      },
+      {
+        type: "list",
+        items: [
+          "Verstappen est le mieux payé : 72,5 M$ estimés, dont 65 M$ de salaire.",
+          "Hamilton est 2e à 71,5 M$, presque tout en salaire fixe.",
+          "Antonelli, champion du monde, est 6e avec 29 M$, mais touche la plus grosse prime : 24 M$.",
+          "Ce sont des estimations Forbes, hors contrats publicitaires.",
+        ],
+      },
+    ],
+    sources: [
+      { name: "Forbes (via Yahoo Sports) — Formula 1's highest-paid drivers 2026", url: "https://sports.yahoo.com/f1/articles/formula-1-highest-paid-drivers-113000628.html" },
+      { name: "Crash.net — F1's highest-paid drivers in 2026 revealed", url: "https://www.crash.net/f1/news/1112304/1/f1s-highest-paid-drivers-2026-revealed-where-max-verstappen-lewis-hamilton-and" },
+      { name: "GrandPrix.com — Verstappen tops Forbes F1 pay estimates", url: "https://www.grandprix.com/news/verstappen-tops-forbes-f1-pay-estimates.html" },
+    ],
+  },
   {
     slug: "duels-coequipiers-f1-2026-ferrari-red-bull-mclaren-alpine",
     category: "Stats",

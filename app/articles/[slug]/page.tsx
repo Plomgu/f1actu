@@ -117,6 +117,7 @@ function Block({ block, index }: { block: ArticleBlock; index: number }) {
 
     case "standings": {
       const max = Math.max(...block.rows.map((r) => r.points));
+      const fmt = (n: number) => n.toLocaleString("fr-FR", { maximumFractionDigits: 1 });
       return (
         <aside className="!my-10 rounded-3xl border border-gray-200 bg-white p-5 shadow-lg sm:p-7">
           <div className="text-xs font-bold uppercase tracking-[0.3em] text-[#C41230]">{block.title}</div>
@@ -130,10 +131,10 @@ function Block({ block, index }: { block: ArticleBlock; index: number }) {
                     <span className="ml-2 text-xs text-gray-400">{row.team}</span>
                   </span>
                   <span className="shrink-0 tabular-nums">
-                    <span className="font-black text-[#0A0F1E]">{row.points}</span>
-                    <span className="ml-1 text-xs text-gray-400">pts</span>
+                    <span className="font-black text-[#0A0F1E]">{fmt(row.points)}</span>
+                    <span className="ml-1 text-xs text-gray-400">{block.unit ?? "pts"}</span>
                     {i > 0 && (
-                      <span className="ml-2 inline-block w-10 text-right text-xs font-semibold text-gray-400">−{(block.gapFrom === "previous" ? block.rows[i - 1].points : block.rows[0].points) - row.points}</span>
+                      <span className="ml-2 inline-block w-10 text-right text-xs font-semibold text-gray-400">−{fmt((block.gapFrom === "previous" ? block.rows[i - 1].points : block.rows[0].points) - row.points)}</span>
                     )}
                     {i === 0 && <span className="ml-2 inline-block w-10" />}
                   </span>
