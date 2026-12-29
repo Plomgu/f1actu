@@ -54,6 +54,198 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "red-bull-wache-hodgkinson-prolonges",
+    category: "Coulisses",
+    title: "Red Bull garde ses deux cerveaux techniques : Waché et Hodgkinson prolongés",
+    lead:
+      "Red Bull a annoncé lundi soir que Pierre Waché, son directeur technique, et Ben Hodgkinson, le patron technique de son moteur, ont signé des contrats « à long terme ». Après Max Verstappen et Laurent Mekies, l'équipe verrouille toute sa structure avant 2027.",
+    cover: {
+      src: "/articles/red-bull-wache-hodgkinson-prolonges.jpg",
+      alt: "Les membres de l'équipe Red Bull posent derrière la monoplace bleu nuit, sous le logo Oracle Red Bull Racing",
+      credit: "Présentation de la Red Bull · Photo : DR",
+      social: "/articles/red-bull-wache-hodgkinson-prolonges-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-29",
+    tags: ["Red Bull", "Pierre Waché", "Ben Hodgkinson", "Laurent Mekies", "Max Verstappen", "Red Bull Ford Powertrains", "Saison 2027"],
+    related: {
+      drivers: ["max-verstappen"],
+      teams: ["redbull"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Red Bull a profité de la trêve de Noël pour régler une question importante. Lundi 28 décembre au soir, l'équipe a annoncé que ses deux directeurs techniques avaient signé de nouveaux contrats « à long terme ». Pierre Waché s'occupe du châssis, Ben Hodgkinson du moteur. La durée de ces contrats n'a pas été communiquée.",
+      },
+      {
+        type: "quote",
+        text: "Pierre et Ben sont fondamentaux pour ce que nous construisons chez Red Bull Racing.",
+        author: "Laurent Mekies, directeur de Red Bull",
+      },
+      { type: "h2", text: "Deux piliers, un pour chaque moitié de la voiture" },
+      {
+        type: "p",
+        text:
+          "Pierre Waché, ingénieur français, est arrivé chez Red Bull en 2013 après des passages chez BMW et Sauber. Il est devenu directeur technique en 2018, aux côtés d'Adrian Newey, puis a pris seul la tête de la conception de la voiture après le départ de ce dernier. Son précédent contrat courait jusqu'à fin 2028. Selon PlanetF1, le nouveau le prolonge d'au moins deux ans.",
+      },
+      {
+        type: "p",
+        text:
+          "Ben Hodgkinson est l'homme du moteur. Arrivé en 2022 après près de vingt ans chez Mercedes, il dirige la technique de Red Bull Ford Powertrains, le motoriste créé par Red Bull pour fabriquer ses propres moteurs à Milton Keynes, avec Ford. Son contrat actuel était censé aller jusqu'en 2030. Le nouveau irait au-delà, selon la presse anglaise.",
+      },
+      {
+        type: "quote",
+        text:
+          "Il y a cinq ans, nous sommes partis d'une feuille blanche, avec l'ambition de construire un moteur de F1 capable de gagner des championnats du monde. Gagner des courses n'a jamais été l'objectif final.",
+        author: "Ben Hodgkinson",
+      },
+      { type: "h2", text: "Une saison 2026 qui a tourné" },
+      {
+        type: "p",
+        text:
+          "Ces prolongations récompensent une saison partie de très loin. En 2026, Red Bull disputait sa première année avec son propre moteur, et l'équipe a commencé l'année à près de deux secondes du rythme, selon PlanetF1. Elle n'a gagné aucune des quinze premières courses. Puis la voiture a progressé : Max Verstappen a remporté cinq des huit derniers Grands Prix, dont la finale d'Abou Dhabi, et Red Bull a fini 3e du championnat des constructeurs.",
+      },
+      {
+        type: "keyFigures",
+        title: "Red Bull en 2026",
+        items: [
+          { value: "1re", label: "saison avec son propre moteur, conçu avec Ford" },
+          { value: "5", label: "victoires, toutes dans les 8 dernières courses" },
+          { value: "3e", label: "au championnat des constructeurs, avec 485 points" },
+          { value: "2e", label: "Max Verstappen au championnat pilotes" },
+        ],
+      },
+      {
+        type: "quote",
+        text:
+          "Ce qui me rend particulièrement fier de 2026, c'est la façon dont nos équipes ont répondu aux difficultés. Nous n'avons jamais cessé de croire en notre capacité à redresser la situation.",
+        author: "Laurent Mekies",
+      },
+      {
+        type: "p",
+        text:
+          "Pour Waché, l'avantage est désormais de pouvoir concevoir toute la voiture, châssis et moteur, sous le même toit. « Ce qui m'enthousiasme le plus pour l'avenir, c'est de pouvoir développer la voiture entière comme une seule équipe », explique-t-il. « Il reste beaucoup de potentiel à exploiter. »",
+      },
+      { type: "h2", text: "Red Bull verrouille tout" },
+      {
+        type: "p",
+        text:
+          "Ces deux signatures complètent un puzzle. En août, Max Verstappen a prolongé jusqu'à fin 2030. Mi-octobre, c'était au tour de Laurent Mekies, jusqu'à fin 2031. Avec Waché et Hodgkinson, le pilote, le directeur d'équipe et les deux responsables techniques sont désormais liés à l'équipe pour plusieurs années.",
+      },
+      {
+        type: "p",
+        text:
+          "Le message est clair, au moment où Ferrari cherche encore un directeur d'équipe. Red Bull mise sur la stabilité. Pour Mekies, « la continuité et la stabilité sont des ingrédients importants du succès à long terme ». Il ajoute qu'il faut aussi « l'ambition et le courage de continuer à évoluer ».",
+      },
+      {
+        type: "list",
+        items: [
+          "Officiel : Pierre Waché (châssis) et Ben Hodgkinson (moteur) ont signé des contrats à long terme, sans durée communiquée.",
+          "Selon la presse anglaise, les deux contrats iraient au moins jusqu'en 2030.",
+          "Verstappen est sous contrat jusqu'à fin 2030, Mekies jusqu'à fin 2031.",
+        ],
+      },
+    ],
+    sources: [
+      { name: "RacingNews365 — Red Bull share explanation as two leading figures handed contract extensions", url: "https://racingnews365.com/red-bull-share-explanation-as-two-leading-figures-handed-contract-extensions" },
+      { name: "PlanetF1 — Red Bull sign Pierre Waché and Ben Hodgkinson to major contracts", url: "https://www.planetf1.com/news/red-bull-pierre-wache-ben-hodgkinson-new-contracts" },
+      { name: "F1 Chronicle (Yahoo Sports) — Red Bull confirms contract extensions for two key members ahead of the 2027 F1 season", url: "https://sports.yahoo.com/f1/articles/red-bull-confirms-contract-extensions-051705751.html" },
+      { name: "Speedweek — Red Bull Racing extends contracts of technical directors Waché and Hodgkinson", url: "https://www.speedweek.com/en/a/formula-1/red-bull-racing-extends-contracts-of-technical-directors-wache-and-hodgkinson" },
+    ],
+  },
+  {
+    slug: "f1-2027-ce-qui-change-gestion-energie-fia",
+    category: "Règlement",
+    title: "La FIA reconnaît que la gestion de l'énergie était trop complexe : ce qui change en 2027",
+    lead:
+      "Les F1 de 2026 passaient trop de temps à gérer leur batterie, et la FIA l'admet. En 2027, le moteur thermique reprend de la place, l'électrique en perd, et les Grands Prix seront un peu plus courts. Voici les cinq chiffres à retenir.",
+    cover: {
+      src: "/articles/f1-2027-ce-qui-change.jpg",
+      alt: "Une monoplace de F1 bleu nuit aux couleurs de la FIA, vue de profil",
+      credit: "Maquette de la F1 2026 · Visuel : FIA",
+      social: "/articles/f1-2027-ce-qui-change-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-29",
+    tags: ["Règlement 2027", "FIA", "Nikolas Tombazis", "Moteurs", "Gestion de l'énergie", "MGU-K", "Saison 2027"],
+    related: {
+      teams: ["mercedes", "ferrari", "redbull", "mclaren", "alpine", "rb", "aston-martin", "williams", "audi", "haas", "cadillac"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "C'était la grande critique de la saison 2026 : des pilotes qui lèvent le pied en pleine ligne droite pour recharger leur batterie, et des qualifications où l'on ne pouvait plus attaquer à fond tout un tour. La FIA ne le conteste plus. Son directeur des monoplaces, Nikolas Tombazis, a reconnu que la gestion de l'énergie était devenue « bien plus complexe que nous le voudrions ».",
+      },
+      {
+        type: "p",
+        text:
+          "La réponse est déjà écrite. Dès les premières courses de 2026, la FIA, la F1, les équipes et les motoristes ont discuté des corrections à apporter. Un accord a été trouvé en juin, pour 2027 et 2028. L'objectif officiel : régler les problèmes de gestion de l'énergie et rendre les qualifications « plus à fond ».",
+      },
+      {
+        type: "keyFigures",
+        title: "F1 2027 : 5 chiffres pour comprendre",
+        items: [
+          { value: "420 kW", label: "pour le moteur thermique, contre 400 kW en 2026" },
+          { value: "300 kW", label: "pour la partie électrique (MGU-K), contre 350 kW" },
+          { value: "58/42", label: "le partage thermique/électrique, contre 53/47" },
+          { value: "290 km", label: "la distance d'un Grand Prix, contre 305 km" },
+          { value: "4 jours", label: "d'essais d'hiver, au lieu de 3" },
+        ],
+      },
+      { type: "h2", text: "1. Plus de moteur thermique : 420 kW" },
+      {
+        type: "p",
+        text:
+          "Le V6 gagne 20 kW, soit environ 27 chevaux. Pour y arriver, le débit de carburant autorisé augmente de 5 %. C'est le cœur de la réforme : donner plus de puissance à la partie qui ne dépend pas de la batterie, pour que les pilotes aient moins à gérer.",
+      },
+      { type: "h2", text: "2. Moins d'électrique : 300 kW" },
+      {
+        type: "p",
+        text:
+          "Le moteur électrique (MGU-K) passe de 350 à 300 kW en utilisation normale. La batterie se vide donc moins vite, et les pilotes n'auront plus à lever le pied aussi souvent. Le mode dépassement reste à 350 kW : ce bouton vaudra 50 kW de plus que la puissance normale. La voiture pourra aussi récupérer plus d'énergie au freinage : 375 kW au lieu de 350.",
+      },
+      { type: "h2", text: "3. Un nouveau partage : 58/42" },
+      {
+        type: "p",
+        text:
+          "En 2026, la puissance venait à 53 % du moteur thermique et à 47 % de l'électrique, presque moitié-moitié. En 2027, ce sera 58/42. Le mouvement continuera en 2028, avec un V6 à 450 kW, un débit de carburant augmenté de 13 % et un partage de 60/40. Ce sera la dernière étape avant l'arrivée des V8, prévue en 2030.",
+      },
+      { type: "h2", text: "4. Des Grands Prix plus courts : 290 km" },
+      {
+        type: "p",
+        text:
+          "Plus de puissance thermique veut dire plus d'essence brûlée. Pour éviter d'alourdir les voitures avec de plus gros réservoirs, la distance des Grands Prix passe de 305 à 290 km. La mesure ne vaut que pour 2027. Monaco garde sa distance habituelle d'environ 260 km.",
+      },
+      { type: "h2", text: "5. Un jour d'essais de plus : 4 jours" },
+      {
+        type: "p",
+        text:
+          "Avec ces changements, les équipes auront besoin de rouler davantage avant la saison. Les essais d'hiver passent de trois à quatre jours. Ils auront lieu à Bahreïn, du 24 au 27 février, avant le premier Grand Prix, le 14 mars, sur le même circuit.",
+      },
+      { type: "h2", text: "Aussi au programme" },
+      {
+        type: "list",
+        items: [
+          "Aérodynamique : moins d'appui, avec un fond plat et un aileron arrière revus, car trop d'appui fait aussi consommer plus d'énergie en virage.",
+          "Interruptions de course : la fenêtre de trois heures est remplacée par une heure d'arrêt fixe. La limite de deux heures de course reste.",
+          "2028 : nouvelle étape vers plus de thermique, avant les V8 de 2030.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Ces règles ne régleront pas tout. Les pilotes devront encore gérer leur énergie, mais moins qu'en 2026. Max Verstappen, qui a failli arrêter à cause de ce règlement, avait salué l'ouverture de la FIA. Rendez-vous à Bahreïn pour voir si la correction suffit.",
+      },
+    ],
+    sources: [
+      { name: "Formula 1 — Agreement reached on proposed F1 regulatory changes for 2027 and 2028", url: "https://www.formula1.com/en/latest/article/agreement-reached-on-proposed-f1-regulatory-changes-for-2027-and-2028.dlv3dZcWoXsXGbhw2WWyb" },
+      { name: "F1 Chronicle (Yahoo Sports) — 2027 Formula 1 rule changes explained", url: "https://sports.yahoo.com/f1/articles/2027-formula-1-rule-changes-030000285.html" },
+      { name: "MPP Society — F1 2027 regulations: more engine, less battery, 290 km races", url: "https://mppsociety.com/f1-2027-regulations-more-engine-290km-races/" },
+    ],
+  },
+  {
     slug: "verstappen-a-failli-arreter-f1-2026-retraite",
     category: "People",
     title: "Verstappen : « Je pensais sérieusement à arrêter » – le champion a failli quitter la F1 en 2026",
