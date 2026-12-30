@@ -54,6 +54,316 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "verstappen-pilote-annee-patrons-ecurie-2026-antonelli",
+    category: "Classement",
+    title: "Verstappen élu pilote de l'année par les patrons d'écurie, devant le champion Antonelli",
+    lead:
+      "Pour la sixième saison de suite, les directeurs d'écurie placent Max Verstappen en tête de leur classement annuel. Kimi Antonelli, pourtant champion du monde, n'est que 2e. Bonne nouvelle pour la France : Isack Hadjar et Pierre Gasly sont tous les deux dans le top 10.",
+    cover: {
+      src: "/articles/top-10-patrons-ecurie-2026.jpg",
+      alt: "Le circuit de Yas Marina au coucher du soleil, sous un ciel orange et violet, projecteurs allumés",
+      credit:
+        "Le circuit de Yas Marina au coucher du soleil, en 2014 · Photo : Cesar I. Martins / Wikimedia Commons, licence CC BY 2.0, recadrée",
+      social: "/articles/top-10-patrons-ecurie-2026-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-30",
+    tags: ["Max Verstappen", "Kimi Antonelli", "Isack Hadjar", "Pierre Gasly", "Lando Norris", "Lewis Hamilton", "Liam Lawson", "Classement des patrons", "Saison 2026"],
+    related: {
+      drivers: ["max-verstappen", "kimi-antonelli", "lando-norris", "lewis-hamilton", "liam-lawson", "george-russell", "fernando-alonso", "charles-leclerc", "isack-hadjar", "pierre-gasly"],
+      teams: ["redbull", "mercedes", "alpine"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Le champion du monde n'est pas toujours le meilleur pilote. C'est en tout cas l'avis des directeurs d'écurie. Comme chaque fin d'année, Formula1.com leur a demandé de classer, de façon anonyme, les dix meilleurs pilotes de la saison. Le résultat, publié le 29 décembre, place Max Verstappen en tête, devant Kimi Antonelli, qui a pourtant remporté le titre.",
+      },
+      {
+        type: "p",
+        text:
+          "Le principe est simple : chaque patron établit son top 10, et les places rapportent des points comme en course, de 25 pour le premier à 1 pour le dixième. Neuf directeurs ont participé. Ferrari, qui cherche toujours un successeur à Frédéric Vasseur, et Cadillac n'étaient pas représentés.",
+      },
+      { type: "h2", text: "Le top 10 des patrons" },
+      {
+        type: "list",
+        items: [
+          "1. Max Verstappen (Red Bull)",
+          "2. Kimi Antonelli (Mercedes), champion du monde",
+          "3. Lando Norris (McLaren)",
+          "4. Lewis Hamilton (Ferrari)",
+          "5. Liam Lawson (Racing Bulls)",
+          "6. George Russell (Mercedes)",
+          "7. Fernando Alonso (Aston Martin)",
+          "8. Charles Leclerc (Ferrari)",
+          "9. Isack Hadjar (Red Bull)",
+          "10. Pierre Gasly (Alpine)",
+        ],
+      },
+      { type: "h2", text: "Le champion n'est pas le meilleur ?" },
+      {
+        type: "p",
+        text:
+          "Antonelli a dominé la saison : 10 victoires, 442 points et le titre de plus jeune champion du monde de l'histoire. Mais les patrons ont surtout retenu la deuxième moitié de saison de Verstappen. Sur les onze dernières courses, le Néerlandais a signé dix podiums et cinq victoires, dont la finale à Abou Dhabi, avec une Red Bull qui partait de très loin.",
+      },
+      {
+        type: "keyFigures",
+        title: "Verstappen sur les 11 dernières courses",
+        items: [
+          { value: "10", label: "podiums" },
+          { value: "5", label: "victoires" },
+          { value: "6", label: "saisons de suite en tête du vote des patrons" },
+          { value: "2e", label: "au championnat, derrière Antonelli" },
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Ce vote récompense donc le pilotage plus que le résultat. Ce n'est pas nouveau : en 2025 déjà, Verstappen était en tête alors que le titre était revenu à Lando Norris. Cette année, Norris est 3e, devant Lewis Hamilton, qui fait son retour dans le classement.",
+      },
+      { type: "h2", text: "Hadjar et Gasly, les deux Français du top 10" },
+      {
+        type: "p",
+        text:
+          "Isack Hadjar termine 9e, comme l'an dernier. Pour sa première saison chez Red Bull, à côté de Verstappen, le Français a marqué 130 points, signé trois podiums et décroché sa première pole position à Abou Dhabi. Le duel avec son coéquipier a été très déséquilibré, mais Formula1.com parle d'une première saison « encourageante ». Il a aussi manqué trois Grands Prix en cours de saison, blessé au poignet.",
+      },
+      {
+        type: "p",
+        text:
+          "Pierre Gasly fait son entrée dans le classement, à la 10e place. Il est le seul pilote Alpine retenu. Avec une voiture qui ne jouait pas les premiers rôles, il a marqué 54 points et offert à l'équipe sa seule pole position de l'année, à Monza. Il a aussi dominé son coéquipier Franco Colapinto en qualifications, 18 fois sur 23.",
+      },
+      { type: "h2", text: "Les surprises : Lawson 5e, Alonso 7e, Piastri absent" },
+      {
+        type: "p",
+        text:
+          "Liam Lawson est la belle surprise du classement : 5e, devant George Russell, après la meilleure saison de sa carrière avec Racing Bulls. Fernando Alonso est 7e, alors qu'il n'a marqué que 7 points avec une Aston Martin en grande difficulté : les patrons jugent le pilote, pas la voiture. Charles Leclerc n'est que 8e, quatre places derrière son coéquipier Hamilton.",
+      },
+      {
+        type: "p",
+        text:
+          "Le grand absent est Oscar Piastri. 3e du vote l'an dernier, l'Australien sort complètement du top 10, malgré sa 7e place au championnat. Carlos Sainz, Oliver Bearman et Nico Hülkenberg disparaissent aussi du classement.",
+      },
+      {
+        type: "list",
+        items: [
+          "Verstappen élu pilote de l'année par les patrons pour la 6e fois de suite.",
+          "Antonelli, champion du monde, est 2e.",
+          "Deux Français dans le top 10 : Hadjar 9e, Gasly 10e.",
+          "Ferrari et Cadillac n'ont pas participé au vote.",
+        ],
+      },
+    ],
+    sources: [
+      { name: "Formula1.com — The F1 team bosses choose their top 10 drivers of 2026", url: "https://www.formula1.com/en/latest/article/exclusive-the-f1-team-bosses-choose-their-top-10-drivers-of-2026.1qfFMIiQemefd1G7bFCR1h" },
+      { name: "PlanetF1 — Best driver of F1 2026 selected in anonymous team principal vote", url: "https://www.planetf1.com/news/f1-2026-best-driver-team-principals-anonymous-vote" },
+      { name: "GPFans — F1 team principals ranked every driver in 2026", url: "https://www.gpfans.com/en/f1-news/1094729/f1-team-principals-ranked-2026-drivers-surprises-verstappen-antonelli-norris-alonso/" },
+    ],
+  },
+  {
+    slug: "ferrari-succession-vasseur-jerome-dambrosio-outsider",
+    category: "Coulisses",
+    title: "Succession de Vasseur : d'Ambrosio, l'outsider qui monte chez Ferrari",
+    lead:
+      "Selon la presse italienne et belge, Jérôme d'Ambrosio, directeur adjoint de Ferrari, gagnerait du terrain face à Christian Horner et Massimo Rivola. C'est une rumeur : Ferrari n'a rien confirmé. Portrait d'un ancien pilote devenu dirigeant, surnommé « Toto Wolff Junior ».",
+    cover: {
+      src: "/articles/ferrari-jerome-dambrosio-outsider.jpg",
+      alt: "Jérôme d'Ambrosio, lunettes et oreillette, bras croisés dans un garage de Formula E",
+      credit:
+        "Jérôme d'Ambrosio, alors patron de Venturi, au e-Prix de Berlin 2022 · Photo : F1editor22 / Wikimedia Commons, licence CC BY-SA 4.0, recadrée",
+      social: "/articles/ferrari-jerome-dambrosio-outsider-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-30",
+    tags: ["Ferrari", "Jérôme d'Ambrosio", "Frédéric Vasseur", "Benedetto Vigna", "Christian Horner", "Massimo Rivola", "Toto Wolff", "Saison 2027", "Rumeur"],
+    related: {
+      drivers: ["lewis-hamilton", "charles-leclerc"],
+      teams: ["ferrari", "mercedes"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Il n'était pas le nom le plus cité. Il pourrait devenir le plus sérieux. Depuis quelques jours, la presse italienne et belge place Jérôme d'Ambrosio parmi les favoris pour succéder à Frédéric Vasseur. Le Belge est déjà dans la maison : il est directeur d'équipe adjoint de Ferrari depuis octobre 2024.",
+      },
+      { type: "h2", text: "Ce qui est confirmé, ce qui est une rumeur" },
+      {
+        type: "list",
+        items: [
+          "Officiel : Frédéric Vasseur a démissionné le 14 décembre, pour « raisons personnelles ».",
+          "Officiel : le directeur général de Ferrari, Benedetto Vigna, assure l'intérim. Le successeur sera nommé avant le début de la saison 2027.",
+          "Rumeur : d'Ambrosio gagnerait du terrain sur Christian Horner et Massimo Rivola.",
+          "Rumeur : la piste Rivola se serait refroidie.",
+          "Rumeur : on devrait en savoir plus à partir du 6 janvier, à la réouverture de la Gestione Sportiva.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Selon la Gazzetta dello Sport, citée par Motorsport Week, d'Ambrosio a désormais « les mêmes chances » que Horner et Rivola. La DH le décrit « en embuscade », avec le soutien de Benedetto Vigna. Le site italien AutoRacer, repris par GPFans, explique pourquoi : promouvoir le Belge permettrait de garder l'organisation actuelle, et à Vigna de rester proche de la gestion de l'équipe. Face à lui, Horner réclamerait les pleins pouvoirs, et Rivola aurait posé une longue liste de conditions.",
+      },
+      {
+        type: "p",
+        text:
+          "Le président John Elkann, lui, préférerait un profil plus politique, capable de peser face à la F1, à la FIA et aux rivaux. Il pencherait toujours pour Horner. La décision finale devra passer par lui. Ferrari n'a confirmé aucun nom.",
+      },
+      { type: "h2", text: "Un ancien pilote de F1" },
+      {
+        type: "p",
+        text:
+          "Né le 27 décembre 1985 à Etterbeek, près de Bruxelles, Jérôme d'Ambrosio a d'abord été pilote. Après la GP2, il débute en F1 en 2011 chez Virgin, aux côtés de Timo Glock, et termine 16 des 19 courses de la saison. En 2012, il devient pilote de réserve chez Lotus, et dispute un dernier Grand Prix à Monza, en remplacement de Romain Grosjean. Au total : 20 Grands Prix en F1.",
+      },
+      {
+        type: "keyFigures",
+        title: "Jérôme d'Ambrosio en bref",
+        items: [
+          { value: "20", label: "Grands Prix de F1 (Virgin 2011, Lotus 2012)" },
+          { value: "3", label: "victoires en Formula E" },
+          { value: "2021", label: "devient patron de l'équipe Venturi en Formula E" },
+          { value: "2024", label: "arrive chez Ferrari comme directeur adjoint" },
+        ],
+      },
+      { type: "h2", text: "La Formula E, puis le bureau" },
+      {
+        type: "p",
+        text:
+          "C'est en Formula E que d'Ambrosio se fait un nom. De 2014 à 2020, chez Dragon puis chez Mahindra, il remporte trois courses : Berlin en 2015, Mexico en 2016 et Marrakech en 2019. À la fin de sa carrière de pilote, il passe directement dans le management. Il rejoint Venturi comme directeur adjoint, puis en devient le directeur d'équipe fin 2021.",
+      },
+      { type: "h2", text: "« Toto Wolff Junior »" },
+      {
+        type: "p",
+        text:
+          "En 2023, Mercedes le recrute. Officiellement directeur du développement des pilotes, il travaille surtout comme bras droit de Toto Wolff. Fin 2023, il assure même une partie de son rôle en piste, pendant que Wolff se remet d'une opération du genou. Dans le paddock, on le voit alors comme un successeur possible de Wolff. D'où le surnom que lui donne la DH : « Toto Wolff Junior ».",
+      },
+      {
+        type: "p",
+        text:
+          "En mai 2024, Ferrari l'arrache à Mercedes, en même temps que l'ingénieur Loïc Serra. Il arrive à Maranello le 1er octobre 2024, comme directeur d'équipe adjoint et responsable de la Ferrari Driver Academy. Il a déjà remplacé Vasseur sur le muret, lors du Grand Prix d'Autriche 2025. Et il connaît bien Lewis Hamilton, avec qui il a travaillé chez Mercedes. Selon la Gazzetta, les deux hommes ont une « très bonne relation ».",
+      },
+      { type: "h2", text: "Ses points faibles" },
+      {
+        type: "p",
+        text:
+          "Le profil a ses limites. D'Ambrosio n'a jamais dirigé seul une équipe de F1, et son seul poste de numéro un était en Formula E. Face à Horner et ses vingt ans à la tête de Red Bull, ou à Rivola et ses titres avec Aprilia, il fait figure de choix de continuité, pas de rupture. Pour ses partisans, c'est justement un atout : Ferrari éviterait un nouveau changement complet de méthode, à trois mois de la saison 2027.",
+      },
+      {
+        type: "p",
+        text:
+          "Réponse attendue en janvier. La présentation de la nouvelle Ferrari est prévue le 17 février, et le premier Grand Prix le 14 mars à Bahreïn.",
+      },
+    ],
+    sources: [
+      { name: "DH — Jérôme d'Ambrosio, surnommé « Toto Wolff Junior », en embuscade pour devenir le nouveau directeur de Ferrari", url: "https://www.dhnet.be/sports/moteurs/formule-1/2026/12/28/f1-le-belge-jerome-dambrosio-surnomme-toto-wolff-junior-en-embuscade-pour-devenir-le-nouveau-directeur-de-ferrari-P6O63B4F6VFGFKWKKOMW3MADO4/" },
+      { name: "Motorsport Week — Christian Horner faces 'serious' F1 rival for Ferrari job (d'après la Gazzetta dello Sport)", url: "https://www.motorsportweek.com/2026/12/29/christian-horner-ferrari-f1-rival/" },
+      { name: "GPFans — Ferrari split on Lewis Hamilton's new F1 boss as new contender emerges (d'après AutoRacer)", url: "https://www.gpfans.com/en/f1-news/1094633/f1-ferrari-team-principal-new-jerome-dambrosio-lewis-hamilton-boss/" },
+      { name: "PlanetF1 — Ferrari puts Christian Horner, Massimo Rivola team principal decision on hold", url: "https://www.planetf1.com/news/ferrari-team-principal-christian-horner-massimo-rivola-decision" },
+      { name: "Formula1.com — Ferrari confirm signing of former Mercedes duo as Jérôme d'Ambrosio appointed", url: "https://www.formula1.com/en/latest/article/ferrari-confirm-signing-of-former-mercedes-duo-as-jerome-dambrosio-appointed.21mpdWG6qAciGCByn2eLjU" },
+      { name: "DH — Le patron du team Ferrari remplacé par un Belge sur le GP d'Autriche (2025)", url: "https://www.dhnet.be/sports/moteurs/formule-1/2025/06/29/f1-absent-pour-raisons-personnelles-le-patron-du-team-ferrari-sera-remplace-par-un-belge-sur-le-gp-dautriche-A7QWHN7BJVERNAOOGMHSVH7E4U/" },
+    ],
+  },
+  {
+    slug: "ben-sulayem-12e-ecurie-chinoise-moins-de-courses",
+    category: "Règlement",
+    title: "Ben Sulayem veut une 12e écurie… chinoise, et moins de courses",
+    lead:
+      "Le président de la FIA veut une équipe chinoise pour porter la grille à 12 écuries, quitte à réduire le nombre de Grands Prix. Il reconnaît aussi la fatigue des pilotes. Mais ce n'est pas lui seul qui décide, et les équipes en place n'ont aucune envie de partager.",
+    cover: {
+      src: "/articles/ben-sulayem-12e-ecurie-chinoise.jpg",
+      alt: "Mohammed Ben Sulayem, président de la FIA, en costume bleu devant un écran bleu",
+      credit:
+        "Mohammed Ben Sulayem au salon de Genève 2024 · Photo : Matti Blume / Wikimedia Commons, licence CC BY-SA 4.0, recadrée",
+      social: "/articles/ben-sulayem-12e-ecurie-chinoise-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2026-12-30",
+    tags: ["FIA", "Mohammed Ben Sulayem", "12e écurie", "Chine", "BYD", "Geely", "Cadillac", "Calendrier", "Accords Concorde"],
+    related: {
+      teams: ["cadillac"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Mohammed Ben Sulayem a une idée pour la F1 de demain : plus d'équipes, moins de courses. Le 28 décembre, au World Sports Summit de Dubaï, interrogé par la rédactrice en chef du journal The National, le président de la FIA a dit souhaiter l'arrivée d'une 12e écurie, venue de Chine.",
+      },
+      {
+        type: "quote",
+        text:
+          "Je l'avais dit il y a trois ans : il nous faut plus de pilotes et plus d'équipes, plutôt que plus de courses. Et mon idée suivante, c'est d'avoir aussi une équipe chinoise, pour passer à 12 équipes, avec peut-être moins de courses.",
+        author: "Mohammed Ben Sulayem, président de la FIA",
+      },
+      {
+        type: "p",
+        text:
+          "L'Émirati a aussi pris le parti des pilotes, qui se plaignent depuis plusieurs saisons d'un calendrier trop chargé. Il a évoqué les voyages, la logistique et les contrôles antidopage qui peuvent tomber à une heure du matin.",
+      },
+      {
+        type: "quote",
+        text:
+          "Nous avons un bon promoteur et nous travaillons main dans la main avec lui, mais je suis totalement d'accord avec les pilotes : la fatigue est là.",
+        author: "Mohammed Ben Sulayem",
+      },
+      { type: "h2", text: "Pourquoi la Chine ?" },
+      {
+        type: "p",
+        text:
+          "Ben Sulayem répète cette idée depuis plusieurs mois. Mi-décembre, à Shanghai, il résumait : « Nous avons le Grand Prix de Chine, nous avons un pilote chinois. Ce qu'il nous faut maintenant, c'est une équipe chinoise. » Il rappelait aussi que les deux grandes puissances automobiles mondiales sont les États-Unis et la Chine. Les États-Unis ont Cadillac depuis 2026. La Chine n'a encore rien.",
+      },
+      {
+        type: "p",
+        text:
+          "Des constructeurs chinois seraient intéressés. En septembre, Ben Sulayem a affirmé avoir rencontré BYD et Geely, deux géants de la voiture électrique, qui lui auraient dit vouloir entrer en F1. Selon lui, BYD voudrait sa propre équipe plutôt que racheter une écurie existante. Aucun des deux groupes n'a confirmé de projet.",
+      },
+      {
+        type: "quote",
+        text: "Ce n'est pas simplement une question d'ajouter une 12e équipe, et pas n'importe laquelle. Il faut que ce soit le bon choix.",
+        author: "Mohammed Ben Sulayem, à Shanghai en décembre",
+      },
+      { type: "h2", text: "Qui décide de l'arrivée d'une nouvelle équipe ?" },
+      {
+        type: "p",
+        text:
+          "C'est là que tout se complique. La FIA ne décide pas seule. Elle peut ouvrir un appel à candidatures et vérifier que le projet tient la route sur le plan sportif et technique. Mais une nouvelle équipe doit aussi être acceptée par la Formula One Management (FOM), la société qui gère les droits commerciaux de la F1. C'est elle qui partage l'argent entre les équipes, selon les accords Concorde.",
+      },
+      {
+        type: "p",
+        text:
+          "L'histoire de Cadillac montre combien le chemin est long. La FIA avait validé la candidature d'Andretti, associée à General Motors, dès 2023. La FOM l'avait rejetée en janvier 2024, jugeant qu'elle n'apportait pas assez à la F1. Il a fallu que le projet devienne une équipe d'usine de General Motors, sous le nom de Cadillac, pour être accepté. La 11e équipe a fait ses débuts en 2026, sans marquer de point.",
+      },
+      { type: "h2", text: "Pourquoi les équipes refusent de partager le gâteau" },
+      {
+        type: "p",
+        text:
+          "Les équipes en place se méfient de chaque nouvel arrivant. La raison est simple : les revenus de la F1 sont partagés entre toutes les écuries. Une équipe de plus, c'est une part plus petite pour chacun. Pour compenser, les accords Concorde imposent à tout nouvel arrivant de payer un droit d'entrée, appelé « frais anti-dilution », qui se chiffre en centaines de millions de dollars et revient aux équipes existantes. Même avec cette compensation, plusieurs équipes s'étaient opposées à l'arrivée de Cadillac.",
+      },
+      { type: "h2", text: "Peut-on vraiment réduire le calendrier ?" },
+      {
+        type: "p",
+        text:
+          "Le calendrier 2027 compte 24 Grands Prix et dix courses sprint. Le réduire ne serait pas simple. C'est la FOM qui négocie avec les organisateurs, et chaque Grand Prix rapporte des dizaines de millions de dollars de droits d'accueil. Moins de courses, c'est moins d'argent pour la F1 et pour les équipes. La FIA, elle, ne fait que valider le calendrier une fois qu'il est établi.",
+      },
+      {
+        type: "p",
+        text:
+          "En clair, Ben Sulayem fixe une direction, mais il n'a pas les leviers pour l'imposer. Une 12e équipe chinoise et un calendrier allégé ne verront le jour que si la FOM et les équipes y trouvent leur compte.",
+      },
+      {
+        type: "list",
+        items: [
+          "Ben Sulayem veut une 12e écurie, chinoise, et peut-être moins de courses.",
+          "Il aurait discuté avec BYD et Geely, qui n'ont rien confirmé.",
+          "Une nouvelle équipe doit être acceptée par la FIA et par la FOM, puis payer des frais aux équipes en place.",
+          "Le calendrier 2027 compte 24 Grands Prix.",
+        ],
+      },
+    ],
+    sources: [
+      { name: "Grande Prêmio — FIA president calls for fewer F1 races and wants China to become 12th team on the grid (d'après The National)", url: "https://grandepremio.com/en/f1/fia-president-calls-for-fewer-f1-races-and-wants-china-to-become-12th-team-on-the-grid/" },
+      { name: "RacingNews365 — Potential 12th F1 team gets support from FIA president, with one condition", url: "https://racingnews365.com/12th-f1-team-gets-support-from-fia-president-with-one-condition" },
+      { name: "RaceFans — FIA president Ben Sulayem wants F1's 12th team to come from China", url: "https://www.racefans.net/2026/12/16/spotlight-fia-president-ben-sulayem-wants-f1s-12-team-to-come-from-china/" },
+      { name: "Grande Prêmio — FIA reveals talks with BYD and Geely over potential 12th team", url: "https://grandepremio.com/en/f1/fia-reveals-talks-with-byd-and-geely-over-potential-12th-team/" },
+    ],
+  },
+  {
     slug: "red-bull-wache-hodgkinson-prolonges",
     category: "Coulisses",
     title: "Red Bull garde ses deux cerveaux techniques : Waché et Hodgkinson prolongés",
