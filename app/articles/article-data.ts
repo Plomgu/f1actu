@@ -54,6 +54,105 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "aston-martin-ere-wheatley-commence-jour-1",
+    category: "Coulisses",
+    title: "Aston Martin : l'ère Wheatley commence aujourd'hui",
+    lead:
+      "Jonathan Wheatley devient officiellement directeur d'équipe d'Aston Martin ce 1er janvier 2027. Il hérite d'une équipe sortie d'une saison à 7 points, d'un partenariat Honda à relancer et d'une nouvelle organisation autour d'Adrian Newey. Tour d'horizon du chantier qui l'attend dès son premier jour.",
+    cover: {
+      src: "/articles/aston-martin-ere-wheatley-jour-1.jpg",
+      alt: "À gauche, le siège d'Aston Martin à Silverstone, bâtiment gris aux grandes baies vitrées ; à droite, Jonathan Wheatley bras croisés, casque sur les oreilles, au bord de la piste",
+      credit:
+        "L'usine Aston Martin de Silverstone · Photo : DR. Jonathan Wheatley, alors chez Audi, au Grand Prix de Chine 2026 · Photo : Liauzh / Wikimedia Commons, licence CC BY 4.0, recadrée",
+      social: "/articles/aston-martin-ere-wheatley-jour-1-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2027-01-01",
+    tags: ["Aston Martin", "Jonathan Wheatley", "Adrian Newey", "Enrico Cardile", "Honda", "Saison 2027"],
+    related: {
+      drivers: ["fernando-alonso", "lance-stroll"],
+      teams: ["aston-martin", "audi", "redbull"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "C'est le grand jour. Annoncé le 10 décembre, Jonathan Wheatley prend officiellement ses fonctions de directeur d'équipe d'Aston Martin ce 1er janvier 2027. L'ancien directeur sportif de Red Bull aura la charge de l'équipe en piste, des opérations de course et de la performance. Il rendra compte à Adrian Newey, qui retrouve son seul rôle de « Managing Technical Partner », l'associé chargé de la technique.",
+      },
+      {
+        type: "keyFigures",
+        title: "Ce dont hérite Wheatley",
+        items: [
+          { value: "7 pts", label: "marqués en 2026, tous par Fernando Alonso" },
+          { value: "10e", label: "sur 11 au championnat des constructeurs" },
+          { value: "5e", label: "directeur d'équipe depuis 2021, selon The Race" },
+          { value: "72 jours", label: "avant le premier Grand Prix, le 14 mars à Bahreïn" },
+        ],
+      },
+      { type: "h2", text: "Une nouvelle organisation autour de Newey" },
+      {
+        type: "p",
+        text:
+          "L'arrivée de Wheatley complète une réorganisation en profondeur de la direction. Enrico Cardile, jusqu'ici directeur technique, est promu directeur général chargé de la performance et de la technique. Wheatley et lui rendent compte directement à Newey. Aston Martin a aussi recruté Paul Field comme directeur des opérations et Janet Wessels comme directrice des ressources humaines.",
+      },
+      {
+        type: "p",
+        text:
+          "Newey avait pris lui-même le titre de directeur d'équipe fin 2025, « à titre temporaire », selon ses mots. Il a expliqué qu'il était apparu clairement, à Lawrence Stroll et à lui, qu'il fallait restructurer une partie de la direction. Il présente Wheatley comme « la dernière pièce du puzzle ».",
+      },
+      {
+        type: "quote",
+        text:
+          "J'ai déjà travaillé avec Jonathan, donc je sais de première main l'expérience et la valeur qu'il va apporter.",
+        author: "Adrian Newey, lors de l'annonce du 10 décembre",
+      },
+      {
+        type: "p",
+        text:
+          "Pour le propriétaire de l'équipe, l'organigramme est enfin complet. Avec l'arrivée de Wheatley et la promotion de Cardile, « nous avons enfin la bonne structure de direction », a déclaré Lawrence Stroll. La répartition des rôles rappelle celle de Red Bull, où Wheatley et Newey ont travaillé ensemble pendant des années : Newey conçoit la voiture à l'usine, Wheatley mène l'équipe sur les circuits.",
+      },
+      { type: "h2", text: "Un homme de terrain, revenu de l'épisode Audi" },
+      {
+        type: "p",
+        text:
+          "Wheatley a fait toute sa carrière en piste. Entré chez Benetton au début des années 1990, il y devient chef mécanicien, puis poursuit l'aventure sous les couleurs de Renault. En 2006, il rejoint la toute jeune équipe Red Bull comme team manager, avant d'en devenir le directeur sportif. Il y vivra six titres constructeurs et sept titres pilotes, selon Formula1.com.",
+      },
+      {
+        type: "p",
+        text:
+          "Son premier poste de directeur d'équipe a tourné court. Arrivé chez Sauber en avril 2025 pour préparer l'arrivée d'Audi, il a quitté l'équipe le 20 mars 2026, « avec effet immédiat » et « pour raisons personnelles », après seulement deux courses. Mattia Binotto, le patron du projet Audi, a repris ses fonctions. La durée de son préavis n'a jamais été rendue publique.",
+      },
+      {
+        type: "quote",
+        text:
+          "Ma priorité sera la piste : diriger l'équipe de course, rassembler les gens et créer un environnement qui nous permette de tirer le maximum de nos performances à chaque course.",
+        author: "Jonathan Wheatley, lors de l'annonce de son arrivée",
+      },
+      { type: "h2", text: "Le chantier qui l'attend" },
+      {
+        type: "p",
+        text:
+          "Le premier défi est la stabilité. Selon The Race, Wheatley est le cinquième directeur d'équipe d'Aston Martin depuis que l'écurie a pris ce nom, en 2021 : Otmar Szafnauer, Mike Krack, Andy Cowell et Adrian Newey, à titre provisoire, l'ont précédé. Krack, resté ensuite responsable des opérations en piste, est parti fin 2026. Cowell a été repositionné pour épauler Honda.",
+      },
+      {
+        type: "p",
+        text:
+          "Le deuxième défi est sportif. La première saison avec Honda a viré au cauchemar : 7 points en 23 manches, tous inscrits par Fernando Alonso, et une 10e place sur 11 chez les constructeurs, devant la seule Cadillac. Selon Formula1.com, les retards de développement, une voiture trop lourde et les problèmes du moteur Honda ont tous pesé. Relancer ce partenariat, sur lequel repose tout le projet de Lawrence Stroll, sera l'une de ses priorités.",
+      },
+      {
+        type: "p",
+        text:
+          "Et le temps presse. La saison 2027 sera lancée le 18 février à Milan. Les équipes n'auront ensuite que quatre jours d'essais, du 24 au 27 février à Bahreïn, avant le premier Grand Prix, le 14 mars sur le même circuit. Wheatley, lui, ne cache pas l'ambition : construire une équipe capable de jouer les titres mondiaux.",
+      },
+    ],
+    sources: [
+      { name: "Formula1.com — Aston Martin announce Wheatley as new Team Principal in managerial reshuffle", url: "https://www.formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV" },
+      { name: "The Race — Wheatley joins Aston Martin as team boss in latest reshuffle", url: "https://www.the-race.com/formula-1/wheatley-joins-aston-martin-as-team-boss-in-latest-reshuffle" },
+      { name: "Crash.net — Jonathan Wheatley joins Aston Martin as team principal for F1 2027", url: "https://www.crash.net/f1/news/1112257/1/jonathan-wheatley-joins-aston-martin-team-principal-f1-2027" },
+      { name: "Formula1.com — Audi announce team boss Wheatley to leave with immediate effect", url: "https://www.formula1.com/en/latest/article/audi-announce-team-boss-wheatley-to-leave-with-immediate-effect.1WqcMA6UUNOuruqoQcPb3Q" },
+    ],
+  },
+  {
     slug: "verstappen-pilote-annee-patrons-ecurie-2026-antonelli",
     category: "Classement",
     title: "Verstappen élu pilote de l'année par les patrons d'écurie, devant le champion Antonelli",
