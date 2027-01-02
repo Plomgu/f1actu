@@ -54,6 +54,280 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "ferrari-vigna-menace-demission-horner-rumeur",
+    category: "Coulisses",
+    title: "Rumeur : Vigna prêt à claquer la porte de Ferrari si Horner arrive ?",
+    lead:
+      "Selon le journaliste italien Umberto Zapelloni, Benedetto Vigna aurait menacé de démissionner si Christian Horner était nommé aux conditions qu'il réclame. C'est une rumeur : Ferrari n'a rien annoncé. Mais elle révèle un bras de fer au sommet de Maranello, à six semaines de la présentation de la nouvelle voiture.",
+    cover: {
+      src: "/articles/ferrari-guerre-des-chefs-vigna-horner.jpg",
+      alt: "Illustration : Benedetto Vigna et Christian Horner face à face, séparés par une fissure, devant l'usine Ferrari, avec le titre « Ferrari : la guerre des chefs » et la mention « rumeur »",
+      credit: "Illustration : DR",
+      social: "/articles/ferrari-guerre-des-chefs-vigna-horner-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2027-01-02",
+    tags: ["Ferrari", "Benedetto Vigna", "Christian Horner", "John Elkann", "Piero Ferrari", "Jérôme d'Ambrosio", "Massimo Rivola", "Antonello Coletta", "Rumeur"],
+    related: {
+      drivers: ["lewis-hamilton", "charles-leclerc"],
+      teams: ["ferrari", "redbull"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "Après Jérôme d'Ambrosio, l'outsider dont nous dressions le portrait le 30 décembre, la succession de Frédéric Vasseur prend un tour plus explosif. Sur son blog, le journaliste italien Umberto Zapelloni affirme que Benedetto Vigna, directeur général de Ferrari et patron de l'écurie par intérim, aurait menacé de démissionner si Christian Horner obtenait le poste aux conditions qu'il réclame. L'information, reprise par Nextgen-Auto et TheJudge13, n'a été ni confirmée ni démentie par Ferrari.",
+      },
+      {
+        type: "list",
+        items: [
+          "Officiel : Frédéric Vasseur a démissionné le 14 décembre. Benedetto Vigna assure l'intérim, et Ferrari dit étudier « des candidatures internes et externes ».",
+          "Rumeur : Vigna aurait menacé de partir si Horner arrivait avec les pleins pouvoirs (Umberto Zapelloni).",
+          "Rumeur : John Elkann et Piero Ferrari seraient favorables à Horner (BBC, Corriere dello Sport).",
+        ],
+      },
+      { type: "h2", text: "Le cœur du conflit : qui commande ?" },
+      {
+        type: "p",
+        text:
+          "Le désaccord ne porte pas tant sur l'homme que sur ses conditions. Selon la BBC, citée par Nextgen-Auto, Horner voudrait un contrôle total de l'activité F1 de Ferrari, et ne rendre de comptes qu'au président John Elkann, sans passer par Vigna. Toujours selon la BBC, il accepterait un salaire inférieur aux quelque 10 millions d'euros annuels qu'il touchait chez Red Bull : Ferrari envisagerait 6 à 8 millions par an, plus une forte prime en cas de titre, pour un contrat de deux ans extensible à cinq.",
+      },
+      {
+        type: "p",
+        text:
+          "C'est précisément ce que Vigna refuserait. Le directeur général avait pourtant fixé le cadre après le départ de Vasseur : « Fred devait avoir de l'autonomie, et le nouveau directeur d'équipe devra disposer de la même autonomie. » Mais de l'autonomie à un lien direct avec le président, il y a un pas. Zapelloni décrit Maranello comme une poudrière.",
+      },
+      { type: "h2", text: "Elkann et Piero Ferrari contre Vigna" },
+      {
+        type: "p",
+        text:
+          "Le bras de fer oppose deux camps. D'un côté, le président John Elkann, qui aurait repris contact avec Horner, et le vice-président Piero Ferrari, le fils du fondateur, qui soutiendrait sa candidature. De l'autre, Vigna, qui préférerait une solution qui lui laisse un droit de regard. Selon Nextgen-Auto, trois profils auraient sa préférence :",
+      },
+      {
+        type: "list",
+        items: [
+          "Jérôme d'Ambrosio, directeur d'équipe adjoint de la Scuderia depuis octobre 2024.",
+          "Antonello Coletta, responsable du programme d'endurance de Ferrari, même si, selon TheJudge13, il préférerait rester à son poste.",
+          "Massimo Rivola, ancien directeur sportif de la Scuderia et actuel patron d'Aprilia Racing en MotoGP, longtemps donné favori avant que les discussions ne butent, elles aussi, sur l'étendue de ses pouvoirs.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Horner, lui, n'a fait aucun commentaire. Écarté de Red Bull en juillet 2025 après vingt ans à sa tête, il affiche un palmarès qu'aucun autre candidat ne peut présenter : six titres constructeurs et huit titres pilotes.",
+      },
+      { type: "h2", text: "Les tifosi ont choisi leur camp" },
+      {
+        type: "p",
+        text:
+          "Sur les réseaux sociaux, une partie des supporters a tranché. Vigna n'a publié qu'une seule fois sur Instagram, en 2024. Selon Nextgen-Auto, ce message compte désormais environ 2 000 commentaires, dont beaucoup l'invitent à mettre sa menace à exécution, avec les mots-clés #VignaOut et #HornerIn. Un signe de la frustration des tifosi après une saison 2026 sans titre, face à une Mercedes intouchable.",
+      },
+      { type: "h2", text: "Une échéance : le 17 février" },
+      {
+        type: "p",
+        text:
+          "Le temps presse. La nouvelle Ferrari doit être présentée le 17 février, la veille du grand show de lancement de la saison à Milan, et les essais de Bahreïn commenceront le 24 février. Selon la BBC, la nomination du nouveau directeur d'équipe devrait intervenir au plus tard début février. D'ici là, John Elkann devra trancher : offrir à Horner les pleins pouvoirs, au risque de perdre son directeur général, ou choisir un profil plus consensuel.",
+      },
+      {
+        type: "p",
+        text:
+          "Rappelons-le : à ce stade, il s'agit d'informations de presse. Ni la menace de Vigna, ni les conditions prêtées à Horner, ni les positions d'Elkann et de Piero Ferrari n'ont été confirmées officiellement.",
+      },
+    ],
+    sources: [
+      { name: "Nextgen-Auto — « Vigna Out, Horner In » : les tifosi réclament le départ de Vigna pour faire venir Horner chez Ferrari", url: "https://motorsport.nextgen-auto.com/fr/formule-1/vigna-out-horner-in-les-tifosi-reclament-le-depart-de-vigna-pour-faire-venir,214675.html" },
+      { name: "Nextgen-Auto — Horner se rapproche de Ferrari mais exige les pleins pouvoirs", url: "https://motorsport.nextgen-auto.com/fr/formule-1/horner-se-rapproche-de-ferrari-mais-exige-les-pleins-pouvoirs,214632.html" },
+      { name: "TheJudge13 — Ferrari leadership crisis looms as Benedetto Vigna reportedly threatens to quit over Horner", url: "https://thejudge13.com/2027/01/01/ferrari-vigna-reportedly-threatens-to-quit-over-christian-horner/" },
+      { name: "TheJudge13 — Ferrari's Horner pursuit gains support from Piero Ferrari as leadership rift emerges", url: "https://thejudge13.com/2026/12/23/ferrari-christian-horner-leadership-search-authority/" },
+    ],
+  },
+  {
+    slug: "antonelli-garde-numero-12-14-pilotes-fin-contrat-2027",
+    category: "Transferts",
+    title: "Antonelli refuse le n°1… et 14 pilotes jouent leur avenir en 2027",
+    lead:
+      "Champion du monde, Kimi Antonelli gardera son n°12 en 2027 : aucune voiture ne portera le n°1. Sur la grille, 14 des 22 pilotes arriveront en fin de contrat à la fin de la saison, dont George Russell, Isack Hadjar et Fernando Alonso. Le mercato 2028 commence maintenant.",
+    cover: {
+      src: "/articles/antonelli-12-plutot-que-1-contrats-2027.jpg",
+      alt: "Illustration : Kimi Antonelli en combinaison Mercedes, un n°1 barré et un n°12, et une liste « contrats fin 2027 » avec Russell, Antonelli, Hadjar, Alonso, Albon et Bearman",
+      credit: "Illustration : DR",
+      social: "/articles/antonelli-12-plutot-que-1-contrats-2027-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2027-01-02",
+    tags: ["Kimi Antonelli", "Numéros", "Contrats", "Mercato", "George Russell", "Fernando Alonso", "Isack Hadjar", "Saison 2027"],
+    related: {
+      drivers: [
+        "kimi-antonelli", "george-russell", "lando-norris", "lewis-hamilton", "isack-hadjar", "fernando-alonso",
+        "alexander-albon", "oliver-bearman", "valtteri-bottas", "liam-lawson", "arvid-lindblad", "franco-colapinto",
+        "nico-hulkenberg", "gabriel-bortoleto", "lance-stroll",
+      ],
+      teams: ["mercedes", "redbull", "aston-martin", "williams", "haas"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "En 2027, le n°1 ne sera pas sur la grille. Sacré à Mexico, Kimi Antonelli avait le droit de le porter, mais il a choisi de garder le n°12, confirmé par la liste officielle des engagés. Lando Norris, qui l'avait arboré en 2026 après son titre de 2025, reprend son n°4.",
+      },
+      { type: "h2", text: "Pourquoi Antonelli garde le 12" },
+      {
+        type: "p",
+        text:
+          "Le 12 est d'abord un hommage : c'est le numéro avec lequel Ayrton Senna, son idole, a remporté son premier titre, avec McLaren, en 1988. Antonelli y voit aussi une manière de rester humble et de repartir de zéro. Et il l'avoue, la superstition a joué.",
+      },
+      {
+        type: "quote",
+        text:
+          "Pour être honnête, je suis très superstitieux, et le numéro 1 ne m'a jamais porté chance. Chaque fois que je l'ai mis, ça s'est très mal passé.",
+        author: "Kimi Antonelli, à RacingNews365",
+      },
+      {
+        type: "p",
+        text:
+          "Depuis l'arrivée des numéros personnels en 2014, un seul champion avait déjà refusé le n°1 : Lewis Hamilton, resté fidèle à son 44 lors de ses six défenses de titre. Sebastian Vettel, Max Verstappen et Lando Norris l'ont tous porté. Nico Rosberg, lui, avait pris sa retraite juste après son titre de 2016.",
+      },
+      { type: "h2", text: "14 pilotes en fin de contrat" },
+      {
+        type: "p",
+        text:
+          "L'autre grand dossier de la saison se jouera en coulisses. Selon le décompte de RacingNews365, 14 des 22 pilotes de la grille ont un contrat qui s'achève fin 2027 :",
+      },
+      {
+        type: "list",
+        items: [
+          "Mercedes : Kimi Antonelli et George Russell.",
+          "Red Bull : Isack Hadjar.",
+          "Racing Bulls : Liam Lawson et Arvid Lindblad.",
+          "Alpine : Franco Colapinto.",
+          "Haas : Oliver Bearman et Rafael Câmara.",
+          "Audi : Nico Hülkenberg et Gabriel Bortoleto.",
+          "Williams : Alex Albon.",
+          "Aston Martin : Fernando Alonso et Lance Stroll (la durée exacte de sa prolongation n'a pas été rendue publique).",
+          "Cadillac : Valtteri Bottas.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "À l'inverse, huit pilotes sont tranquilles. Max Verstappen (Red Bull) et Lando Norris (McLaren) sont liés jusqu'en 2030, Sergio Pérez (Cadillac) jusqu'en 2029. Lewis Hamilton et Charles Leclerc (Ferrari), Oscar Piastri (McLaren), Pierre Gasly (Alpine) et Carlos Sainz (Williams) le sont jusqu'en 2028. Pour Hamilton, la date n'a jamais été officialisée par Ferrari, et certaines sources évoquaient jusqu'ici une fin de contrat en 2027.",
+      },
+      { type: "h2", text: "Russell sous pression" },
+      {
+        type: "p",
+        text:
+          "Le cas le plus brûlant est chez Mercedes. Antonelli est considéré comme la pierre angulaire de l'équipe pour les années à venir, et une prolongation semble n'être qu'une question de temps. Pour Russell, c'est une autre histoire. Nettement dominé en 2026 (294 points et 3 victoires, contre 442 points et 10 victoires pour son équipier), le Britannique ne peut pas se permettre une deuxième saison du même genre s'il veut garder son volant en 2028, estime RacingNews365.",
+      },
+      { type: "h2", text: "Alonso, la dernière ?" },
+      {
+        type: "p",
+        text:
+          "Chez Aston Martin, Fernando Alonso a prolongé jusqu'à fin 2027. Il aura 45 ans au départ de la saison et 46 en juillet, et sort d'une année à 7 points, tous inscrits par lui. Cette prolongation pourrait bien être la dernière : avec l'arrivée de Jonathan Wheatley et une nouvelle voiture, 2027 dira si le double champion du monde a encore un projet à la hauteur de ses ambitions.",
+      },
+      {
+        type: "p",
+        text:
+          "Ailleurs, les enjeux ne manquent pas. Hadjar, s'il confirme chez Red Bull, devrait être prolongé, ce qui laisserait peu de place à Liam Lawson dans la famille Red Bull. Bearman, lui, a les deux baquets Ferrari bloqués jusqu'en 2028. Et chez Cadillac, Bottas devra convaincre pour garder sa place face au pilote de réserve Colton Herta.",
+      },
+    ],
+    sources: [
+      { name: "RacingNews365 — The 14 drivers seeking a new deal at the end of the 2027 F1 season", url: "https://racingnews365.com/the-14-drivers-seeking-a-new-deal-at-the-end-of-the-2027-f1-season" },
+      { name: "RacingNews365 — Everything that is changing in F1 for the 2027 season", url: "https://racingnews365.com/everything-that-is-changing-in-f1-for-the-2027-season" },
+      { name: "RacingNews365 — Kimi Antonelli explains decision to reject F1 world champion privilege", url: "https://racingnews365.com/kimi-antonelli-explains-decision-to-reject-f1-world-champion-privilege" },
+    ],
+  },
+  {
+    slug: "soufflerie-2027-mercedes-bridee-aston-martin-cadillac-avantagees",
+    category: "Technique",
+    title: "Soufflerie : Mercedes bridée, Aston Martin et Cadillac avantagées en 2027",
+    lead:
+      "Les limites de soufflerie du premier semestre 2027 sont connues. Championne, Mercedes a droit à 70 % du quota de référence ; Aston Martin et Cadillac, dernières, à 115 %, soit 64 % de passages en plus. Comment fonctionne ce système, et peut-il vraiment relancer Aston Martin ?",
+    cover: {
+      src: "/articles/qui-a-le-plus-de-soufflerie-2027.jpg",
+      alt: "Infographie « Qui a le plus de soufflerie ? » : limites du premier semestre 2027, Aston Martin et Cadillac 115 %, Red Bull 80 %, Ferrari 75 %, Mercedes 70 %",
+      credit: "Illustration : DR",
+      social: "/articles/qui-a-le-plus-de-soufflerie-2027-social.jpg",
+    },
+    author: "La rédaction F1 Actu",
+    publishedAt: "2027-01-02",
+    tags: ["Soufflerie", "Règlement", "Aérodynamique", "Mercedes", "Aston Martin", "Cadillac", "Williams", "Saison 2027"],
+    related: {
+      drivers: ["fernando-alonso", "lance-stroll"],
+      teams: ["mercedes", "aston-martin", "cadillac", "williams", "ferrari", "redbull"],
+    },
+    body: [
+      {
+        type: "p",
+        text:
+          "En Formule 1, le temps de soufflerie est compté, et il n'est pas le même pour tout le monde. Les limites du premier semestre 2027 ont été publiées, et elles suivent fidèlement le classement des constructeurs 2026. Mercedes, championne, est la plus bridée. Aston Martin et Cadillac, 10e et 11e, sont les mieux servies.",
+      },
+      {
+        type: "keyFigures",
+        title: "Par période de développement",
+        items: [
+          { value: "224", label: "passages en soufflerie pour Mercedes (70 %)" },
+          { value: "368", label: "pour Aston Martin et Cadillac (115 %)" },
+          { value: "+64 %", label: "de passages pour les deux dernières par rapport à la championne" },
+          { value: "108,5 %", label: "pour Williams, pénalisée après son dépassement budgétaire" },
+        ],
+      },
+      { type: "h2", text: "Comment fonctionne le système" },
+      {
+        type: "p",
+        text:
+          "Depuis 2021, les essais aérodynamiques sont limités par le règlement, et répartis selon un barème dégressif : plus une équipe est bien classée, moins elle a de temps. La référence, 100 %, correspond à 320 passages en soufflerie et 80 heures de soufflage par période, ainsi qu'à 2 000 géométries nouvelles testées en simulation numérique (CFD). Seul compte le temps où l'air dépasse 15 m/s dans la veine.",
+      },
+      {
+        type: "p",
+        text:
+          "Le champion reçoit 70 % de cette référence, puis chaque place rapporte 5 points de plus, jusqu'à un plafond de 115 % atteint dès la 10e place. Le premier semestre est découpé en trois périodes : la première va du 1er janvier au 7 mars, avant le Grand Prix de Bahreïn, et les suivantes durent huit semaines, jusqu'au 27 juin. Ce jour-là, le classement 2027 du moment fixera les quotas jusqu'au 31 décembre. Ces chiffres sont des plafonds, pas un temps garanti.",
+      },
+      {
+        type: "list",
+        items: [
+          "Mercedes (1re) : 70 %, 224 passages, 56 h.",
+          "Ferrari (2e) : 75 %, 240 passages, 60 h.",
+          "Red Bull (3e) : 80 %, 256 passages, 64 h.",
+          "McLaren (4e) : 85 %, 272 passages, 68 h.",
+          "Racing Bulls (5e) : 90 %, 288 passages, 72 h.",
+          "Alpine (6e) : 95 %, 304 passages, 76 h.",
+          "Haas (7e) : 100 %, 320 passages, 80 h.",
+          "Audi (8e) : 105 %, 336 passages, 84 h.",
+          "Williams (9e) : 108,5 %, 348 passages, 86,8 h.",
+          "Aston Martin (10e) et Cadillac (11e) : 115 %, 368 passages, 92 h.",
+        ],
+      },
+      {
+        type: "p",
+        text:
+          "Sur l'ensemble des trois périodes du semestre, l'écart devient conséquent : 1 104 passages pour Aston Martin et Cadillac, contre 672 pour Mercedes, selon nos calculs. Un vrai coup de pouce pour les dernières, sans rien retirer au plafond budgétaire, qui reste le même pour tous.",
+      },
+      { type: "h2", text: "Williams paie son dépassement budgétaire" },
+      {
+        type: "p",
+        text:
+          "Neuvième du championnat, Williams aurait dû recevoir 110 %. Mais l'équipe de James Vowles purge une réduction de 1,5 point pendant douze mois, sanction de son dépassement du plafond budgétaire 2025 (627 000 livres, soit 0,48 %). Elle passe donc à 108,5 %, soit 348 passages au lieu de 352. Nextgen-Auto évoque toutefois la possibilité que la réduction ne s'applique qu'au second semestre ; les autres sources l'appliquent dès janvier.",
+      },
+      { type: "h2", text: "Aston Martin peut-elle en profiter ?" },
+      {
+        type: "p",
+        text:
+          "C'est toute la question. Aston Martin sort d'une saison 2026 catastrophique : 10e sur 11, avec 7 points, tous marqués par Fernando Alonso. Avec 115 %, elle dispose du maximum autorisé, et d'une nouvelle direction, avec Jonathan Wheatley aux commandes depuis le 1er janvier. Dès septembre, Enrico Cardile avait prévenu que la voiture 2027 serait entièrement nouvelle : « Chaque pièce sera nouvelle. Tout aura été amélioré. »",
+      },
+      {
+        type: "p",
+        text:
+          "Mais la soufflerie ne fait pas tout. Une partie des difficultés d'Aston Martin venait du moteur Honda, et le temps de soufflerie n'y change rien. Le système aide à resserrer les écarts d'aérodynamique, pas à combler un déficit de puissance. Et face à elle, Cadillac, qui dispose des mêmes 115 %, a aussi tout à gagner. Réponse lors des essais de Bahreïn, du 24 au 27 février.",
+      },
+    ],
+    sources: [
+      { name: "Nextgen-Auto — La F1 a officialisé les compensations de développement pour le début 2027", url: "https://motorsport.nextgen-auto.com/fr/formule-1/la-f1-a-officialise-les-compensations-de-developpement-pour-le-debut-2027,214486.html" },
+      { name: "F1 News — F1 2027 : Aston Martin et Cadillac ont droit à 144 essais en soufflerie de plus que Mercedes", url: "https://f1news.fr/f1-2027-quotas-soufflerie-cfd-aston-martin-cadillac-mercedes" },
+      { name: "Formule 1 FR — Soufflerie en F1 en 2027 : Mercedes au régime, Aston Martin et Cadillac les mieux servies", url: "https://www.formule1fr.com/news/soufflerie-en-f1-en-2027-mercedes-au-regime-aston-martin-et-cadillac-les-mieux-s" },
+      { name: "Nextgen-Auto — Interview de Cardile : l'Aston Martin de 2027 sera « une voiture complètement nouvelle »", url: "https://motorsport.nextgen-auto.com/fr/formule-1/interview-cardile-l-aston-martin-f1-de-2027-sera-une-voiture-completement,211064.html" },
+    ],
+  },
+  {
     slug: "aston-martin-ere-wheatley-commence-jour-1",
     category: "Coulisses",
     title: "Aston Martin : l'ère Wheatley commence aujourd'hui",
